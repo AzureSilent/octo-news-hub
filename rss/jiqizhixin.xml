@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title><![CDATA[机器之心]]></title>
+    <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 30 Nov 2026 04:43:00 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <item>
+      <title><![CDATA[中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座]]></title>
+      <link>https://www.jiqizhixin.com/articles/e581f5c6-09f9-4dcc-a275-7b4f591f415b</link>
+      <guid>e581f5c6-09f9-4dcc-a275-7b4f591f415b</guid>
+      <pubDate>Mon, 30 Nov 2026 04:43:00 +0000</pubDate>
+      <description><![CDATA[<p>中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座</p><p>标签: 翼芯智能, 无问芯穹（Infinigence-AI）, 中国电信</p>]]></description>
+      <category>翼芯智能</category>
+      <category>无问芯穹（Infinigence-AI）</category>
+      <category>中国电信</category>
+    </item>
+    <item>
+      <title><![CDATA[合肥幺正量子 | QV128 之外，为什么还要建芯片加工与测试平台？]]></title>
+      <link>https://www.jiqizhixin.com/articles/09baf566-8d7a-4bf0-9166-83c452a1bf1b</link>
+      <guid>09baf566-8d7a-4bf0-9166-83c452a1bf1b</guid>
+      <pubDate>Mon, 30 Nov 2026 04:43:00 +0000</pubDate>
+      <description><![CDATA[<p>合肥幺正量子 | QV128 之外，为什么还要建芯片加工与测试平台？</p><p>标签: QCCD离子阱量子计算机, 幺正量子</p>]]></description>
+      <category>QCCD离子阱量子计算机</category>
+      <category>幺正量子</category>
+    </item>
+    <item>
+      <title><![CDATA[0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴]]></title>
+      <link>https://www.jiqizhixin.com/articles/42ad3ddf-650b-4c09-b797-ce2585a8b364</link>
+      <guid>42ad3ddf-650b-4c09-b797-ce2585a8b364</guid>
+      <pubDate>Sun, 29 Nov 2026 14:38:52 +0000</pubDate>
+      <description><![CDATA[<p>0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴</p><p>标签: 上海人工智能实验室, π⁴（Pi4）</p>]]></description>
+      <category>上海人工智能实验室</category>
+      <category>π⁴（Pi4）</category>
+    </item>
+    <item>
+      <title><![CDATA[纯国产算力训出的285B智能体，真能干活吗？实测来了]]></title>
+      <link>https://www.jiqizhixin.com/articles/4dd88faa-0dcb-4858-a326-6d20ad7e005a</link>
+      <guid>4dd88faa-0dcb-4858-a326-6d20ad7e005a</guid>
+      <pubDate>Sun, 29 Nov 2026 14:38:53 +0000</pubDate>
+      <description><![CDATA[<p>纯国产算力训出的285B智能体，真能干活吗？实测来了</p><p>标签: Xing4.1-Preview, 星辰大模型, 中国电信</p>]]></description>
+      <category>Xing4.1-Preview</category>
+      <category>星辰大模型</category>
+      <category>中国电信</category>
+    </item>
+    <item>
+      <title><![CDATA[AI奇点已经到来？马斯克：Yes]]></title>
+      <link>https://www.jiqizhixin.com/articles/9bfbb0c4-838a-4e36-bbbd-9511260bd421</link>
+      <guid>9bfbb0c4-838a-4e36-bbbd-9511260bd421</guid>
+      <pubDate>Sun, 29 Nov 2026 14:39:20 +0000</pubDate>
+      <description><![CDATA[<p>AI奇点已经到来？马斯克：Yes</p><p>标签: AI奇点, Machine Hermeneutics（机器诠释学）, 埃隆・马斯克</p>]]></description>
+      <category>AI奇点</category>
+      <category>Machine Hermeneutics（机器诠释学）</category>
+      <category>埃隆・马斯克</category>
+    </item>
+    <item>
+      <title><![CDATA[新国立开源ForceHarness，让大模型用上机械臂的力]]></title>
+      <link>https://www.jiqizhixin.com/articles/567afdc7-3321-433c-aeda-c373a442336f</link>
+      <guid>567afdc7-3321-433c-aeda-c373a442336f</guid>
+      <pubDate>Sun, 29 Nov 2026 14:39:20 +0000</pubDate>
+      <description><![CDATA[<p>新国立开源ForceHarness，让大模型用上机械臂的力</p><p>标签: ForceHarness, 新加坡国立大学</p>]]></description>
+      <category>ForceHarness</category>
+      <category>新加坡国立大学</category>
+    </item>
+    <item>
+      <title><![CDATA[TPAMI 2026 | 重庆大学团队提出物理信息启发的数据集蒸馏范式]]></title>
+      <link>https://www.jiqizhixin.com/articles/17fd4b40-43bc-4606-8391-8d7fc81f297b</link>
+      <guid>17fd4b40-43bc-4606-8391-8d7fc81f297b</guid>
+      <pubDate>Sun, 29 Nov 2026 14:39:49 +0000</pubDate>
+      <description><![CDATA[<p>TPAMI 2026 | 重庆大学团队提出物理信息启发的数据集蒸馏范式</p><p>标签: AI for Science（AI4S）, PIDD, IEEE TPAMI 2026, 重庆大学</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>PIDD</category>
+      <category>IEEE TPAMI 2026</category>
+      <category>重庆大学</category>
+    </item>
+    <item>
+      <title><![CDATA[「中国科技第一展」上的安徽声音：合肥00后创业团队登台高交会，谈机器人「小脑」为何不能交给云端]]></title>
+      <link>https://www.jiqizhixin.com/articles/6972c852-e82f-4cb8-9161-a8adf29c66bc</link>
+      <guid>6972c852-e82f-4cb8-9161-a8adf29c66bc</guid>
+      <pubDate>Sun, 29 Nov 2026 14:39:49 +0000</pubDate>
+      <description><![CDATA[<p>「中国科技第一展」上的安徽声音：合肥00后创业团队登台高交会，谈机器人「小脑」为何不能交给云端</p><p>标签: 白寅岐, BAIZ-RUN, 白泽通境（BAIZ）</p>]]></description>
+      <category>白寅岐</category>
+      <category>BAIZ-RUN</category>
+      <category>白泽通境（BAIZ）</category>
+    </item>
+    <item>
+      <title><![CDATA[既做智能体又造机器人，树根科技在下一盘什么棋？]]></title>
+      <link>https://www.jiqizhixin.com/articles/8f542c25-95c5-4fd6-b726-df455f14624b</link>
+      <guid>8f542c25-95c5-4fd6-b726-df455f14624b</guid>
+      <pubDate>Sun, 29 Nov 2026 14:40:17 +0000</pubDate>
+      <description><![CDATA[<p>既做智能体又造机器人，树根科技在下一盘什么棋？</p><p>标签: bauma CHINA 2026, 树根科技</p>]]></description>
+      <category>bauma CHINA 2026</category>
+      <category>树根科技</category>
+    </item>
+    <item>
+      <title><![CDATA[异构数据一定要「训进权重」？清华、港大、银河通用联合发布Any2Act：五类跨本体数据都变成「视频提示词」]]></title>
+      <link>https://www.jiqizhixin.com/articles/07a88e36-dbeb-45d9-8892-f713ca8a285c</link>
+      <guid>07a88e36-dbeb-45d9-8892-f713ca8a285c</guid>
+      <pubDate>Sun, 29 Nov 2026 14:40:17 +0000</pubDate>
+      <description><![CDATA[<p>异构数据一定要「训进权重」？清华、港大、银河通用联合发布Any2Act：五类跨本体数据都变成「视频提示词」</p><p>标签: Any2Act, 香港大学, 清华大学</p>]]></description>
+      <category>Any2Act</category>
+      <category>香港大学</category>
+      <category>清华大学</category>
+    </item>
+    <item>
+      <title><![CDATA[登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型]]></title>
+      <link>https://www.jiqizhixin.com/articles/3f950ecc-443f-46aa-9c30-50f49ef44d4e</link>
+      <guid>3f950ecc-443f-46aa-9c30-50f49ef44d4e</guid>
+      <pubDate>Sun, 29 Nov 2026 14:40:45 +0000</pubDate>
+      <description><![CDATA[<p>登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型</p><p>标签: 小鹏科技日, WorldGPT, 图灵具身智能架构, 小鹏汽车</p>]]></description>
+      <category>小鹏科技日</category>
+      <category>WorldGPT</category>
+      <category>图灵具身智能架构</category>
+      <category>小鹏汽车</category>
+    </item>
+    <item>
+      <title><![CDATA[Yann LeCun转发、2.4万浏览量：Fast-JEPA规划提速2.41倍]]></title>
+      <link>https://www.jiqizhixin.com/articles/1cae072a-b89b-4970-a5ad-96dfda50731f</link>
+      <guid>1cae072a-b89b-4970-a5ad-96dfda50731f</guid>
+      <pubDate>Sun, 29 Nov 2026 14:40:45 +0000</pubDate>
+      <description><![CDATA[<p>Yann LeCun转发、2.4万浏览量：Fast-JEPA规划提速2.41倍</p><p>标签: Yann LeCun, Fast-JEPA</p>]]></description>
+      <category>Yann LeCun</category>
+      <category>Fast-JEPA</category>
+    </item>
+  </channel>
+</rss>
