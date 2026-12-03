@@ -4,119 +4,107 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:19:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:48:32 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
-      <title><![CDATA[HALI BUTTONS完成近千万美元天使轮融资：以“端-边-云”混合架构打造跨终端Agent OS]]></title>
-      <link>https://www.jiqizhixin.com/articles/76f9b254-bdf2-4f59-a0cf-bad29fe8c0d1</link>
-      <guid>76f9b254-bdf2-4f59-a0cf-bad29fe8c0d1</guid>
-      <pubDate>Wed, 02 Dec 2026 05:17:52 +0000</pubDate>
-      <description><![CDATA[<p>HALI BUTTONS完成近千万美元天使轮融资：以“端-边-云”混合架构打造跨终端Agent OS</p><p>标签: HALI Agent, HALI BUTTONS</p>]]></description>
-      <category>HALI Agent</category>
-      <category>HALI BUTTONS</category>
-    </item>
-    <item>
-      <title><![CDATA[10 亿元并购军科正源 | 一家北京生物分析 CRO，能否把产能落进合肥]]></title>
-      <link>https://www.jiqizhixin.com/articles/457eff04-0372-4e2e-81a5-ac0b4efa2763</link>
-      <guid>457eff04-0372-4e2e-81a5-ac0b4efa2763</guid>
-      <pubDate>Wed, 02 Dec 2026 05:17:51 +0000</pubDate>
-      <description><![CDATA[<p>10 亿元并购军科正源 | 一家北京生物分析 CRO，能否把产能落进合肥</p><p>标签: 军科正源, 中赋科技</p>]]></description>
-      <category>军科正源</category>
-      <category>中赋科技</category>
-    </item>
-    <item>
-      <title><![CDATA[超过Gemini、Claude，千诀拿下机器人评测最高分]]></title>
-      <link>https://www.jiqizhixin.com/articles/34deaa4b-16fc-4076-8cdc-05e4e6f7e42b</link>
-      <guid>34deaa4b-16fc-4076-8cdc-05e4e6f7e42b</guid>
-      <pubDate>Wed, 02 Dec 2026 05:18:19 +0000</pubDate>
-      <description><![CDATA[<p>超过Gemini、Claude，千诀拿下机器人评测最高分</p><p>标签: PoliAct1-Preview, 千诀科技</p>]]></description>
-      <category>PoliAct1-Preview</category>
-      <category>千诀科技</category>
-    </item>
-    <item>
-      <title><![CDATA[GPT-6做机器人靠的是空间智能？MMLab提出Embo-Harness，拆解背后的秘密]]></title>
-      <link>https://www.jiqizhixin.com/articles/83d9a359-762a-4a25-a712-dcb8c3ae99e3</link>
-      <guid>83d9a359-762a-4a25-a712-dcb8c3ae99e3</guid>
-      <pubDate>Wed, 02 Dec 2026 05:18:21 +0000</pubDate>
-      <description><![CDATA[<p>GPT-6做机器人靠的是空间智能？MMLab提出Embo-Harness，拆解背后的秘密</p><p>标签: Embo-Harness, 大晓机器人, 南洋理工大学</p>]]></description>
-      <category>Embo-Harness</category>
-      <category>大晓机器人</category>
-      <category>南洋理工大学</category>
-    </item>
-    <item>
-      <title><![CDATA[适配多类实验室设备，浙江人形 NAVIAI 推进化工检测自动化落地]]></title>
-      <link>https://www.jiqizhixin.com/articles/43c34b6e-b363-4c5b-8e35-c911f6e5922c</link>
-      <guid>43c34b6e-b363-4c5b-8e35-c911f6e5922c</guid>
-      <pubDate>Wed, 02 Dec 2026 05:18:51 +0000</pubDate>
-      <description><![CDATA[<p>适配多类实验室设备，浙江人形 NAVIAI 推进化工检测自动化落地</p><p>标签: 中国石化, 浙江人形机器人创新中心</p>]]></description>
-      <category>中国石化</category>
+      <title><![CDATA[跳出通用定制之争 浙江人形“适配+”落地化工实验室]]></title>
+      <link>https://www.jiqizhixin.com/articles/f1f8a295-d846-4004-9ebb-a4d93c3899ab</link>
+      <guid>f1f8a295-d846-4004-9ebb-a4d93c3899ab</guid>
+      <pubDate>Thu, 03 Dec 2026 05:44:50 +0000</pubDate>
+      <description><![CDATA[<p>跳出通用定制之争 浙江人形“适配+”落地化工实验室</p><p>标签: 浙江人形机器人创新中心</p>]]></description>
       <category>浙江人形机器人创新中心</category>
     </item>
     <item>
-      <title><![CDATA[刚刚，DeepSeek开源！国产芯片扛起AI推理]]></title>
-      <link>https://www.jiqizhixin.com/articles/95888da5-325e-48fb-a7f8-98e66b189f4c</link>
-      <guid>95888da5-325e-48fb-a7f8-98e66b189f4c</guid>
-      <pubDate>Wed, 02 Dec 2026 05:18:53 +0000</pubDate>
-      <description><![CDATA[<p>刚刚，DeepSeek开源！国产芯片扛起AI推理</p><p>标签: DeepInfer, DeepSeek</p>]]></description>
-      <category>DeepInfer</category>
-      <category>DeepSeek</category>
+      <title><![CDATA[PICO发布全新MR旗舰产品PICO Space Pro，构建全新空间智能体验]]></title>
+      <link>https://www.jiqizhixin.com/articles/6cd23b9a-ff5c-4358-84b6-ce87a15b6cc4</link>
+      <guid>6cd23b9a-ff5c-4358-84b6-ce87a15b6cc4</guid>
+      <pubDate>Thu, 03 Dec 2026 05:44:51 +0000</pubDate>
+      <description><![CDATA[<p>PICO发布全新MR旗舰产品PICO Space Pro，构建全新空间智能体验</p><p>标签: 空间智能, VR</p>]]></description>
+      <category>空间智能</category>
+      <category>VR</category>
     </item>
     <item>
-      <title><![CDATA[整个领域知识塞进单Agent上下文？Einsia AI开源AI Scientist高质量知识库InsightPro]]></title>
-      <link>https://www.jiqizhixin.com/articles/87556516-8248-409a-a749-a775e4289f8f</link>
-      <guid>87556516-8248-409a-a749-a775e4289f8f</guid>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>整个领域知识塞进单Agent上下文？Einsia AI开源AI Scientist高质量知识库InsightPro</p><p>标签: InsightPro, Einsia AI</p>]]></description>
-      <category>InsightPro</category>
-      <category>Einsia AI</category>
+      <title><![CDATA[AI 大模型太耗电？中国科大团队让 DeepSeek 推理 GPU 能耗直降 42.2%]]></title>
+      <link>https://www.jiqizhixin.com/articles/cdb7b6c8-7f15-44ea-80b3-aefb244be1b6</link>
+      <guid>cdb7b6c8-7f15-44ea-80b3-aefb244be1b6</guid>
+      <pubDate>Thu, 03 Dec 2026 05:45:20 +0000</pubDate>
+      <description><![CDATA[<p>AI 大模型太耗电？中国科大团队让 DeepSeek 推理 GPU 能耗直降 42.2%</p><p>标签: EMO（Energy Modeling and Optimization）, 中国科学技术大学</p>]]></description>
+      <category>EMO（Energy Modeling and Optimization）</category>
+      <category>中国科学技术大学</category>
     </item>
     <item>
-      <title><![CDATA[Amazon提出CompoundingKernel：上千智能体从零写GPU算子，包揽英伟达三榜第一]]></title>
-      <link>https://www.jiqizhixin.com/articles/b3057788-abb3-4b5b-849e-2f005bb3da15</link>
-      <guid>b3057788-abb3-4b5b-849e-2f005bb3da15</guid>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>Amazon提出CompoundingKernel：上千智能体从零写GPU算子，包揽英伟达三榜第一</p><p>标签: Amazon, CompoundingKernel</p>]]></description>
-      <category>Amazon</category>
-      <category>CompoundingKernel</category>
+      <title><![CDATA[零隙智能×奇点逃逸：让智能体优化推理引擎，330亿参数视频模型最快每3秒产出一条5秒视频]]></title>
+      <link>https://www.jiqizhixin.com/articles/d56c9403-9cf5-4cd1-ad6f-250e1d9d53fd</link>
+      <guid>d56c9403-9cf5-4cd1-ad6f-250e1d9d53fd</guid>
+      <pubDate>Thu, 03 Dec 2026 05:45:49 +0000</pubDate>
+      <description><![CDATA[<p>零隙智能×奇点逃逸：让智能体优化推理引擎，330亿参数视频模型最快每3秒产出一条5秒视频</p><p>标签: 奇点逃逸, 零隙智能</p>]]></description>
+      <category>奇点逃逸</category>
+      <category>零隙智能</category>
     </item>
     <item>
-      <title><![CDATA[具身智能国标启动 浙江人形SPIRE 2.0加速“脑进化”]]></title>
-      <link>https://www.jiqizhixin.com/articles/cac8b2a0-792e-4576-97c9-26d81360c14e</link>
-      <guid>cac8b2a0-792e-4576-97c9-26d81360c14e</guid>
-      <pubDate>Tue, 01 Dec 2026 07:58:35 +0000</pubDate>
-      <description><![CDATA[<p>具身智能国标启动 浙江人形SPIRE 2.0加速“脑进化”</p><p>标签: SPIRE 2.0, 浙江人形机器人创新中心, 具身智能</p>]]></description>
-      <category>SPIRE 2.0</category>
-      <category>浙江人形机器人创新中心</category>
-      <category>具身智能</category>
+      <title><![CDATA[刚刚，Claude 又解决了一个世纪数学难题！发现希尔伯特空间不变子空间问题反例]]></title>
+      <link>https://www.jiqizhixin.com/articles/45bfa7b7-b4a5-4721-8d55-576f1aa313fe</link>
+      <guid>45bfa7b7-b4a5-4721-8d55-576f1aa313fe</guid>
+      <pubDate>Thu, 03 Dec 2026 05:46:19 +0000</pubDate>
+      <description><![CDATA[<p>刚刚，Claude 又解决了一个世纪数学难题！发现希尔伯特空间不变子空间问题反例</p><p>标签: Claude, Anthropic</p>]]></description>
+      <category>Claude</category>
+      <category>Anthropic</category>
     </item>
     <item>
-      <title><![CDATA[刚刚，阶跃发布新一代旗舰模型Step 5！一手实测来了]]></title>
-      <link>https://www.jiqizhixin.com/articles/b261322a-a2cf-4708-aed5-ea0a67a558b4</link>
-      <guid>b261322a-a2cf-4708-aed5-ea0a67a558b4</guid>
-      <pubDate>Tue, 01 Dec 2026 07:58:35 +0000</pubDate>
-      <description><![CDATA[<p>刚刚，阶跃发布新一代旗舰模型Step 5！一手实测来了</p><p>标签: Step 5, 阶跃星辰</p>]]></description>
-      <category>Step 5</category>
-      <category>阶跃星辰</category>
+      <title><![CDATA[不上真机，如何评测等离子体控制器？香港大学、卡内基梅隆大学提出离线强化学习基准RL4F]]></title>
+      <link>https://www.jiqizhixin.com/articles/01a9ef8f-b3db-47f1-8b17-f0417da1745f</link>
+      <guid>01a9ef8f-b3db-47f1-8b17-f0417da1745f</guid>
+      <pubDate>Thu, 03 Dec 2026 05:46:51 +0000</pubDate>
+      <description><![CDATA[<p>不上真机，如何评测等离子体控制器？香港大学、卡内基梅隆大学提出离线强化学习基准RL4F</p><p>标签: RL4F, 卡内基梅隆大学, 香港大学</p>]]></description>
+      <category>RL4F</category>
+      <category>卡内基梅隆大学</category>
+      <category>香港大学</category>
     </item>
     <item>
-      <title><![CDATA[一架钢琴，912种考验：OmniPiano给具身智能出了一道难题]]></title>
-      <link>https://www.jiqizhixin.com/articles/62326812-cff9-4315-a166-a480f2d86198</link>
-      <guid>62326812-cff9-4315-a166-a480f2d86198</guid>
-      <pubDate>Tue, 01 Dec 2026 07:59:03 +0000</pubDate>
-      <description><![CDATA[<p>一架钢琴，912种考验：OmniPiano给具身智能出了一道难题</p><p>标签: 上海交通大学, 加州大学伯克利分校, OmniPiano</p>]]></description>
-      <category>上海交通大学</category>
-      <category>加州大学伯克利分校</category>
-      <category>OmniPiano</category>
+      <title><![CDATA[openPangu首发昇腾950低精度训练，全面解锁国产算力潜力]]></title>
+      <link>https://www.jiqizhixin.com/articles/a3cf044c-47cd-4da5-b62b-8b8bf2272337</link>
+      <guid>a3cf044c-47cd-4da5-b62b-8b8bf2272337</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>openPangu首发昇腾950低精度训练，全面解锁国产算力潜力</p><p>标签: 昇腾950, openPangu</p>]]></description>
+      <category>昇腾950</category>
+      <category>openPangu</category>
     </item>
     <item>
-      <title><![CDATA[Molecule.one与Google合作搭建AI实验室，31天验证新化学合成路线]]></title>
-      <link>https://www.jiqizhixin.com/articles/764afe73-92e8-4f6e-b3c2-17b165e6b811</link>
-      <guid>764afe73-92e8-4f6e-b3c2-17b165e6b811</guid>
-      <pubDate>Tue, 01 Dec 2026 07:59:04 +0000</pubDate>
-      <description><![CDATA[<p>Molecule.one与Google合作搭建AI实验室，31天验证新化学合成路线</p><p>标签: AI for Science（AI4S）, Google DeepMind, Molecule.one</p>]]></description>
+      <title><![CDATA[GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场]]></title>
+      <link>https://www.jiqizhixin.com/articles/b774df7e-c92d-48c1-ad19-b9bee5c69370</link>
+      <guid>b774df7e-c92d-48c1-ad19-b9bee5c69370</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场</p><p>标签: AI开源, B 站</p>]]></description>
+      <category>AI开源</category>
+      <category>B 站</category>
+    </item>
+    <item>
+      <title><![CDATA[可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环]]></title>
+      <link>https://www.jiqizhixin.com/articles/ab376109-faae-4bf4-b33e-2422f014bd23</link>
+      <guid>ab376109-faae-4bf4-b33e-2422f014bd23</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环</p><p>标签: VibeVideoAgent, 可灵 AI</p>]]></description>
+      <category>VibeVideoAgent</category>
+      <category>可灵 AI</category>
+    </item>
+    <item>
+      <title><![CDATA[科研国家队联合腾讯WorkBuddy共建AI4S生态]]></title>
+      <link>https://www.jiqizhixin.com/articles/8a238126-5944-4dba-8541-1b8f475a90e3</link>
+      <guid>8a238126-5944-4dba-8541-1b8f475a90e3</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>科研国家队联合腾讯WorkBuddy共建AI4S生态</p><p>标签: AI for Science（AI4S）, WorkBuddy, 腾讯</p>]]></description>
       <category>AI for Science（AI4S）</category>
-      <category>Google DeepMind</category>
-      <category>Molecule.one</category>
+      <category>WorkBuddy</category>
+      <category>腾讯</category>
+    </item>
+    <item>
+      <title><![CDATA[Scaling时代，快手短视频推荐也给出了最优解]]></title>
+      <link>https://www.jiqizhixin.com/articles/f16b7aa8-da00-419e-bc08-84ee9b6d4592</link>
+      <guid>f16b7aa8-da00-419e-bc08-84ee9b6d4592</guid>
+      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>Scaling时代，快手短视频推荐也给出了最优解</p><p>标签: 快手, Scaling Law</p>]]></description>
+      <category>快手</category>
+      <category>Scaling Law</category>
     </item>
   </channel>
 </rss>
