@@ -4,8 +4,76 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:31:16 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[康奈尔教授劝退：2027年，多数人没必要读AI博士]]></title>
+      <link>https://www.jiqizhixin.com/articles/1c3c1347-4577-496d-9a06-f42bf661f2d5</link>
+      <guid>1c3c1347-4577-496d-9a06-f42bf661f2d5</guid>
+      <pubDate>Fri, 04 Dec 2026 16:29:53 +0000</pubDate>
+      <description><![CDATA[<p>康奈尔教授劝退：2027年，多数人没必要读AI博士</p><p>标签: AI博士, Pratyush Maini, 康奈尔科技学院</p>]]></description>
+      <category>AI博士</category>
+      <category>Pratyush Maini</category>
+      <category>康奈尔科技学院</category>
+    </item>
+    <item>
+      <title><![CDATA[LoopTitan逐层拆开爆火的Looped MoE，参数复用几乎没出力]]></title>
+      <link>https://www.jiqizhixin.com/articles/37658e8f-a3d2-43f7-b09d-01037444ffb1</link>
+      <guid>37658e8f-a3d2-43f7-b09d-01037444ffb1</guid>
+      <pubDate>Fri, 04 Dec 2026 16:29:53 +0000</pubDate>
+      <description><![CDATA[<p>LoopTitan逐层拆开爆火的Looped MoE，参数复用几乎没出力</p><p>标签: LoopTitan, 上海人工智能实验室</p>]]></description>
+      <category>LoopTitan</category>
+      <category>上海人工智能实验室</category>
+    </item>
+    <item>
+      <title><![CDATA[实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题]]></title>
+      <link>https://www.jiqizhixin.com/articles/ec5f0bd2-eb02-4690-9034-c3576c68e47c</link>
+      <guid>ec5f0bd2-eb02-4690-9034-c3576c68e47c</guid>
+      <pubDate>Fri, 04 Dec 2026 16:30:21 +0000</pubDate>
+      <description><![CDATA[<p>实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题</p><p>标签: 太空智算仿真平台, AsterMind（星鉴）, 观宇芯算</p>]]></description>
+      <category>太空智算仿真平台</category>
+      <category>AsterMind（星鉴）</category>
+      <category>观宇芯算</category>
+    </item>
+    <item>
+      <title><![CDATA[尚未公开的密码学突破，让美国国家安全局紧急拉闸]]></title>
+      <link>https://www.jiqizhixin.com/articles/800b4fa1-985b-4616-86f1-9c27cd9cf291</link>
+      <guid>800b4fa1-985b-4616-86f1-9c27cd9cf291</guid>
+      <pubDate>Fri, 04 Dec 2026 16:30:21 +0000</pubDate>
+      <description><![CDATA[<p>尚未公开的密码学突破，让美国国家安全局紧急拉闸</p><p>标签: 量子密码, 密码学</p>]]></description>
+      <category>量子密码</category>
+      <category>密码学</category>
+    </item>
+    <item>
+      <title><![CDATA[视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野]]></title>
+      <link>https://www.jiqizhixin.com/articles/d012b415-6ed2-451d-9b0c-48996959ee1b</link>
+      <guid>d012b415-6ed2-451d-9b0c-48996959ee1b</guid>
+      <pubDate>Fri, 04 Dec 2026 16:30:49 +0000</pubDate>
+      <description><![CDATA[<p>视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野</p><p>标签: BAVO-Bench, A-FAR, X-Era AI Lab, 中山大学</p>]]></description>
+      <category>BAVO-Bench</category>
+      <category>A-FAR</category>
+      <category>X-Era AI Lab</category>
+      <category>中山大学</category>
+    </item>
+    <item>
+      <title><![CDATA[Nature丨量子计算进军生命科学，如何寻找它的用武之地]]></title>
+      <link>https://www.jiqizhixin.com/articles/336c61be-b9ce-40b9-bffa-4d698dd8132a</link>
+      <guid>336c61be-b9ce-40b9-bffa-4d698dd8132a</guid>
+      <pubDate>Fri, 04 Dec 2026 16:30:48 +0000</pubDate>
+      <description><![CDATA[<p>Nature丨量子计算进军生命科学，如何寻找它的用武之地</p><p>标签: AI for Science（AI4S）, 生命科学, 量子计算</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>生命科学</category>
+      <category>量子计算</category>
+    </item>
+    <item>
+      <title><![CDATA[亚马逊云科技年度技术合作伙伴奖揭晓，Anthropic获全球奖，OceanBase获大中华区奖]]></title>
+      <link>https://www.jiqizhixin.com/articles/d3b52fe4-0023-4015-b61d-3d674fc40231</link>
+      <guid>d3b52fe4-0023-4015-b61d-3d674fc40231</guid>
+      <pubDate>Fri, 04 Dec 2026 16:31:16 +0000</pubDate>
+      <description><![CDATA[<p>亚马逊云科技年度技术合作伙伴奖揭晓，Anthropic获全球奖，OceanBase获大中华区奖</p><p>标签: OceanBase, AI Infra</p>]]></description>
+      <category>OceanBase</category>
+      <category>AI Infra</category>
+    </item>
     <item>
       <title><![CDATA[一颗螺丝的难题：充足的业务上下文，是企业Agent可靠决策的根基]]></title>
       <link>https://www.jiqizhixin.com/articles/ddd6780e-260c-4b62-a46f-e5acbb575249</link>
@@ -52,62 +120,6 @@
       <category>AI安全</category>
       <category>开源</category>
       <category>DeepSeek</category>
-    </item>
-    <item>
-      <title><![CDATA[ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展]]></title>
-      <link>https://www.jiqizhixin.com/articles/faaf1478-ab26-4f6d-a313-d0ede8ef2ae0</link>
-      <guid>faaf1478-ab26-4f6d-a313-d0ede8ef2ae0</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展</p><p>标签: AI for Science（AI4S）, ChatGPT, OpenAI</p>]]></description>
-      <category>AI for Science（AI4S）</category>
-      <category>ChatGPT</category>
-      <category>OpenAI</category>
-    </item>
-    <item>
-      <title><![CDATA[这届「云计算春晚」，Agent站上C位]]></title>
-      <link>https://www.jiqizhixin.com/articles/15391f99-2240-4c93-a799-42f0b80e181c</link>
-      <guid>15391f99-2240-4c93-a799-42f0b80e181c</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>这届「云计算春晚」，Agent站上C位</p><p>标签: Ergo, 亚马逊云科技 re:Invent 大会</p>]]></description>
-      <category>Ergo</category>
-      <category>亚马逊云科技 re:Invent 大会</category>
-    </item>
-    <item>
-      <title><![CDATA[为机器人造出数万个世界，横扫15项导航SOTA]]></title>
-      <link>https://www.jiqizhixin.com/articles/d98638af-ca9e-456f-abd7-81948eb140e1</link>
-      <guid>d98638af-ca9e-456f-abd7-81948eb140e1</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>为机器人造出数万个世界，横扫15项导航SOTA</p><p>标签: LightNav-0.5, 通用导航模型, 亮源新创</p>]]></description>
-      <category>LightNav-0.5</category>
-      <category>通用导航模型</category>
-      <category>亮源新创</category>
-    </item>
-    <item>
-      <title><![CDATA[逼近GPT-6.1！VideoRSI让27B开源模型在自我进化中学会当导演]]></title>
-      <link>https://www.jiqizhixin.com/articles/a5cd7f95-aee6-4c48-9338-19cc0401c96d</link>
-      <guid>a5cd7f95-aee6-4c48-9338-19cc0401c96d</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>逼近GPT-6.1！VideoRSI让27B开源模型在自我进化中学会当导演</p><p>标签: VideoRSI, 南洋理工大学, 魔芯科技（KOKONI 3D）</p>]]></description>
-      <category>VideoRSI</category>
-      <category>南洋理工大学</category>
-      <category>魔芯科技（KOKONI 3D）</category>
-    </item>
-    <item>
-      <title><![CDATA[字节跳动奖学金名单公布！全球 24 人获奖，首次有本科生入选]]></title>
-      <link>https://www.jiqizhixin.com/articles/81001110-a65f-4181-a01c-ac3e3464c46a</link>
-      <guid>81001110-a65f-4181-a01c-ac3e3464c46a</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>字节跳动奖学金名单公布！全球 24 人获奖，首次有本科生入选</p><p>标签: 2026 字节跳动奖学金, 字节跳动</p>]]></description>
-      <category>2026 字节跳动奖学金</category>
-      <category>字节跳动</category>
-    </item>
-    <item>
-      <title><![CDATA[跳出通用定制之争 浙江人形“适配+”落地化工实验室]]></title>
-      <link>https://www.jiqizhixin.com/articles/f1f8a295-d846-4004-9ebb-a4d93c3899ab</link>
-      <guid>f1f8a295-d846-4004-9ebb-a4d93c3899ab</guid>
-      <pubDate>Thu, 03 Dec 2026 05:44:50 +0000</pubDate>
-      <description><![CDATA[<p>跳出通用定制之争 浙江人形“适配+”落地化工实验室</p><p>标签: 浙江人形机器人创新中心</p>]]></description>
-      <category>浙江人形机器人创新中心</category>
     </item>
   </channel>
 </rss>
