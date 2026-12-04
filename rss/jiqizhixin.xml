@@ -4,8 +4,103 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:48:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:30:38 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[一颗螺丝的难题：充足的业务上下文，是企业Agent可靠决策的根基]]></title>
+      <link>https://www.jiqizhixin.com/articles/ddd6780e-260c-4b62-a46f-e5acbb575249</link>
+      <guid>ddd6780e-260c-4b62-a46f-e5acbb575249</guid>
+      <pubDate>Fri, 04 Dec 2026 06:27:31 +0000</pubDate>
+      <description><![CDATA[<p>一颗螺丝的难题：充足的业务上下文，是企业Agent可靠决策的根基</p><p>标签: 企业知识服务引擎, TextIn, 合合信息</p>]]></description>
+      <category>企业知识服务引擎</category>
+      <category>TextIn</category>
+      <category>合合信息</category>
+    </item>
+    <item>
+      <title><![CDATA[把世界模型倒过来用：一段第一视角视频，6.7秒读出人的两只手在干什么]]></title>
+      <link>https://www.jiqizhixin.com/articles/007d068a-3ad4-49c3-9bff-b112c830faf9</link>
+      <guid>007d068a-3ad4-49c3-9bff-b112c830faf9</guid>
+      <pubDate>Fri, 04 Dec 2026 06:27:32 +0000</pubDate>
+      <description><![CDATA[<p>把世界模型倒过来用：一段第一视角视频，6.7秒读出人的两只手在干什么</p><p>标签: DexGEM Lab, 灵巧智能</p>]]></description>
+      <category>DexGEM Lab</category>
+      <category>灵巧智能</category>
+    </item>
+    <item>
+      <title><![CDATA[一核两翼：安徽脑机接口的起跑线与窗口期]]></title>
+      <link>https://www.jiqizhixin.com/articles/47861c5c-21c1-49ae-b341-11a6b3c6dbc6</link>
+      <guid>47861c5c-21c1-49ae-b341-11a6b3c6dbc6</guid>
+      <pubDate>Fri, 04 Dec 2026 06:28:01 +0000</pubDate>
+      <description><![CDATA[<p>一核两翼：安徽脑机接口的起跑线与窗口期</p><p>标签: 中国科学技术大学, 脑机接口</p>]]></description>
+      <category>中国科学技术大学</category>
+      <category>脑机接口</category>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI刚官宣原生造蛋白？实测50道造药题，GPT-6和Claude全翻车]]></title>
+      <link>https://www.jiqizhixin.com/articles/a1e9967b-cb65-4103-afab-321175e45d3e</link>
+      <guid>a1e9967b-cb65-4103-afab-321175e45d3e</guid>
+      <pubDate>Fri, 04 Dec 2026 06:28:01 +0000</pubDate>
+      <description><![CDATA[<p>OpenAI刚官宣原生造蛋白？实测50道造药题，GPT-6和Claude全翻车</p><p>标签: AI4Science, Anew Labs</p>]]></description>
+      <category>AI4Science</category>
+      <category>Anew Labs</category>
+    </item>
+    <item>
+      <title><![CDATA[DeepSeek首次划定AI安全红线，先进模型或限制开源]]></title>
+      <link>https://www.jiqizhixin.com/articles/c0ae77df-62e5-4885-a986-3ad36a34c87a</link>
+      <guid>c0ae77df-62e5-4885-a986-3ad36a34c87a</guid>
+      <pubDate>Fri, 04 Dec 2026 06:28:31 +0000</pubDate>
+      <description><![CDATA[<p>DeepSeek首次划定AI安全红线，先进模型或限制开源</p><p>标签: AI安全, 开源, DeepSeek</p>]]></description>
+      <category>AI安全</category>
+      <category>开源</category>
+      <category>DeepSeek</category>
+    </item>
+    <item>
+      <title><![CDATA[ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展]]></title>
+      <link>https://www.jiqizhixin.com/articles/faaf1478-ab26-4f6d-a313-d0ede8ef2ae0</link>
+      <guid>faaf1478-ab26-4f6d-a313-d0ede8ef2ae0</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展</p><p>标签: AI for Science（AI4S）, ChatGPT, OpenAI</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>ChatGPT</category>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title><![CDATA[这届「云计算春晚」，Agent站上C位]]></title>
+      <link>https://www.jiqizhixin.com/articles/15391f99-2240-4c93-a799-42f0b80e181c</link>
+      <guid>15391f99-2240-4c93-a799-42f0b80e181c</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>这届「云计算春晚」，Agent站上C位</p><p>标签: Ergo, 亚马逊云科技 re:Invent 大会</p>]]></description>
+      <category>Ergo</category>
+      <category>亚马逊云科技 re:Invent 大会</category>
+    </item>
+    <item>
+      <title><![CDATA[为机器人造出数万个世界，横扫15项导航SOTA]]></title>
+      <link>https://www.jiqizhixin.com/articles/d98638af-ca9e-456f-abd7-81948eb140e1</link>
+      <guid>d98638af-ca9e-456f-abd7-81948eb140e1</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>为机器人造出数万个世界，横扫15项导航SOTA</p><p>标签: LightNav-0.5, 通用导航模型, 亮源新创</p>]]></description>
+      <category>LightNav-0.5</category>
+      <category>通用导航模型</category>
+      <category>亮源新创</category>
+    </item>
+    <item>
+      <title><![CDATA[逼近GPT-6.1！VideoRSI让27B开源模型在自我进化中学会当导演]]></title>
+      <link>https://www.jiqizhixin.com/articles/a5cd7f95-aee6-4c48-9338-19cc0401c96d</link>
+      <guid>a5cd7f95-aee6-4c48-9338-19cc0401c96d</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>逼近GPT-6.1！VideoRSI让27B开源模型在自我进化中学会当导演</p><p>标签: VideoRSI, 南洋理工大学, 魔芯科技（KOKONI 3D）</p>]]></description>
+      <category>VideoRSI</category>
+      <category>南洋理工大学</category>
+      <category>魔芯科技（KOKONI 3D）</category>
+    </item>
+    <item>
+      <title><![CDATA[字节跳动奖学金名单公布！全球 24 人获奖，首次有本科生入选]]></title>
+      <link>https://www.jiqizhixin.com/articles/81001110-a65f-4181-a01c-ac3e3464c46a</link>
+      <guid>81001110-a65f-4181-a01c-ac3e3464c46a</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>字节跳动奖学金名单公布！全球 24 人获奖，首次有本科生入选</p><p>标签: 2026 字节跳动奖学金, 字节跳动</p>]]></description>
+      <category>2026 字节跳动奖学金</category>
+      <category>字节跳动</category>
+    </item>
     <item>
       <title><![CDATA[跳出通用定制之争 浙江人形“适配+”落地化工实验室]]></title>
       <link>https://www.jiqizhixin.com/articles/f1f8a295-d846-4004-9ebb-a4d93c3899ab</link>
@@ -13,98 +108,6 @@
       <pubDate>Thu, 03 Dec 2026 05:44:50 +0000</pubDate>
       <description><![CDATA[<p>跳出通用定制之争 浙江人形“适配+”落地化工实验室</p><p>标签: 浙江人形机器人创新中心</p>]]></description>
       <category>浙江人形机器人创新中心</category>
-    </item>
-    <item>
-      <title><![CDATA[PICO发布全新MR旗舰产品PICO Space Pro，构建全新空间智能体验]]></title>
-      <link>https://www.jiqizhixin.com/articles/6cd23b9a-ff5c-4358-84b6-ce87a15b6cc4</link>
-      <guid>6cd23b9a-ff5c-4358-84b6-ce87a15b6cc4</guid>
-      <pubDate>Thu, 03 Dec 2026 05:44:51 +0000</pubDate>
-      <description><![CDATA[<p>PICO发布全新MR旗舰产品PICO Space Pro，构建全新空间智能体验</p><p>标签: 空间智能, VR</p>]]></description>
-      <category>空间智能</category>
-      <category>VR</category>
-    </item>
-    <item>
-      <title><![CDATA[AI 大模型太耗电？中国科大团队让 DeepSeek 推理 GPU 能耗直降 42.2%]]></title>
-      <link>https://www.jiqizhixin.com/articles/cdb7b6c8-7f15-44ea-80b3-aefb244be1b6</link>
-      <guid>cdb7b6c8-7f15-44ea-80b3-aefb244be1b6</guid>
-      <pubDate>Thu, 03 Dec 2026 05:45:20 +0000</pubDate>
-      <description><![CDATA[<p>AI 大模型太耗电？中国科大团队让 DeepSeek 推理 GPU 能耗直降 42.2%</p><p>标签: EMO（Energy Modeling and Optimization）, 中国科学技术大学</p>]]></description>
-      <category>EMO（Energy Modeling and Optimization）</category>
-      <category>中国科学技术大学</category>
-    </item>
-    <item>
-      <title><![CDATA[零隙智能×奇点逃逸：让智能体优化推理引擎，330亿参数视频模型最快每3秒产出一条5秒视频]]></title>
-      <link>https://www.jiqizhixin.com/articles/d56c9403-9cf5-4cd1-ad6f-250e1d9d53fd</link>
-      <guid>d56c9403-9cf5-4cd1-ad6f-250e1d9d53fd</guid>
-      <pubDate>Thu, 03 Dec 2026 05:45:49 +0000</pubDate>
-      <description><![CDATA[<p>零隙智能×奇点逃逸：让智能体优化推理引擎，330亿参数视频模型最快每3秒产出一条5秒视频</p><p>标签: 奇点逃逸, 零隙智能</p>]]></description>
-      <category>奇点逃逸</category>
-      <category>零隙智能</category>
-    </item>
-    <item>
-      <title><![CDATA[刚刚，Claude 又解决了一个世纪数学难题！发现希尔伯特空间不变子空间问题反例]]></title>
-      <link>https://www.jiqizhixin.com/articles/45bfa7b7-b4a5-4721-8d55-576f1aa313fe</link>
-      <guid>45bfa7b7-b4a5-4721-8d55-576f1aa313fe</guid>
-      <pubDate>Thu, 03 Dec 2026 05:46:19 +0000</pubDate>
-      <description><![CDATA[<p>刚刚，Claude 又解决了一个世纪数学难题！发现希尔伯特空间不变子空间问题反例</p><p>标签: Claude, Anthropic</p>]]></description>
-      <category>Claude</category>
-      <category>Anthropic</category>
-    </item>
-    <item>
-      <title><![CDATA[不上真机，如何评测等离子体控制器？香港大学、卡内基梅隆大学提出离线强化学习基准RL4F]]></title>
-      <link>https://www.jiqizhixin.com/articles/01a9ef8f-b3db-47f1-8b17-f0417da1745f</link>
-      <guid>01a9ef8f-b3db-47f1-8b17-f0417da1745f</guid>
-      <pubDate>Thu, 03 Dec 2026 05:46:51 +0000</pubDate>
-      <description><![CDATA[<p>不上真机，如何评测等离子体控制器？香港大学、卡内基梅隆大学提出离线强化学习基准RL4F</p><p>标签: RL4F, 卡内基梅隆大学, 香港大学</p>]]></description>
-      <category>RL4F</category>
-      <category>卡内基梅隆大学</category>
-      <category>香港大学</category>
-    </item>
-    <item>
-      <title><![CDATA[openPangu首发昇腾950低精度训练，全面解锁国产算力潜力]]></title>
-      <link>https://www.jiqizhixin.com/articles/a3cf044c-47cd-4da5-b62b-8b8bf2272337</link>
-      <guid>a3cf044c-47cd-4da5-b62b-8b8bf2272337</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>openPangu首发昇腾950低精度训练，全面解锁国产算力潜力</p><p>标签: 昇腾950, openPangu</p>]]></description>
-      <category>昇腾950</category>
-      <category>openPangu</category>
-    </item>
-    <item>
-      <title><![CDATA[GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场]]></title>
-      <link>https://www.jiqizhixin.com/articles/b774df7e-c92d-48c1-ad19-b9bee5c69370</link>
-      <guid>b774df7e-c92d-48c1-ad19-b9bee5c69370</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场</p><p>标签: AI开源, B 站</p>]]></description>
-      <category>AI开源</category>
-      <category>B 站</category>
-    </item>
-    <item>
-      <title><![CDATA[可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环]]></title>
-      <link>https://www.jiqizhixin.com/articles/ab376109-faae-4bf4-b33e-2422f014bd23</link>
-      <guid>ab376109-faae-4bf4-b33e-2422f014bd23</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环</p><p>标签: VibeVideoAgent, 可灵 AI</p>]]></description>
-      <category>VibeVideoAgent</category>
-      <category>可灵 AI</category>
-    </item>
-    <item>
-      <title><![CDATA[科研国家队联合腾讯WorkBuddy共建AI4S生态]]></title>
-      <link>https://www.jiqizhixin.com/articles/8a238126-5944-4dba-8541-1b8f475a90e3</link>
-      <guid>8a238126-5944-4dba-8541-1b8f475a90e3</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>科研国家队联合腾讯WorkBuddy共建AI4S生态</p><p>标签: AI for Science（AI4S）, WorkBuddy, 腾讯</p>]]></description>
-      <category>AI for Science（AI4S）</category>
-      <category>WorkBuddy</category>
-      <category>腾讯</category>
-    </item>
-    <item>
-      <title><![CDATA[Scaling时代，快手短视频推荐也给出了最优解]]></title>
-      <link>https://www.jiqizhixin.com/articles/f16b7aa8-da00-419e-bc08-84ee9b6d4592</link>
-      <guid>f16b7aa8-da00-419e-bc08-84ee9b6d4592</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>Scaling时代，快手短视频推荐也给出了最优解</p><p>标签: 快手, Scaling Law</p>]]></description>
-      <category>快手</category>
-      <category>Scaling Law</category>
     </item>
   </channel>
 </rss>
