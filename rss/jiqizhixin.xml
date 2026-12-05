@@ -4,8 +4,96 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:54:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:32:05 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了]]></title>
+      <link>https://www.jiqizhixin.com/articles/cf9994b3-2ee5-4c71-af36-68688ca25601</link>
+      <guid>cf9994b3-2ee5-4c71-af36-68688ca25601</guid>
+      <pubDate>Sat, 05 Dec 2026 18:30:12 +0000</pubDate>
+      <description><![CDATA[<p>刚刚，OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐了</p><p>标签: 庞加莱猜想, OpenAI</p>]]></description>
+      <category>庞加莱猜想</category>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title><![CDATA[纯视觉模型能做文本推理吗？]]></title>
+      <link>https://www.jiqizhixin.com/articles/640c9de0-0b06-4ee0-a115-2c828510224d</link>
+      <guid>640c9de0-0b06-4ee0-a115-2c828510224d</guid>
+      <pubDate>Sat, 05 Dec 2026 18:30:12 +0000</pubDate>
+      <description><![CDATA[<p>纯视觉模型能做文本推理吗？</p><p>标签: Pixel is All You Need, 上海创智学院, 上海交通大学</p>]]></description>
+      <category>Pixel is All You Need</category>
+      <category>上海创智学院</category>
+      <category>上海交通大学</category>
+    </item>
+    <item>
+      <title><![CDATA[亚马逊拿出1亿美元押注Lila Sciences：让AI寻找下一代新材料]]></title>
+      <link>https://www.jiqizhixin.com/articles/c02824dd-48b2-4358-8d0c-37435b08c3f7</link>
+      <guid>c02824dd-48b2-4358-8d0c-37435b08c3f7</guid>
+      <pubDate>Sat, 05 Dec 2026 18:30:40 +0000</pubDate>
+      <description><![CDATA[<p>亚马逊拿出1亿美元押注Lila Sciences：让AI寻找下一代新材料</p><p>标签: AI for Science（AI4S）, Lila Sciences, Amazon Discovery Labs, 亚马逊</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>Lila Sciences</category>
+      <category>Amazon Discovery Labs</category>
+      <category>亚马逊</category>
+    </item>
+    <item>
+      <title><![CDATA[NeurIPS 2026 Spotlight｜何恺明JiT之后，清华揭示：为什么预测原图能成功，预测速度却会崩溃？]]></title>
+      <link>https://www.jiqizhixin.com/articles/c8fcad5e-5943-40ee-8dc3-fa0cf6802c86</link>
+      <guid>c8fcad5e-5943-40ee-8dc3-fa0cf6802c86</guid>
+      <pubDate>Sat, 05 Dec 2026 18:30:41 +0000</pubDate>
+      <description><![CDATA[<p>NeurIPS 2026 Spotlight｜何恺明JiT之后，清华揭示：为什么预测原图能成功，预测速度却会崩溃？</p><p>标签: 上海期智研究院, 清华大学, NeurIPS 2026 Spotlight</p>]]></description>
+      <category>上海期智研究院</category>
+      <category>清华大学</category>
+      <category>NeurIPS 2026 Spotlight</category>
+    </item>
+    <item>
+      <title><![CDATA[P=BQP传言引爆全网，OpenAI科学家紧急辟谣]]></title>
+      <link>https://www.jiqizhixin.com/articles/dd7cd90f-faec-435f-9a63-8a2ebde0c78c</link>
+      <guid>dd7cd90f-faec-435f-9a63-8a2ebde0c78c</guid>
+      <pubDate>Sat, 05 Dec 2026 18:31:09 +0000</pubDate>
+      <description><![CDATA[<p>P=BQP传言引爆全网，OpenAI科学家紧急辟谣</p><p>标签: Dan Roberts, P = BQP, OpenAI</p>]]></description>
+      <category>Dan Roberts</category>
+      <category>P = BQP</category>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title><![CDATA[别再把AI当外星生物：DeepMind新论文反击末日论]]></title>
+      <link>https://www.jiqizhixin.com/articles/bed8b8c4-948e-41e4-87de-7d8d1d674463</link>
+      <guid>bed8b8c4-948e-41e4-87de-7d8d1d674463</guid>
+      <pubDate>Sat, 05 Dec 2026 18:31:11 +0000</pubDate>
+      <description><![CDATA[<p>别再把AI当外星生物：DeepMind新论文反击末日论</p><p>标签: 通用人工智能（AGI）, Sébastien Krier, 谷歌 DeepMind</p>]]></description>
+      <category>通用人工智能（AGI）</category>
+      <category>Sébastien Krier</category>
+      <category>谷歌 DeepMind</category>
+    </item>
+    <item>
+      <title><![CDATA[NeurIPS 2026｜抛弃Mask，拥抱语音Token几何！GibbsTTS为度量诱导的离散流匹配补上两块关键拼图]]></title>
+      <link>https://www.jiqizhixin.com/articles/140dea60-740a-43c3-8d1b-de0cc64c00f2</link>
+      <guid>140dea60-740a-43c3-8d1b-de0cc64c00f2</guid>
+      <pubDate>Sat, 05 Dec 2026 18:31:37 +0000</pubDate>
+      <description><![CDATA[<p>NeurIPS 2026｜抛弃Mask，拥抱语音Token几何！GibbsTTS为度量诱导的离散流匹配补上两块关键拼图</p><p>标签: GibbsTTS, NeurIPS 2026</p>]]></description>
+      <category>GibbsTTS</category>
+      <category>NeurIPS 2026</category>
+    </item>
+    <item>
+      <title><![CDATA[刚刚，Anthropic罕见公开损失曲线，曝光3代超强内部模型]]></title>
+      <link>https://www.jiqizhixin.com/articles/50815346-f672-4d7e-aa78-986d28866a64</link>
+      <guid>50815346-f672-4d7e-aa78-986d28866a64</guid>
+      <pubDate>Sat, 05 Dec 2026 18:31:39 +0000</pubDate>
+      <description><![CDATA[<p>刚刚，Anthropic罕见公开损失曲线，曝光3代超强内部模型</p><p>标签: 损失曲线, Sam McCandlish, Anthropic</p>]]></description>
+      <category>损失曲线</category>
+      <category>Sam McCandlish</category>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title><![CDATA[谷歌12万美元狂跑47万次机器人实验，得出7条黄金法则！具身Harness工程来了]]></title>
+      <link>https://www.jiqizhixin.com/articles/66d29446-60d7-4a9f-98ee-01d7a3842417</link>
+      <guid>66d29446-60d7-4a9f-98ee-01d7a3842417</guid>
+      <pubDate>Sat, 05 Dec 2026 18:32:05 +0000</pubDate>
+      <description><![CDATA[<p>谷歌12万美元狂跑47万次机器人实验，得出7条黄金法则！具身Harness工程来了</p><p>标签: X-Harness, 谷歌（Google）</p>]]></description>
+      <category>X-Harness</category>
+      <category>谷歌（Google）</category>
+    </item>
     <item>
       <title><![CDATA[康奈尔教授劝退：2027年，多数人没必要读AI博士]]></title>
       <link>https://www.jiqizhixin.com/articles/1c3c1347-4577-496d-9a06-f42bf661f2d5</link>
@@ -34,92 +122,6 @@
       <category>太空智算仿真平台</category>
       <category>AsterMind（星鉴）</category>
       <category>观宇芯算</category>
-    </item>
-    <item>
-      <title><![CDATA[尚未公开的密码学突破，让美国国家安全局紧急拉闸]]></title>
-      <link>https://www.jiqizhixin.com/articles/800b4fa1-985b-4616-86f1-9c27cd9cf291</link>
-      <guid>800b4fa1-985b-4616-86f1-9c27cd9cf291</guid>
-      <pubDate>Fri, 04 Dec 2026 16:30:21 +0000</pubDate>
-      <description><![CDATA[<p>尚未公开的密码学突破，让美国国家安全局紧急拉闸</p><p>标签: 量子密码, 密码学</p>]]></description>
-      <category>量子密码</category>
-      <category>密码学</category>
-    </item>
-    <item>
-      <title><![CDATA[视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野]]></title>
-      <link>https://www.jiqizhixin.com/articles/d012b415-6ed2-451d-9b0c-48996959ee1b</link>
-      <guid>d012b415-6ed2-451d-9b0c-48996959ee1b</guid>
-      <pubDate>Fri, 04 Dec 2026 16:30:49 +0000</pubDate>
-      <description><![CDATA[<p>视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野</p><p>标签: BAVO-Bench, A-FAR, X-Era AI Lab, 中山大学</p>]]></description>
-      <category>BAVO-Bench</category>
-      <category>A-FAR</category>
-      <category>X-Era AI Lab</category>
-      <category>中山大学</category>
-    </item>
-    <item>
-      <title><![CDATA[Nature丨量子计算进军生命科学，如何寻找它的用武之地]]></title>
-      <link>https://www.jiqizhixin.com/articles/336c61be-b9ce-40b9-bffa-4d698dd8132a</link>
-      <guid>336c61be-b9ce-40b9-bffa-4d698dd8132a</guid>
-      <pubDate>Fri, 04 Dec 2026 16:30:48 +0000</pubDate>
-      <description><![CDATA[<p>Nature丨量子计算进军生命科学，如何寻找它的用武之地</p><p>标签: AI for Science（AI4S）, 生命科学, 量子计算</p>]]></description>
-      <category>AI for Science（AI4S）</category>
-      <category>生命科学</category>
-      <category>量子计算</category>
-    </item>
-    <item>
-      <title><![CDATA[亚马逊云科技年度技术合作伙伴奖揭晓，Anthropic获全球奖，OceanBase获大中华区奖]]></title>
-      <link>https://www.jiqizhixin.com/articles/d3b52fe4-0023-4015-b61d-3d674fc40231</link>
-      <guid>d3b52fe4-0023-4015-b61d-3d674fc40231</guid>
-      <pubDate>Fri, 04 Dec 2026 16:31:16 +0000</pubDate>
-      <description><![CDATA[<p>亚马逊云科技年度技术合作伙伴奖揭晓，Anthropic获全球奖，OceanBase获大中华区奖</p><p>标签: OceanBase, AI Infra</p>]]></description>
-      <category>OceanBase</category>
-      <category>AI Infra</category>
-    </item>
-    <item>
-      <title><![CDATA[一颗螺丝的难题：充足的业务上下文，是企业Agent可靠决策的根基]]></title>
-      <link>https://www.jiqizhixin.com/articles/ddd6780e-260c-4b62-a46f-e5acbb575249</link>
-      <guid>ddd6780e-260c-4b62-a46f-e5acbb575249</guid>
-      <pubDate>Fri, 04 Dec 2026 06:27:31 +0000</pubDate>
-      <description><![CDATA[<p>一颗螺丝的难题：充足的业务上下文，是企业Agent可靠决策的根基</p><p>标签: 企业知识服务引擎, TextIn, 合合信息</p>]]></description>
-      <category>企业知识服务引擎</category>
-      <category>TextIn</category>
-      <category>合合信息</category>
-    </item>
-    <item>
-      <title><![CDATA[把世界模型倒过来用：一段第一视角视频，6.7秒读出人的两只手在干什么]]></title>
-      <link>https://www.jiqizhixin.com/articles/007d068a-3ad4-49c3-9bff-b112c830faf9</link>
-      <guid>007d068a-3ad4-49c3-9bff-b112c830faf9</guid>
-      <pubDate>Fri, 04 Dec 2026 06:27:32 +0000</pubDate>
-      <description><![CDATA[<p>把世界模型倒过来用：一段第一视角视频，6.7秒读出人的两只手在干什么</p><p>标签: DexGEM Lab, 灵巧智能</p>]]></description>
-      <category>DexGEM Lab</category>
-      <category>灵巧智能</category>
-    </item>
-    <item>
-      <title><![CDATA[一核两翼：安徽脑机接口的起跑线与窗口期]]></title>
-      <link>https://www.jiqizhixin.com/articles/47861c5c-21c1-49ae-b341-11a6b3c6dbc6</link>
-      <guid>47861c5c-21c1-49ae-b341-11a6b3c6dbc6</guid>
-      <pubDate>Fri, 04 Dec 2026 06:28:01 +0000</pubDate>
-      <description><![CDATA[<p>一核两翼：安徽脑机接口的起跑线与窗口期</p><p>标签: 中国科学技术大学, 脑机接口</p>]]></description>
-      <category>中国科学技术大学</category>
-      <category>脑机接口</category>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI刚官宣原生造蛋白？实测50道造药题，GPT-6和Claude全翻车]]></title>
-      <link>https://www.jiqizhixin.com/articles/a1e9967b-cb65-4103-afab-321175e45d3e</link>
-      <guid>a1e9967b-cb65-4103-afab-321175e45d3e</guid>
-      <pubDate>Fri, 04 Dec 2026 06:28:01 +0000</pubDate>
-      <description><![CDATA[<p>OpenAI刚官宣原生造蛋白？实测50道造药题，GPT-6和Claude全翻车</p><p>标签: AI4Science, Anew Labs</p>]]></description>
-      <category>AI4Science</category>
-      <category>Anew Labs</category>
-    </item>
-    <item>
-      <title><![CDATA[DeepSeek首次划定AI安全红线，先进模型或限制开源]]></title>
-      <link>https://www.jiqizhixin.com/articles/c0ae77df-62e5-4885-a986-3ad36a34c87a</link>
-      <guid>c0ae77df-62e5-4885-a986-3ad36a34c87a</guid>
-      <pubDate>Fri, 04 Dec 2026 06:28:31 +0000</pubDate>
-      <description><![CDATA[<p>DeepSeek首次划定AI安全红线，先进模型或限制开源</p><p>标签: AI安全, 开源, DeepSeek</p>]]></description>
-      <category>AI安全</category>
-      <category>开源</category>
-      <category>DeepSeek</category>
     </item>
   </channel>
 </rss>
