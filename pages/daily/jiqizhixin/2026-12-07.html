@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>机器之心 - 2026年12月07日 文章列表</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 1.8em;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .header p {
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+        
+        .nav-links {
+            padding: 15px 30px;
+            background: #f9fafb;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .nav-link {
+            padding: 8px 16px;
+            background: white;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #374151;
+            transition: all 0.2s ease;
+        }
+        
+        .nav-link:hover {
+            background: #f3f4f6;
+            border-color: #9ca3af;
+        }
+        
+        .prev-link {
+            margin-right: auto;
+        }
+        
+        .next-link {
+            margin-left: auto;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .article {
+            border-bottom: 1px solid #e5e7eb;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+        }
+        
+        .article:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        .article-header {
+            cursor: pointer;
+            padding: 10px 0;
+            transition: background 0.2s ease;
+        }
+        
+        .article-header:hover {
+            background: #f9fafb;
+            margin: 0 -10px;
+            padding: 10px;
+            border-radius: 6px;
+        }
+        
+        .article-title {
+            font-size: 1.2em;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .article-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.9em;
+            color: #6b7280;
+            align-items: center;
+        }
+        
+        .article-time {
+            background: #e5e7eb;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        
+        .article-link a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .article-link a:hover {
+            text-decoration: underline;
+        }
+        
+        .article-content {
+            margin-top: 15px;
+            padding: 15px;
+            background: #f9fafb;
+            border-radius: 6px;
+            border-left: 3px solid #667eea;
+        }
+        
+        .article-summary {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .article-full {
+            color: #374151;
+        }
+        
+        .article-full img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        
+        .article-full p {
+            margin-bottom: 10px;
+        }
+        
+        .no-articles {
+            text-align: center;
+            padding: 60px 20px;
+            color: #6b7280;
+        }
+        
+        .footer {
+            background: #f9fafb;
+            padding: 20px;
+            text-align: center;
+            color: #6b7280;
+            border-top: 1px solid #e5e7eb;
+            font-size: 0.9em;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+            
+            .header {
+                padding: 20px;
+            }
+            
+            .article-title {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+    <script>
+        function toggleArticle(id) {
+            var content = document.getElementById('content-' + id);
+            if (content.style.display === 'none') {
+                content.style.display = 'block';
+            } else {
+                content.style.display = 'none';
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>机器之心 - 2026年12月07日 文章列表</h1>
+            <p>专业的人工智能媒体和服务平台</p>
+        </div>
+        
+        <div class="nav-links">
+        <a href="2026-12-06.html" class="nav-link prev-link">← 2026-12-06</a>
+        <a href="2026-12-08.html" class="nav-link next-link">2026-12-08 →</a>
+      </div>
+
+        
+        <div class="content">
+            
+    <article class="article" id="article-0">
+      <div class="article-header" onclick="toggleArticle(0)">
+        <h2 class="article-title">16. 技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:40</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/b0726aac-7113-4fd0-a878-fdfad178c074" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-0" style="display: none;">
+        <p>技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌</p><p>标签: 开源, CANN, 华为云, 华为</p>
+      </div>
+    </article>
+    <article class="article" id="article-1">
+      <div class="article-header" onclick="toggleArticle(1)">
+        <h2 class="article-title">15. 首批重磅嘉宾揭晓！2026前沿热议，2027关键命题，尽在这场峰会</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:40</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/55a81a2a-d216-4501-aee4-c891fac8474f" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-1" style="display: none;">
+        <p>首批重磅嘉宾揭晓！2026前沿热议，2027关键命题，尽在这场峰会</p><p>标签: 科技前沿</p>
+      </div>
+    </article>
+    <article class="article" id="article-2">
+      <div class="article-header" onclick="toggleArticle(2)">
+        <h2 class="article-title">14. 国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:39</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/ffd8a45a-f3b3-4cb7-a72d-86d6a8554393" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-2" style="display: none;">
+        <p>国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑</p><p>标签: 安全大模型, 网络安全</p>
+      </div>
+    </article>
+    <article class="article" id="article-3">
+      <div class="article-header" onclick="toggleArticle(3)">
+        <h2 class="article-title">13. 奥特曼最新访谈：在AI行业，想成功就别把自己搞疯</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:39</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/4a36f06a-5572-4e4a-9dcc-0a3b6c42550b" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-3" style="display: none;">
+        <p>奥特曼最新访谈：在AI行业，想成功就别把自己搞疯</p><p>标签: OpenAI, 奥特曼</p>
+      </div>
+    </article>
+    <article class="article" id="article-4">
+      <div class="article-header" onclick="toggleArticle(4)">
+        <h2 class="article-title">12. LoomFormer：当Transformer学会逐Token重织回路</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:39</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/b3c45089-c93a-469b-a3f6-36ced287f01b" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-4" style="display: none;">
+        <p>LoomFormer：当Transformer学会逐Token重织回路</p><p>标签: 开源大模型, Transformer</p>
+      </div>
+    </article>
+    <article class="article" id="article-5">
+      <div class="article-header" onclick="toggleArticle(5)">
+        <h2 class="article-title">11. Nature丨AI模拟蛋白质如何进化：新模型让进化过程可生成</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:39</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/a666da60-16cb-4c72-8351-15f315a8e0ac" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-5" style="display: none;">
+        <p>Nature丨AI模拟蛋白质如何进化：新模型让进化过程可生成</p><p>标签: 蛋白质, Nature</p>
+      </div>
+    </article>
+    <article class="article" id="article-6">
+      <div class="article-header" onclick="toggleArticle(6)">
+        <h2 class="article-title">10. 从鱼鳞找到灵感，止血时间缩短近六成！中科大俞书宏院士团队研发新型止血敷料</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:38</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/00bc1a28-fb64-4412-b7d7-eb477af409ae" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-6" style="display: none;">
+        <p>从鱼鳞找到灵感，止血时间缩短近六成！中科大俞书宏院士团队研发新型止血敷料</p><p>标签: AKOC, 仿生材料</p>
+      </div>
+    </article>
+    <article class="article" id="article-7">
+      <div class="article-header" onclick="toggleArticle(7)">
+        <h2 class="article-title">9. 扣子官宣品牌升级为“TRAE轻量版”</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:38</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/bfd60cc6-68c8-4b25-bef9-77e6782bba65" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-7" style="display: none;">
+        <p>扣子官宣品牌升级为“TRAE轻量版”</p><p>标签: 字节跳动, TRAE 轻量版, 扣子</p>
+      </div>
+    </article>
+    <article class="article" id="article-8">
+      <div class="article-header" onclick="toggleArticle(8)">
+        <h2 class="article-title">8. 一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:38</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/3a55a671-d5d4-4633-9134-256d3b87fe8b" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-8" style="display: none;">
+        <p>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</p><p>标签: 密码安全, 蚂蚁数科</p>
+      </div>
+    </article>
+    <article class="article" id="article-9">
+      <div class="article-header" onclick="toggleArticle(9)">
+        <h2 class="article-title">7. 商汤大装置携手昆明市呈贡区，打造万P国产智算集群</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:38</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/8be53d1d-46a3-47f6-89ac-d2458fc5d08d" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-9" style="display: none;">
+        <p>商汤大装置携手昆明市呈贡区，打造万P国产智算集群</p><p>标签: 商汤大装置, 2026腾冲科学家论坛</p>
+      </div>
+    </article>
+    <article class="article" id="article-10">
+      <div class="article-header" onclick="toggleArticle(10)">
+        <h2 class="article-title">6. 刚刚，NeurIPS 2026最佳论文出炉！</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:37</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/971f80b0-35a2-44ae-ba66-62452a59b6e2" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-10" style="display: none;">
+        <p>刚刚，NeurIPS 2026最佳论文出炉！</p><p>标签: NeurIPS 2026, 最佳论文奖</p>
+      </div>
+    </article>
+    <article class="article" id="article-11">
+      <div class="article-header" onclick="toggleArticle(11)">
+        <h2 class="article-title">5. 第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 18:37</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/853c27e6-afd6-491f-87d5-39c1f518bcd9" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-11" style="display: none;">
+        <p>第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办</p><p>标签: 「兴智杯」全国人工智能创新应用大赛</p>
+      </div>
+    </article>
+    <article class="article" id="article-12">
+      <div class="article-header" onclick="toggleArticle(12)">
+        <h2 class="article-title">4. NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 02:21</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/f56c8d33-248c-4ee2-a414-b61e75c4bd1a" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-12" style="display: none;">
+        <p>NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取</p><p>标签: Falcon, NeurIPS 2026</p>
+      </div>
+    </article>
+    <article class="article" id="article-13">
+      <div class="article-header" onclick="toggleArticle(13)">
+        <h2 class="article-title">3. GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 02:21</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/fd9763cd-520e-4a98-af4b-caf70af2d6c1" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-13" style="display: none;">
+        <p>GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项</p><p>标签: Agent, GPT-6 Astra, 英伟达</p>
+      </div>
+    </article>
+    <article class="article" id="article-14">
+      <div class="article-header" onclick="toggleArticle(14)">
+        <h2 class="article-title">2. 删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 02:20</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/12c6d638-7d29-4ae2-b486-66fe66001d92" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-14" style="display: none;">
+        <p>删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型</p><p>标签: Qwen3.6-35B-A3B, llm.asm, Alexey Fateev</p>
+      </div>
+    </article>
+    <article class="article" id="article-15">
+      <div class="article-header" onclick="toggleArticle(15)">
+        <h2 class="article-title">1. 全栈国产、模型开源、训练直播，一家央企的大模型新玩法</h2>
+        <div class="article-meta">
+          <span class="article-time">12-07 02:20</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/4901fca0-8130-4325-91f4-e81483ff4d4d" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-15" style="display: none;">
+        <p>全栈国产、模型开源、训练直播，一家央企的大模型新玩法</p><p>标签: Xing4.1-Preview, 2026 数智科技生态大会, 中国电信</p>
+      </div>
+    </article>
+        </div>
+        
+        <div class="footer">
+            <p>生成时间: 2026-12-07 18:40:03</p>
+        </div>
+    </div>
+</body>
+</html>
