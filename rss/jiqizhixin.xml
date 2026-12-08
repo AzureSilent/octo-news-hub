@@ -4,116 +4,121 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:52:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:31:55 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
-      <title><![CDATA[第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办]]></title>
-      <link>https://www.jiqizhixin.com/articles/853c27e6-afd6-491f-87d5-39c1f518bcd9</link>
-      <guid>853c27e6-afd6-491f-87d5-39c1f518bcd9</guid>
-      <pubDate>Mon, 07 Dec 2026 10:37:36 +0000</pubDate>
-      <description><![CDATA[<p>第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办</p><p>标签: 「兴智杯」全国人工智能创新应用大赛</p>]]></description>
-      <category>「兴智杯」全国人工智能创新应用大赛</category>
+      <title><![CDATA[千问创作上线HappyWan，首次生成限时免费]]></title>
+      <link>https://www.jiqizhixin.com/articles/ddcacf86-107b-4632-a576-fe4882d3207b</link>
+      <guid>ddcacf86-107b-4632-a576-fe4882d3207b</guid>
+      <pubDate>Tue, 08 Dec 2026 12:29:31 +0000</pubDate>
+      <description><![CDATA[<p>千问创作上线HappyWan，首次生成限时免费</p><p>标签: HappyWan, 通义千问</p>]]></description>
+      <category>HappyWan</category>
+      <category>通义千问</category>
     </item>
     <item>
-      <title><![CDATA[刚刚，NeurIPS 2026最佳论文出炉！]]></title>
-      <link>https://www.jiqizhixin.com/articles/971f80b0-35a2-44ae-ba66-62452a59b6e2</link>
-      <guid>971f80b0-35a2-44ae-ba66-62452a59b6e2</guid>
-      <pubDate>Mon, 07 Dec 2026 10:37:36 +0000</pubDate>
-      <description><![CDATA[<p>刚刚，NeurIPS 2026最佳论文出炉！</p><p>标签: NeurIPS 2026, 最佳论文奖</p>]]></description>
+      <title><![CDATA[Meta重做「豆瓣同城」，这次能成吗？]]></title>
+      <link>https://www.jiqizhixin.com/articles/81f652b7-da54-431c-8dd5-52d1ba144026</link>
+      <guid>81f652b7-da54-431c-8dd5-52d1ba144026</guid>
+      <pubDate>Tue, 08 Dec 2026 12:29:31 +0000</pubDate>
+      <description><![CDATA[<p>Meta重做「豆瓣同城」，这次能成吗？</p><p>标签: 社交, IRL, MeTA</p>]]></description>
+      <category>社交</category>
+      <category>IRL</category>
+      <category>MeTA</category>
+    </item>
+    <item>
+      <title><![CDATA[阿里HappyWan发布即爆火，排不上队！]]></title>
+      <link>https://www.jiqizhixin.com/articles/c94fb77a-03ab-43e4-b530-ab225684b061</link>
+      <guid>c94fb77a-03ab-43e4-b530-ab225684b061</guid>
+      <pubDate>Tue, 08 Dec 2026 12:30:02 +0000</pubDate>
+      <description><![CDATA[<p>阿里HappyWan发布即爆火，排不上队！</p><p>标签: 视频生成, 阿里巴巴, HappyWan</p>]]></description>
+      <category>视频生成</category>
+      <category>阿里巴巴</category>
+      <category>HappyWan</category>
+    </item>
+    <item>
+      <title><![CDATA[钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始]]></title>
+      <link>https://www.jiqizhixin.com/articles/5e28922e-3ee2-4db8-815e-b94ad1844cd2</link>
+      <guid>5e28922e-3ee2-4db8-815e-b94ad1844cd2</guid>
+      <pubDate>Tue, 08 Dec 2026 12:30:00 +0000</pubDate>
+      <description><![CDATA[<p>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</p><p>标签: 人形机器人, Core-1, 钛虎机器人</p>]]></description>
+      <category>人形机器人</category>
+      <category>Core-1</category>
+      <category>钛虎机器人</category>
+    </item>
+    <item>
+      <title><![CDATA[灵光开放生态再扩容：直连16项支付宝小程序，已累计接入79项外部连接器]]></title>
+      <link>https://www.jiqizhixin.com/articles/a83b5683-7ee9-41ab-8415-f8f826130db5</link>
+      <guid>a83b5683-7ee9-41ab-8415-f8f826130db5</guid>
+      <pubDate>Tue, 08 Dec 2026 12:30:28 +0000</pubDate>
+      <description><![CDATA[<p>灵光开放生态再扩容：直连16项支付宝小程序，已累计接入79项外部连接器</p><p>标签: 支付宝, 蚂蚁灵光</p>]]></description>
+      <category>支付宝</category>
+      <category>蚂蚁灵光</category>
+    </item>
+    <item>
+      <title><![CDATA[从十年实验记录中挖出新线索，上海团队让AI与化学家联手优化不对称合成]]></title>
+      <link>https://www.jiqizhixin.com/articles/7957250b-28b3-49ee-9186-c757b28ba382</link>
+      <guid>7957250b-28b3-49ee-9186-c757b28ba382</guid>
+      <pubDate>Tue, 08 Dec 2026 12:30:30 +0000</pubDate>
+      <description><![CDATA[<p>从十年实验记录中挖出新线索，上海团队让AI与化学家联手优化不对称合成</p><p>标签: AI for Science（AI4S）, 二茂铁蕃, 不对称催化</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>二茂铁蕃</category>
+      <category>不对称催化</category>
+    </item>
+    <item>
+      <title><![CDATA[刚刚，Claude爆破数论领域，宣称解决abc猜想等数十个数学难题]]></title>
+      <link>https://www.jiqizhixin.com/articles/0b03a69e-e062-444e-953f-cd4091e73c46</link>
+      <guid>0b03a69e-e062-444e-953f-cd4091e73c46</guid>
+      <pubDate>Tue, 08 Dec 2026 12:30:56 +0000</pubDate>
+      <description><![CDATA[<p>刚刚，Claude爆破数论领域，宣称解决abc猜想等数十个数学难题</p><p>标签: Claude, abc 猜想, 黎曼猜想</p>]]></description>
+      <category>Claude</category>
+      <category>abc 猜想</category>
+      <category>黎曼猜想</category>
+    </item>
+    <item>
+      <title><![CDATA[Jim Fan､宋舒然､Pieter Abbeel等55位研究者联合发布通用物理智能的开放世界评测]]></title>
+      <link>https://www.jiqizhixin.com/articles/6b9eb427-9e7d-4f30-8e59-7023985bb6ca</link>
+      <guid>6b9eb427-9e7d-4f30-8e59-7023985bb6ca</guid>
+      <pubDate>Tue, 08 Dec 2026 12:30:57 +0000</pubDate>
+      <description><![CDATA[<p>Jim Fan､宋舒然､Pieter Abbeel等55位研究者联合发布通用物理智能的开放世界评测</p><p>标签: 物理智能, EmbodiVerse, 开放世界</p>]]></description>
+      <category>物理智能</category>
+      <category>EmbodiVerse</category>
+      <category>开放世界</category>
+    </item>
+    <item>
+      <title><![CDATA[一场面向全球AI人才的邀约，上海创智学院启动全球人才招募]]></title>
+      <link>https://www.jiqizhixin.com/articles/8155b73a-f43e-46fd-9dd5-4a41ebc45bd3</link>
+      <guid>8155b73a-f43e-46fd-9dd5-4a41ebc45bd3</guid>
+      <pubDate>Tue, 08 Dec 2026 12:31:24 +0000</pubDate>
+      <description><![CDATA[<p>一场面向全球AI人才的邀约，上海创智学院启动全球人才招募</p><p>标签: 上海创智学院</p>]]></description>
+      <category>上海创智学院</category>
+    </item>
+    <item>
+      <title><![CDATA[AI 向晶圆厂核心环节渗透：半导体智能制造加速工程化]]></title>
+      <link>https://www.jiqizhixin.com/articles/e0eefb81-4e8e-412a-9030-041b82853bad</link>
+      <guid>e0eefb81-4e8e-412a-9030-041b82853bad</guid>
+      <pubDate>Tue, 08 Dec 2026 12:31:27 +0000</pubDate>
+      <description><![CDATA[<p>AI 向晶圆厂核心环节渗透：半导体智能制造加速工程化</p><p>标签: 工业软件, 半导体智能制造</p>]]></description>
+      <category>工业软件</category>
+      <category>半导体智能制造</category>
+    </item>
+    <item>
+      <title><![CDATA[NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys]]></title>
+      <link>https://www.jiqizhixin.com/articles/e6198f8f-a927-4ae0-9718-abea05151458</link>
+      <guid>e6198f8f-a927-4ae0-9718-abea05151458</guid>
+      <pubDate>Tue, 08 Dec 2026 12:31:53 +0000</pubDate>
+      <description><![CDATA[<p>NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys</p><p>标签: NeurIPS 2026, FacePhys</p>]]></description>
       <category>NeurIPS 2026</category>
-      <category>最佳论文奖</category>
+      <category>FacePhys</category>
     </item>
     <item>
-      <title><![CDATA[一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机]]></title>
-      <link>https://www.jiqizhixin.com/articles/3a55a671-d5d4-4633-9134-256d3b87fe8b</link>
-      <guid>3a55a671-d5d4-4633-9134-256d3b87fe8b</guid>
-      <pubDate>Mon, 07 Dec 2026 10:38:05 +0000</pubDate>
-      <description><![CDATA[<p>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</p><p>标签: 密码安全, 蚂蚁数科</p>]]></description>
-      <category>密码安全</category>
-      <category>蚂蚁数科</category>
-    </item>
-    <item>
-      <title><![CDATA[商汤大装置携手昆明市呈贡区，打造万P国产智算集群]]></title>
-      <link>https://www.jiqizhixin.com/articles/8be53d1d-46a3-47f6-89ac-d2458fc5d08d</link>
-      <guid>8be53d1d-46a3-47f6-89ac-d2458fc5d08d</guid>
-      <pubDate>Mon, 07 Dec 2026 10:38:04 +0000</pubDate>
-      <description><![CDATA[<p>商汤大装置携手昆明市呈贡区，打造万P国产智算集群</p><p>标签: 商汤大装置, 2026腾冲科学家论坛</p>]]></description>
-      <category>商汤大装置</category>
-      <category>2026腾冲科学家论坛</category>
-    </item>
-    <item>
-      <title><![CDATA[扣子官宣品牌升级为“TRAE轻量版”]]></title>
-      <link>https://www.jiqizhixin.com/articles/bfd60cc6-68c8-4b25-bef9-77e6782bba65</link>
-      <guid>bfd60cc6-68c8-4b25-bef9-77e6782bba65</guid>
-      <pubDate>Mon, 07 Dec 2026 10:38:32 +0000</pubDate>
-      <description><![CDATA[<p>扣子官宣品牌升级为“TRAE轻量版”</p><p>标签: 字节跳动, TRAE 轻量版, 扣子</p>]]></description>
-      <category>字节跳动</category>
-      <category>TRAE 轻量版</category>
-      <category>扣子</category>
-    </item>
-    <item>
-      <title><![CDATA[从鱼鳞找到灵感，止血时间缩短近六成！中科大俞书宏院士团队研发新型止血敷料]]></title>
-      <link>https://www.jiqizhixin.com/articles/00bc1a28-fb64-4412-b7d7-eb477af409ae</link>
-      <guid>00bc1a28-fb64-4412-b7d7-eb477af409ae</guid>
-      <pubDate>Mon, 07 Dec 2026 10:38:33 +0000</pubDate>
-      <description><![CDATA[<p>从鱼鳞找到灵感，止血时间缩短近六成！中科大俞书宏院士团队研发新型止血敷料</p><p>标签: AKOC, 仿生材料</p>]]></description>
-      <category>AKOC</category>
-      <category>仿生材料</category>
-    </item>
-    <item>
-      <title><![CDATA[Nature丨AI模拟蛋白质如何进化：新模型让进化过程可生成]]></title>
-      <link>https://www.jiqizhixin.com/articles/a666da60-16cb-4c72-8351-15f315a8e0ac</link>
-      <guid>a666da60-16cb-4c72-8351-15f315a8e0ac</guid>
-      <pubDate>Mon, 07 Dec 2026 10:39:01 +0000</pubDate>
-      <description><![CDATA[<p>Nature丨AI模拟蛋白质如何进化：新模型让进化过程可生成</p><p>标签: 蛋白质, Nature</p>]]></description>
-      <category>蛋白质</category>
-      <category>Nature</category>
-    </item>
-    <item>
-      <title><![CDATA[LoomFormer：当Transformer学会逐Token重织回路]]></title>
-      <link>https://www.jiqizhixin.com/articles/b3c45089-c93a-469b-a3f6-36ced287f01b</link>
-      <guid>b3c45089-c93a-469b-a3f6-36ced287f01b</guid>
-      <pubDate>Mon, 07 Dec 2026 10:39:02 +0000</pubDate>
-      <description><![CDATA[<p>LoomFormer：当Transformer学会逐Token重织回路</p><p>标签: 开源大模型, Transformer</p>]]></description>
-      <category>开源大模型</category>
-      <category>Transformer</category>
-    </item>
-    <item>
-      <title><![CDATA[奥特曼最新访谈：在AI行业，想成功就别把自己搞疯]]></title>
-      <link>https://www.jiqizhixin.com/articles/4a36f06a-5572-4e4a-9dcc-0a3b6c42550b</link>
-      <guid>4a36f06a-5572-4e4a-9dcc-0a3b6c42550b</guid>
-      <pubDate>Mon, 07 Dec 2026 10:39:30 +0000</pubDate>
-      <description><![CDATA[<p>奥特曼最新访谈：在AI行业，想成功就别把自己搞疯</p><p>标签: OpenAI, 奥特曼</p>]]></description>
-      <category>OpenAI</category>
-      <category>奥特曼</category>
-    </item>
-    <item>
-      <title><![CDATA[国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑]]></title>
-      <link>https://www.jiqizhixin.com/articles/ffd8a45a-f3b3-4cb7-a72d-86d6a8554393</link>
-      <guid>ffd8a45a-f3b3-4cb7-a72d-86d6a8554393</guid>
-      <pubDate>Mon, 07 Dec 2026 10:39:31 +0000</pubDate>
-      <description><![CDATA[<p>国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑</p><p>标签: 安全大模型, 网络安全</p>]]></description>
-      <category>安全大模型</category>
-      <category>网络安全</category>
-    </item>
-    <item>
-      <title><![CDATA[首批重磅嘉宾揭晓！2026前沿热议，2027关键命题，尽在这场峰会]]></title>
-      <link>https://www.jiqizhixin.com/articles/55a81a2a-d216-4501-aee4-c891fac8474f</link>
-      <guid>55a81a2a-d216-4501-aee4-c891fac8474f</guid>
-      <pubDate>Mon, 07 Dec 2026 10:40:02 +0000</pubDate>
-      <description><![CDATA[<p>首批重磅嘉宾揭晓！2026前沿热议，2027关键命题，尽在这场峰会</p><p>标签: 科技前沿</p>]]></description>
-      <category>科技前沿</category>
-    </item>
-    <item>
-      <title><![CDATA[技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌]]></title>
-      <link>https://www.jiqizhixin.com/articles/b0726aac-7113-4fd0-a878-fdfad178c074</link>
-      <guid>b0726aac-7113-4fd0-a878-fdfad178c074</guid>
-      <pubDate>Mon, 07 Dec 2026 10:40:03 +0000</pubDate>
-      <description><![CDATA[<p>技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌</p><p>标签: 开源, CANN, 华为云, 华为</p>]]></description>
-      <category>开源</category>
-      <category>CANN</category>
-      <category>华为云</category>
-      <category>华为</category>
+      <title><![CDATA[突发，特斯拉与SpaceX合并告吹！3.4万亿市值无缘合体]]></title>
+      <link>https://www.jiqizhixin.com/articles/959079b9-0a4a-490a-b8e2-d8a53bd7f24d</link>
+      <guid>959079b9-0a4a-490a-b8e2-d8a53bd7f24d</guid>
+      <pubDate>Tue, 08 Dec 2026 12:31:55 +0000</pubDate>
+      <description><![CDATA[<p>突发，特斯拉与SpaceX合并告吹！3.4万亿市值无缘合体</p><p>标签: 马斯克, SpaceX, 特斯拉</p>]]></description>
+      <category>马斯克</category>
+      <category>SpaceX</category>
+      <category>特斯拉</category>
     </item>
   </channel>
 </rss>
