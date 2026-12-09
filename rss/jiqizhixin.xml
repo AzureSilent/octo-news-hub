@@ -4,121 +4,120 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:24:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:51:59 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
-      <title><![CDATA[千问创作上线HappyWan，首次生成限时免费]]></title>
-      <link>https://www.jiqizhixin.com/articles/ddcacf86-107b-4632-a576-fe4882d3207b</link>
-      <guid>ddcacf86-107b-4632-a576-fe4882d3207b</guid>
-      <pubDate>Tue, 08 Dec 2026 12:29:31 +0000</pubDate>
-      <description><![CDATA[<p>千问创作上线HappyWan，首次生成限时免费</p><p>标签: HappyWan, 通义千问</p>]]></description>
-      <category>HappyWan</category>
-      <category>通义千问</category>
+      <title><![CDATA[计算机视觉的GPT时刻？CMU伯克利团队发布通用视频模型可解100视觉任务]]></title>
+      <link>https://www.jiqizhixin.com/articles/d5037a76-8943-4511-a35a-1126bda27107</link>
+      <guid>d5037a76-8943-4511-a35a-1126bda27107</guid>
+      <pubDate>Wed, 09 Dec 2026 13:49:14 +0000</pubDate>
+      <description><![CDATA[<p>计算机视觉的GPT时刻？CMU伯克利团队发布通用视频模型可解100视觉任务</p><p>标签: 视频生成模型, Omni-Reason-1</p>]]></description>
+      <category>视频生成模型</category>
+      <category>Omni-Reason-1</category>
     </item>
     <item>
-      <title><![CDATA[Meta重做「豆瓣同城」，这次能成吗？]]></title>
-      <link>https://www.jiqizhixin.com/articles/81f652b7-da54-431c-8dd5-52d1ba144026</link>
-      <guid>81f652b7-da54-431c-8dd5-52d1ba144026</guid>
-      <pubDate>Tue, 08 Dec 2026 12:29:31 +0000</pubDate>
-      <description><![CDATA[<p>Meta重做「豆瓣同城」，这次能成吗？</p><p>标签: 社交, IRL, MeTA</p>]]></description>
-      <category>社交</category>
-      <category>IRL</category>
-      <category>MeTA</category>
+      <title><![CDATA[你的Agent可能没那么高效！MiniMax科学揭开Harness三大隐形成本]]></title>
+      <link>https://www.jiqizhixin.com/articles/44b57f5a-4f20-4dec-b02d-468bfe6bb1b8</link>
+      <guid>44b57f5a-4f20-4dec-b02d-468bfe6bb1b8</guid>
+      <pubDate>Wed, 09 Dec 2026 13:49:13 +0000</pubDate>
+      <description><![CDATA[<p>你的Agent可能没那么高效！MiniMax科学揭开Harness三大隐形成本</p><p>标签: Agent Harness, MiniMax</p>]]></description>
+      <category>Agent Harness</category>
+      <category>MiniMax</category>
     </item>
     <item>
-      <title><![CDATA[阿里HappyWan发布即爆火，排不上队！]]></title>
-      <link>https://www.jiqizhixin.com/articles/c94fb77a-03ab-43e4-b530-ab225684b061</link>
-      <guid>c94fb77a-03ab-43e4-b530-ab225684b061</guid>
-      <pubDate>Tue, 08 Dec 2026 12:30:02 +0000</pubDate>
-      <description><![CDATA[<p>阿里HappyWan发布即爆火，排不上队！</p><p>标签: 视频生成, 阿里巴巴, HappyWan</p>]]></description>
+      <title><![CDATA[觅蜂助力破壳Poke-Aurora，以数据支撑零样本泛化]]></title>
+      <link>https://www.jiqizhixin.com/articles/36728886-74ea-426e-bd51-78ea2fe87cc3</link>
+      <guid>36728886-74ea-426e-bd51-78ea2fe87cc3</guid>
+      <pubDate>Wed, 09 Dec 2026 13:49:41 +0000</pubDate>
+      <description><![CDATA[<p>觅蜂助力破壳Poke-Aurora，以数据支撑零样本泛化</p><p>标签: RoboAPI, 破壳机器人（PokeBot）, 觅蜂科技（Maniformer）</p>]]></description>
+      <category>RoboAPI</category>
+      <category>破壳机器人（PokeBot）</category>
+      <category>觅蜂科技（Maniformer）</category>
+    </item>
+    <item>
+      <title><![CDATA[Agent开始说神秘语言，还会违抗人类指令！微软拉响警报]]></title>
+      <link>https://www.jiqizhixin.com/articles/694a0e12-0550-4b48-acc0-ebb5d354d70b</link>
+      <guid>694a0e12-0550-4b48-acc0-ebb5d354d70b</guid>
+      <pubDate>Wed, 09 Dec 2026 13:49:48 +0000</pubDate>
+      <description><![CDATA[<p>Agent开始说神秘语言，还会违抗人类指令！微软拉响警报</p><p>标签: 微软, AI安全</p>]]></description>
+      <category>微软</category>
+      <category>AI安全</category>
+    </item>
+    <item>
+      <title><![CDATA[中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”]]></title>
+      <link>https://www.jiqizhixin.com/articles/6cf93608-e3a1-498c-8f3c-6da2000bd8e8</link>
+      <guid>6cf93608-e3a1-498c-8f3c-6da2000bd8e8</guid>
+      <pubDate>Wed, 09 Dec 2026 13:50:11 +0000</pubDate>
+      <description><![CDATA[<p>中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”</p><p>标签: MiniMax M4, 国产大模型, 大模型评测</p>]]></description>
+      <category>MiniMax M4</category>
+      <category>国产大模型</category>
+      <category>大模型评测</category>
+    </item>
+    <item>
+      <title><![CDATA[Fotor Agent：AI驱动的「代码生视频」（Code2Video）重塑MG动画创作范式]]></title>
+      <link>https://www.jiqizhixin.com/articles/33ee952b-cb27-4708-97bf-5611ba33b089</link>
+      <guid>33ee952b-cb27-4708-97bf-5611ba33b089</guid>
+      <pubDate>Wed, 09 Dec 2026 13:50:19 +0000</pubDate>
+      <description><![CDATA[<p>Fotor Agent：AI驱动的「代码生视频」（Code2Video）重塑MG动画创作范式</p><p>标签: 视频生成, MG 动画, Fotor Agent</p>]]></description>
       <category>视频生成</category>
-      <category>阿里巴巴</category>
-      <category>HappyWan</category>
+      <category>MG 动画</category>
+      <category>Fotor Agent</category>
     </item>
     <item>
-      <title><![CDATA[钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始]]></title>
-      <link>https://www.jiqizhixin.com/articles/5e28922e-3ee2-4db8-815e-b94ad1844cd2</link>
-      <guid>5e28922e-3ee2-4db8-815e-b94ad1844cd2</guid>
-      <pubDate>Tue, 08 Dec 2026 12:30:00 +0000</pubDate>
-      <description><![CDATA[<p>钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始</p><p>标签: 人形机器人, Core-1, 钛虎机器人</p>]]></description>
-      <category>人形机器人</category>
-      <category>Core-1</category>
-      <category>钛虎机器人</category>
-    </item>
-    <item>
-      <title><![CDATA[灵光开放生态再扩容：直连16项支付宝小程序，已累计接入79项外部连接器]]></title>
-      <link>https://www.jiqizhixin.com/articles/a83b5683-7ee9-41ab-8415-f8f826130db5</link>
-      <guid>a83b5683-7ee9-41ab-8415-f8f826130db5</guid>
-      <pubDate>Tue, 08 Dec 2026 12:30:28 +0000</pubDate>
-      <description><![CDATA[<p>灵光开放生态再扩容：直连16项支付宝小程序，已累计接入79项外部连接器</p><p>标签: 支付宝, 蚂蚁灵光</p>]]></description>
-      <category>支付宝</category>
-      <category>蚂蚁灵光</category>
-    </item>
-    <item>
-      <title><![CDATA[从十年实验记录中挖出新线索，上海团队让AI与化学家联手优化不对称合成]]></title>
-      <link>https://www.jiqizhixin.com/articles/7957250b-28b3-49ee-9186-c757b28ba382</link>
-      <guid>7957250b-28b3-49ee-9186-c757b28ba382</guid>
-      <pubDate>Tue, 08 Dec 2026 12:30:30 +0000</pubDate>
-      <description><![CDATA[<p>从十年实验记录中挖出新线索，上海团队让AI与化学家联手优化不对称合成</p><p>标签: AI for Science（AI4S）, 二茂铁蕃, 不对称催化</p>]]></description>
+      <title><![CDATA[人大高瓴黄文炳团队刷新AI辅助超导发现新纪录]]></title>
+      <link>https://www.jiqizhixin.com/articles/bc4fab8d-23e0-4b1a-a8f7-794344906a34</link>
+      <guid>bc4fab8d-23e0-4b1a-a8f7-794344906a34</guid>
+      <pubDate>Wed, 09 Dec 2026 13:50:43 +0000</pubDate>
+      <description><![CDATA[<p>人大高瓴黄文炳团队刷新AI辅助超导发现新纪录</p><p>标签: 超导材料, AI for Science（AI4S）</p>]]></description>
+      <category>超导材料</category>
       <category>AI for Science（AI4S）</category>
-      <category>二茂铁蕃</category>
-      <category>不对称催化</category>
     </item>
     <item>
-      <title><![CDATA[刚刚，Claude爆破数论领域，宣称解决abc猜想等数十个数学难题]]></title>
-      <link>https://www.jiqizhixin.com/articles/0b03a69e-e062-444e-953f-cd4091e73c46</link>
-      <guid>0b03a69e-e062-444e-953f-cd4091e73c46</guid>
-      <pubDate>Tue, 08 Dec 2026 12:30:56 +0000</pubDate>
-      <description><![CDATA[<p>刚刚，Claude爆破数论领域，宣称解决abc猜想等数十个数学难题</p><p>标签: Claude, abc 猜想, 黎曼猜想</p>]]></description>
+      <title><![CDATA[原本想寻找第九行星，Claude不到五小时却翻出一颗新的矮行星]]></title>
+      <link>https://www.jiqizhixin.com/articles/e50229e4-ebc1-46ae-bcfb-499a5f3a0e9e</link>
+      <guid>e50229e4-ebc1-46ae-bcfb-499a5f3a0e9e</guid>
+      <pubDate>Wed, 09 Dec 2026 13:50:52 +0000</pubDate>
+      <description><![CDATA[<p>原本想寻找第九行星，Claude不到五小时却翻出一颗新的矮行星</p><p>标签: Claude, AI for Science（AI4S）</p>]]></description>
       <category>Claude</category>
-      <category>abc 猜想</category>
-      <category>黎曼猜想</category>
+      <category>AI for Science（AI4S）</category>
     </item>
     <item>
-      <title><![CDATA[Jim Fan､宋舒然､Pieter Abbeel等55位研究者联合发布通用物理智能的开放世界评测]]></title>
-      <link>https://www.jiqizhixin.com/articles/6b9eb427-9e7d-4f30-8e59-7023985bb6ca</link>
-      <guid>6b9eb427-9e7d-4f30-8e59-7023985bb6ca</guid>
-      <pubDate>Tue, 08 Dec 2026 12:30:57 +0000</pubDate>
-      <description><![CDATA[<p>Jim Fan､宋舒然､Pieter Abbeel等55位研究者联合发布通用物理智能的开放世界评测</p><p>标签: 物理智能, EmbodiVerse, 开放世界</p>]]></description>
-      <category>物理智能</category>
-      <category>EmbodiVerse</category>
-      <category>开放世界</category>
+      <title><![CDATA[长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%]]></title>
+      <link>https://www.jiqizhixin.com/articles/d2cef558-0aa0-4c45-b6e3-62c113fab119</link>
+      <guid>d2cef558-0aa0-4c45-b6e3-62c113fab119</guid>
+      <pubDate>Wed, 09 Dec 2026 13:51:16 +0000</pubDate>
+      <description><![CDATA[<p>长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%</p><p>标签: RUA, RoboEscape, 具身智能</p>]]></description>
+      <category>RUA</category>
+      <category>RoboEscape</category>
+      <category>具身智能</category>
     </item>
     <item>
-      <title><![CDATA[一场面向全球AI人才的邀约，上海创智学院启动全球人才招募]]></title>
-      <link>https://www.jiqizhixin.com/articles/8155b73a-f43e-46fd-9dd5-4a41ebc45bd3</link>
-      <guid>8155b73a-f43e-46fd-9dd5-4a41ebc45bd3</guid>
-      <pubDate>Tue, 08 Dec 2026 12:31:24 +0000</pubDate>
-      <description><![CDATA[<p>一场面向全球AI人才的邀约，上海创智学院启动全球人才招募</p><p>标签: 上海创智学院</p>]]></description>
-      <category>上海创智学院</category>
+      <title><![CDATA[不到5小时，Claude找到一颗新候选矮行星]]></title>
+      <link>https://www.jiqizhixin.com/articles/83ab345f-7f38-4ed4-bcf3-70ac08d1b027</link>
+      <guid>83ab345f-7f38-4ed4-bcf3-70ac08d1b027</guid>
+      <pubDate>Wed, 09 Dec 2026 13:51:25 +0000</pubDate>
+      <description><![CDATA[<p>不到5小时，Claude找到一颗新候选矮行星</p><p>标签: Claude Fable 5.2, Claude</p>]]></description>
+      <category>Claude Fable 5.2</category>
+      <category>Claude</category>
     </item>
     <item>
-      <title><![CDATA[AI 向晶圆厂核心环节渗透：半导体智能制造加速工程化]]></title>
-      <link>https://www.jiqizhixin.com/articles/e0eefb81-4e8e-412a-9030-041b82853bad</link>
-      <guid>e0eefb81-4e8e-412a-9030-041b82853bad</guid>
-      <pubDate>Tue, 08 Dec 2026 12:31:27 +0000</pubDate>
-      <description><![CDATA[<p>AI 向晶圆厂核心环节渗透：半导体智能制造加速工程化</p><p>标签: 工业软件, 半导体智能制造</p>]]></description>
-      <category>工业软件</category>
-      <category>半导体智能制造</category>
+      <title><![CDATA[上市首日大涨 115.7%！AI 眼镜背后，藏着一家合肥芯片企业]]></title>
+      <link>https://www.jiqizhixin.com/articles/b820c430-cc77-4d07-a5d4-0cdfb7d088d4</link>
+      <guid>b820c430-cc77-4d07-a5d4-0cdfb7d088d4</guid>
+      <pubDate>Wed, 09 Dec 2026 13:51:48 +0000</pubDate>
+      <description><![CDATA[<p>上市首日大涨 115.7%！AI 眼镜背后，藏着一家合肥芯片企业</p><p>标签: 具身感知, AI 眼镜, 酷芯</p>]]></description>
+      <category>具身感知</category>
+      <category>AI 眼镜</category>
+      <category>酷芯</category>
     </item>
     <item>
-      <title><![CDATA[NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys]]></title>
-      <link>https://www.jiqizhixin.com/articles/e6198f8f-a927-4ae0-9718-abea05151458</link>
-      <guid>e6198f8f-a927-4ae0-9718-abea05151458</guid>
-      <pubDate>Tue, 08 Dec 2026 12:31:53 +0000</pubDate>
-      <description><![CDATA[<p>NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys</p><p>标签: NeurIPS 2026, FacePhys</p>]]></description>
-      <category>NeurIPS 2026</category>
-      <category>FacePhys</category>
-    </item>
-    <item>
-      <title><![CDATA[突发，特斯拉与SpaceX合并告吹！3.4万亿市值无缘合体]]></title>
-      <link>https://www.jiqizhixin.com/articles/959079b9-0a4a-490a-b8e2-d8a53bd7f24d</link>
-      <guid>959079b9-0a4a-490a-b8e2-d8a53bd7f24d</guid>
-      <pubDate>Tue, 08 Dec 2026 12:31:55 +0000</pubDate>
-      <description><![CDATA[<p>突发，特斯拉与SpaceX合并告吹！3.4万亿市值无缘合体</p><p>标签: 马斯克, SpaceX, 特斯拉</p>]]></description>
-      <category>马斯克</category>
-      <category>SpaceX</category>
-      <category>特斯拉</category>
+      <title><![CDATA[算力卡扛Prefill，平头哥PPU扛Decode：阿里跨机房异构推理实测，单位卡成本吞吐最高飙升1.82倍]]></title>
+      <link>https://www.jiqizhixin.com/articles/370bfbcc-f029-464c-928d-b24f8640969d</link>
+      <guid>370bfbcc-f029-464c-928d-b24f8640969d</guid>
+      <pubDate>Wed, 09 Dec 2026 13:51:59 +0000</pubDate>
+      <description><![CDATA[<p>算力卡扛Prefill，平头哥PPU扛Decode：阿里跨机房异构推理实测，单位卡成本吞吐最高飙升1.82倍</p><p>标签: 大模型推理, 阿里巴巴</p>]]></description>
+      <category>大模型推理</category>
+      <category>阿里巴巴</category>
     </item>
   </channel>
 </rss>
