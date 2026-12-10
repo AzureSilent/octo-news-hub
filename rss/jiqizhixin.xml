@@ -4,8 +4,37 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 13:51:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:45:41 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[一管血筛 11 种实体瘤，两滴血找微量突变：合肥科学岛液体活检的两条路线与临床关口]]></title>
+      <link>https://www.jiqizhixin.com/articles/25a47db2-8e44-4de5-95ce-a6d6ad7e1168</link>
+      <guid>25a47db2-8e44-4de5-95ce-a6d6ad7e1168</guid>
+      <pubDate>Thu, 10 Dec 2026 04:45:11 +0000</pubDate>
+      <description><![CDATA[<p>一管血筛 11 种实体瘤，两滴血找微量突变：合肥科学岛液体活检的两条路线与临床关口</p><p>标签: AI医疗, AI for Science（AI4S）</p>]]></description>
+      <category>AI医疗</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[首个神经网络基础模型问世！直接学习5万个模型的权重]]></title>
+      <link>https://www.jiqizhixin.com/articles/ca172ba9-221a-433f-8456-2474e1d69c74</link>
+      <guid>ca172ba9-221a-433f-8456-2474e1d69c74</guid>
+      <pubDate>Thu, 10 Dec 2026 04:45:11 +0000</pubDate>
+      <description><![CDATA[<p>首个神经网络基础模型问世！直接学习5万个模型的权重</p><p>标签: Weight Space Labs, 神经网络, Theta</p>]]></description>
+      <category>Weight Space Labs</category>
+      <category>神经网络</category>
+      <category>Theta</category>
+    </item>
+    <item>
+      <title><![CDATA[刚融超亿元！LogicOrigin要造物理版Claude Code]]></title>
+      <link>https://www.jiqizhixin.com/articles/270d9ca6-824c-4c5a-9958-29aee714f919</link>
+      <guid>270d9ca6-824c-4c5a-9958-29aee714f919</guid>
+      <pubDate>Thu, 10 Dec 2026 04:45:41 +0000</pubDate>
+      <description><![CDATA[<p>刚融超亿元！LogicOrigin要造物理版Claude Code</p><p>标签: 物理 AI（Physical AI）, 具身智能, LogicOrigin（逻辑起源）</p>]]></description>
+      <category>物理 AI（Physical AI）</category>
+      <category>具身智能</category>
+      <category>LogicOrigin（逻辑起源）</category>
+    </item>
     <item>
       <title><![CDATA[计算机视觉的GPT时刻？CMU伯克利团队发布通用视频模型可解100视觉任务]]></title>
       <link>https://www.jiqizhixin.com/articles/d5037a76-8943-4511-a35a-1126bda27107</link>
@@ -90,34 +119,6 @@
       <category>RUA</category>
       <category>RoboEscape</category>
       <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[不到5小时，Claude找到一颗新候选矮行星]]></title>
-      <link>https://www.jiqizhixin.com/articles/83ab345f-7f38-4ed4-bcf3-70ac08d1b027</link>
-      <guid>83ab345f-7f38-4ed4-bcf3-70ac08d1b027</guid>
-      <pubDate>Wed, 09 Dec 2026 13:51:25 +0000</pubDate>
-      <description><![CDATA[<p>不到5小时，Claude找到一颗新候选矮行星</p><p>标签: Claude Fable 5.2, Claude</p>]]></description>
-      <category>Claude Fable 5.2</category>
-      <category>Claude</category>
-    </item>
-    <item>
-      <title><![CDATA[上市首日大涨 115.7%！AI 眼镜背后，藏着一家合肥芯片企业]]></title>
-      <link>https://www.jiqizhixin.com/articles/b820c430-cc77-4d07-a5d4-0cdfb7d088d4</link>
-      <guid>b820c430-cc77-4d07-a5d4-0cdfb7d088d4</guid>
-      <pubDate>Wed, 09 Dec 2026 13:51:48 +0000</pubDate>
-      <description><![CDATA[<p>上市首日大涨 115.7%！AI 眼镜背后，藏着一家合肥芯片企业</p><p>标签: 具身感知, AI 眼镜, 酷芯</p>]]></description>
-      <category>具身感知</category>
-      <category>AI 眼镜</category>
-      <category>酷芯</category>
-    </item>
-    <item>
-      <title><![CDATA[算力卡扛Prefill，平头哥PPU扛Decode：阿里跨机房异构推理实测，单位卡成本吞吐最高飙升1.82倍]]></title>
-      <link>https://www.jiqizhixin.com/articles/370bfbcc-f029-464c-928d-b24f8640969d</link>
-      <guid>370bfbcc-f029-464c-928d-b24f8640969d</guid>
-      <pubDate>Wed, 09 Dec 2026 13:51:59 +0000</pubDate>
-      <description><![CDATA[<p>算力卡扛Prefill，平头哥PPU扛Decode：阿里跨机房异构推理实测，单位卡成本吞吐最高飙升1.82倍</p><p>标签: 大模型推理, 阿里巴巴</p>]]></description>
-      <category>大模型推理</category>
-      <category>阿里巴巴</category>
     </item>
   </channel>
 </rss>
