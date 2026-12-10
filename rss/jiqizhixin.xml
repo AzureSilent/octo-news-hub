@@ -4,8 +4,83 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:45:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:31:27 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署]]></title>
+      <link>https://www.jiqizhixin.com/articles/a0139cf3-6b35-4890-aad9-1faac2096e20</link>
+      <guid>a0139cf3-6b35-4890-aad9-1faac2096e20</guid>
+      <pubDate>Thu, 10 Dec 2026 21:29:55 +0000</pubDate>
+      <description><![CDATA[<p>破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署</p><p>标签: 上海创智学院, 具身智能, 开源</p>]]></description>
+      <category>上海创智学院</category>
+      <category>具身智能</category>
+      <category>开源</category>
+    </item>
+    <item>
+      <title><![CDATA[罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金]]></title>
+      <link>https://www.jiqizhixin.com/articles/7edc6862-ea98-411b-b19c-ecce2198dfe3</link>
+      <guid>7edc6862-ea98-411b-b19c-ecce2198dfe3</guid>
+      <pubDate>Thu, 10 Dec 2026 21:29:55 +0000</pubDate>
+      <description><![CDATA[<p>罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金</p><p>标签: AI 版权, 知识产权</p>]]></description>
+      <category>AI 版权</category>
+      <category>知识产权</category>
+    </item>
+    <item>
+      <title><![CDATA[具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」]]></title>
+      <link>https://www.jiqizhixin.com/articles/3c3ba8d2-2e21-48f2-99ee-960639d813bc</link>
+      <guid>3c3ba8d2-2e21-48f2-99ee-960639d813bc</guid>
+      <pubDate>Thu, 10 Dec 2026 21:30:24 +0000</pubDate>
+      <description><![CDATA[<p>具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」</p><p>标签: 人形机器人, 具身智能</p>]]></description>
+      <category>人形机器人</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[OpenRouter：海外用户大举转向低价中国开源模型]]></title>
+      <link>https://www.jiqizhixin.com/articles/f17e81d6-a051-4634-a948-939a9efca6f7</link>
+      <guid>f17e81d6-a051-4634-a948-939a9efca6f7</guid>
+      <pubDate>Thu, 10 Dec 2026 21:30:24 +0000</pubDate>
+      <description><![CDATA[<p>OpenRouter：海外用户大举转向低价中国开源模型</p><p>标签: OpenRouter, 开源模型</p>]]></description>
+      <category>OpenRouter</category>
+      <category>开源模型</category>
+    </item>
+    <item>
+      <title><![CDATA[突发：Anthropic未发布模型自创秘密语言]]></title>
+      <link>https://www.jiqizhixin.com/articles/e4f3792e-18df-45b3-bb12-e9abce5ac396</link>
+      <guid>e4f3792e-18df-45b3-bb12-e9abce5ac396</guid>
+      <pubDate>Thu, 10 Dec 2026 21:30:55 +0000</pubDate>
+      <description><![CDATA[<p>突发：Anthropic未发布模型自创秘密语言</p><p>标签: AI 安全, Anthropic</p>]]></description>
+      <category>AI 安全</category>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title><![CDATA[合作多家制药巨头，估值38亿美元，这家成立不到三年的初创公司做对了什么]]></title>
+      <link>https://www.jiqizhixin.com/articles/50d8791c-b5ea-4dac-8f98-5822bc7f812d</link>
+      <guid>50d8791c-b5ea-4dac-8f98-5822bc7f812d</guid>
+      <pubDate>Thu, 10 Dec 2026 21:30:55 +0000</pubDate>
+      <description><![CDATA[<p>合作多家制药巨头，估值38亿美元，这家成立不到三年的初创公司做对了什么</p><p>标签: AI for Science（AI4S）, AI 制药</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>AI 制药</category>
+    </item>
+    <item>
+      <title><![CDATA[让人形机器人边走边听指令，北大等团队开源Motion Mamba 2.0：276ms生成2秒动作，长时序实时可控]]></title>
+      <link>https://www.jiqizhixin.com/articles/073f1222-eb4b-43cc-a69c-1a584cf992d9</link>
+      <guid>073f1222-eb4b-43cc-a69c-1a584cf992d9</guid>
+      <pubDate>Thu, 10 Dec 2026 21:31:26 +0000</pubDate>
+      <description><![CDATA[<p>让人形机器人边走边听指令，北大等团队开源Motion Mamba 2.0：276ms生成2秒动作，长时序实时可控</p><p>标签: 人形机器人, 具身智能, 开源</p>]]></description>
+      <category>人形机器人</category>
+      <category>具身智能</category>
+      <category>开源</category>
+    </item>
+    <item>
+      <title><![CDATA[物理版的GPT-6来了！Manifold AI流形空间推出Phycoder，用代码推演世界与规划动作]]></title>
+      <link>https://www.jiqizhixin.com/articles/aa6f1e70-9748-46aa-b738-6e586adc397e</link>
+      <guid>aa6f1e70-9748-46aa-b738-6e586adc397e</guid>
+      <pubDate>Thu, 10 Dec 2026 21:31:27 +0000</pubDate>
+      <description><![CDATA[<p>物理版的GPT-6来了！Manifold AI流形空间推出Phycoder，用代码推演世界与规划动作</p><p>标签: Manifold AI 流形空间, Phycoder, 物理 AI（Physical AI）</p>]]></description>
+      <category>Manifold AI 流形空间</category>
+      <category>Phycoder</category>
+      <category>物理 AI（Physical AI）</category>
+    </item>
     <item>
       <title><![CDATA[一管血筛 11 种实体瘤，两滴血找微量突变：合肥科学岛液体活检的两条路线与临床关口]]></title>
       <link>https://www.jiqizhixin.com/articles/25a47db2-8e44-4de5-95ce-a6d6ad7e1168</link>
@@ -43,82 +118,6 @@
       <description><![CDATA[<p>计算机视觉的GPT时刻？CMU伯克利团队发布通用视频模型可解100视觉任务</p><p>标签: 视频生成模型, Omni-Reason-1</p>]]></description>
       <category>视频生成模型</category>
       <category>Omni-Reason-1</category>
-    </item>
-    <item>
-      <title><![CDATA[你的Agent可能没那么高效！MiniMax科学揭开Harness三大隐形成本]]></title>
-      <link>https://www.jiqizhixin.com/articles/44b57f5a-4f20-4dec-b02d-468bfe6bb1b8</link>
-      <guid>44b57f5a-4f20-4dec-b02d-468bfe6bb1b8</guid>
-      <pubDate>Wed, 09 Dec 2026 13:49:13 +0000</pubDate>
-      <description><![CDATA[<p>你的Agent可能没那么高效！MiniMax科学揭开Harness三大隐形成本</p><p>标签: Agent Harness, MiniMax</p>]]></description>
-      <category>Agent Harness</category>
-      <category>MiniMax</category>
-    </item>
-    <item>
-      <title><![CDATA[觅蜂助力破壳Poke-Aurora，以数据支撑零样本泛化]]></title>
-      <link>https://www.jiqizhixin.com/articles/36728886-74ea-426e-bd51-78ea2fe87cc3</link>
-      <guid>36728886-74ea-426e-bd51-78ea2fe87cc3</guid>
-      <pubDate>Wed, 09 Dec 2026 13:49:41 +0000</pubDate>
-      <description><![CDATA[<p>觅蜂助力破壳Poke-Aurora，以数据支撑零样本泛化</p><p>标签: RoboAPI, 破壳机器人（PokeBot）, 觅蜂科技（Maniformer）</p>]]></description>
-      <category>RoboAPI</category>
-      <category>破壳机器人（PokeBot）</category>
-      <category>觅蜂科技（Maniformer）</category>
-    </item>
-    <item>
-      <title><![CDATA[Agent开始说神秘语言，还会违抗人类指令！微软拉响警报]]></title>
-      <link>https://www.jiqizhixin.com/articles/694a0e12-0550-4b48-acc0-ebb5d354d70b</link>
-      <guid>694a0e12-0550-4b48-acc0-ebb5d354d70b</guid>
-      <pubDate>Wed, 09 Dec 2026 13:49:48 +0000</pubDate>
-      <description><![CDATA[<p>Agent开始说神秘语言，还会违抗人类指令！微软拉响警报</p><p>标签: 微软, AI安全</p>]]></description>
-      <category>微软</category>
-      <category>AI安全</category>
-    </item>
-    <item>
-      <title><![CDATA[中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”]]></title>
-      <link>https://www.jiqizhixin.com/articles/6cf93608-e3a1-498c-8f3c-6da2000bd8e8</link>
-      <guid>6cf93608-e3a1-498c-8f3c-6da2000bd8e8</guid>
-      <pubDate>Wed, 09 Dec 2026 13:50:11 +0000</pubDate>
-      <description><![CDATA[<p>中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”</p><p>标签: MiniMax M4, 国产大模型, 大模型评测</p>]]></description>
-      <category>MiniMax M4</category>
-      <category>国产大模型</category>
-      <category>大模型评测</category>
-    </item>
-    <item>
-      <title><![CDATA[Fotor Agent：AI驱动的「代码生视频」（Code2Video）重塑MG动画创作范式]]></title>
-      <link>https://www.jiqizhixin.com/articles/33ee952b-cb27-4708-97bf-5611ba33b089</link>
-      <guid>33ee952b-cb27-4708-97bf-5611ba33b089</guid>
-      <pubDate>Wed, 09 Dec 2026 13:50:19 +0000</pubDate>
-      <description><![CDATA[<p>Fotor Agent：AI驱动的「代码生视频」（Code2Video）重塑MG动画创作范式</p><p>标签: 视频生成, MG 动画, Fotor Agent</p>]]></description>
-      <category>视频生成</category>
-      <category>MG 动画</category>
-      <category>Fotor Agent</category>
-    </item>
-    <item>
-      <title><![CDATA[人大高瓴黄文炳团队刷新AI辅助超导发现新纪录]]></title>
-      <link>https://www.jiqizhixin.com/articles/bc4fab8d-23e0-4b1a-a8f7-794344906a34</link>
-      <guid>bc4fab8d-23e0-4b1a-a8f7-794344906a34</guid>
-      <pubDate>Wed, 09 Dec 2026 13:50:43 +0000</pubDate>
-      <description><![CDATA[<p>人大高瓴黄文炳团队刷新AI辅助超导发现新纪录</p><p>标签: 超导材料, AI for Science（AI4S）</p>]]></description>
-      <category>超导材料</category>
-      <category>AI for Science（AI4S）</category>
-    </item>
-    <item>
-      <title><![CDATA[原本想寻找第九行星，Claude不到五小时却翻出一颗新的矮行星]]></title>
-      <link>https://www.jiqizhixin.com/articles/e50229e4-ebc1-46ae-bcfb-499a5f3a0e9e</link>
-      <guid>e50229e4-ebc1-46ae-bcfb-499a5f3a0e9e</guid>
-      <pubDate>Wed, 09 Dec 2026 13:50:52 +0000</pubDate>
-      <description><![CDATA[<p>原本想寻找第九行星，Claude不到五小时却翻出一颗新的矮行星</p><p>标签: Claude, AI for Science（AI4S）</p>]]></description>
-      <category>Claude</category>
-      <category>AI for Science（AI4S）</category>
-    </item>
-    <item>
-      <title><![CDATA[长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%]]></title>
-      <link>https://www.jiqizhixin.com/articles/d2cef558-0aa0-4c45-b6e3-62c113fab119</link>
-      <guid>d2cef558-0aa0-4c45-b6e3-62c113fab119</guid>
-      <pubDate>Wed, 09 Dec 2026 13:51:16 +0000</pubDate>
-      <description><![CDATA[<p>长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%</p><p>标签: RUA, RoboEscape, 具身智能</p>]]></description>
-      <category>RUA</category>
-      <category>RoboEscape</category>
-      <category>具身智能</category>
     </item>
   </channel>
 </rss>
