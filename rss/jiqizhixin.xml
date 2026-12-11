@@ -4,120 +4,119 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:31:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:16:03 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
-      <title><![CDATA[破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署]]></title>
-      <link>https://www.jiqizhixin.com/articles/a0139cf3-6b35-4890-aad9-1faac2096e20</link>
-      <guid>a0139cf3-6b35-4890-aad9-1faac2096e20</guid>
-      <pubDate>Thu, 10 Dec 2026 21:29:55 +0000</pubDate>
-      <description><![CDATA[<p>破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署</p><p>标签: 上海创智学院, 具身智能, 开源</p>]]></description>
-      <category>上海创智学院</category>
-      <category>具身智能</category>
+      <title><![CDATA[33B大模型装进一张游戏显卡：北大与阿里开源流式音视频生成加速框架SparkStreamer]]></title>
+      <link>https://www.jiqizhixin.com/articles/4531b669-ec1c-4dd6-bdd0-3cfa0ee01d4a</link>
+      <guid>4531b669-ec1c-4dd6-bdd0-3cfa0ee01d4a</guid>
+      <pubDate>Fri, 11 Dec 2026 11:13:27 +0000</pubDate>
+      <description><![CDATA[<p>33B大模型装进一张游戏显卡：北大与阿里开源流式音视频生成加速框架SparkStreamer</p><p>标签: 视频生成, SparkStreamer, 开源</p>]]></description>
+      <category>视频生成</category>
+      <category>SparkStreamer</category>
       <category>开源</category>
     </item>
     <item>
-      <title><![CDATA[罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金]]></title>
-      <link>https://www.jiqizhixin.com/articles/7edc6862-ea98-411b-b19c-ecce2198dfe3</link>
-      <guid>7edc6862-ea98-411b-b19c-ecce2198dfe3</guid>
-      <pubDate>Thu, 10 Dec 2026 21:29:55 +0000</pubDate>
-      <description><![CDATA[<p>罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金</p><p>标签: AI 版权, 知识产权</p>]]></description>
-      <category>AI 版权</category>
-      <category>知识产权</category>
-    </item>
-    <item>
-      <title><![CDATA[具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」]]></title>
-      <link>https://www.jiqizhixin.com/articles/3c3ba8d2-2e21-48f2-99ee-960639d813bc</link>
-      <guid>3c3ba8d2-2e21-48f2-99ee-960639d813bc</guid>
-      <pubDate>Thu, 10 Dec 2026 21:30:24 +0000</pubDate>
-      <description><![CDATA[<p>具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」</p><p>标签: 人形机器人, 具身智能</p>]]></description>
-      <category>人形机器人</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[OpenRouter：海外用户大举转向低价中国开源模型]]></title>
-      <link>https://www.jiqizhixin.com/articles/f17e81d6-a051-4634-a948-939a9efca6f7</link>
-      <guid>f17e81d6-a051-4634-a948-939a9efca6f7</guid>
-      <pubDate>Thu, 10 Dec 2026 21:30:24 +0000</pubDate>
-      <description><![CDATA[<p>OpenRouter：海外用户大举转向低价中国开源模型</p><p>标签: OpenRouter, 开源模型</p>]]></description>
-      <category>OpenRouter</category>
-      <category>开源模型</category>
-    </item>
-    <item>
-      <title><![CDATA[突发：Anthropic未发布模型自创秘密语言]]></title>
-      <link>https://www.jiqizhixin.com/articles/e4f3792e-18df-45b3-bb12-e9abce5ac396</link>
-      <guid>e4f3792e-18df-45b3-bb12-e9abce5ac396</guid>
-      <pubDate>Thu, 10 Dec 2026 21:30:55 +0000</pubDate>
-      <description><![CDATA[<p>突发：Anthropic未发布模型自创秘密语言</p><p>标签: AI 安全, Anthropic</p>]]></description>
-      <category>AI 安全</category>
+      <title><![CDATA[Anthropic未公开模型，已经排到Model 7了]]></title>
+      <link>https://www.jiqizhixin.com/articles/9e0bd990-9037-4468-a84f-4b1cde1641f2</link>
+      <guid>9e0bd990-9037-4468-a84f-4b1cde1641f2</guid>
+      <pubDate>Fri, 11 Dec 2026 11:13:25 +0000</pubDate>
+      <description><![CDATA[<p>Anthropic未公开模型，已经排到Model 7了</p><p>标签: 基础模型, Anthropic</p>]]></description>
+      <category>基础模型</category>
       <category>Anthropic</category>
     </item>
     <item>
-      <title><![CDATA[合作多家制药巨头，估值38亿美元，这家成立不到三年的初创公司做对了什么]]></title>
-      <link>https://www.jiqizhixin.com/articles/50d8791c-b5ea-4dac-8f98-5822bc7f812d</link>
-      <guid>50d8791c-b5ea-4dac-8f98-5822bc7f812d</guid>
-      <pubDate>Thu, 10 Dec 2026 21:30:55 +0000</pubDate>
-      <description><![CDATA[<p>合作多家制药巨头，估值38亿美元，这家成立不到三年的初创公司做对了什么</p><p>标签: AI for Science（AI4S）, AI 制药</p>]]></description>
-      <category>AI for Science（AI4S）</category>
-      <category>AI 制药</category>
+      <title><![CDATA[对话即梦AI：500天后，视频能像文字一样被编辑吗？]]></title>
+      <link>https://www.jiqizhixin.com/articles/b0bacb82-44ba-48e4-95f4-fbdb7a5a8edd</link>
+      <guid>b0bacb82-44ba-48e4-95f4-fbdb7a5a8edd</guid>
+      <pubDate>Fri, 11 Dec 2026 11:13:55 +0000</pubDate>
+      <description><![CDATA[<p>对话即梦AI：500天后，视频能像文字一样被编辑吗？</p><p>标签: 视频生成, AIGC, 即梦AI</p>]]></description>
+      <category>视频生成</category>
+      <category>AIGC</category>
+      <category>即梦AI</category>
     </item>
     <item>
-      <title><![CDATA[让人形机器人边走边听指令，北大等团队开源Motion Mamba 2.0：276ms生成2秒动作，长时序实时可控]]></title>
-      <link>https://www.jiqizhixin.com/articles/073f1222-eb4b-43cc-a69c-1a584cf992d9</link>
-      <guid>073f1222-eb4b-43cc-a69c-1a584cf992d9</guid>
-      <pubDate>Thu, 10 Dec 2026 21:31:26 +0000</pubDate>
-      <description><![CDATA[<p>让人形机器人边走边听指令，北大等团队开源Motion Mamba 2.0：276ms生成2秒动作，长时序实时可控</p><p>标签: 人形机器人, 具身智能, 开源</p>]]></description>
-      <category>人形机器人</category>
+      <title><![CDATA[扩散智能创始人孔令鹏：扩散模型有望成为具身智能的统一多模态底座]]></title>
+      <link>https://www.jiqizhixin.com/articles/457b7ca8-9171-46c9-a32b-979488454c42</link>
+      <guid>457b7ca8-9171-46c9-a32b-979488454c42</guid>
+      <pubDate>Fri, 11 Dec 2026 11:13:55 +0000</pubDate>
+      <description><![CDATA[<p>扩散智能创始人孔令鹏：扩散模型有望成为具身智能的统一多模态底座</p><p>标签: 具身智能, XAIR 2026</p>]]></description>
       <category>具身智能</category>
+      <category>XAIR 2026</category>
+    </item>
+    <item>
+      <title><![CDATA[Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real]]></title>
+      <link>https://www.jiqizhixin.com/articles/e0fcf85b-aa6e-4bcb-9a39-53a8c4d7b352</link>
+      <guid>e0fcf85b-aa6e-4bcb-9a39-53a8c4d7b352</guid>
+      <pubDate>Fri, 11 Dec 2026 11:14:26 +0000</pubDate>
+      <description><![CDATA[<p>Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real</p><p>标签: Real2Worlds2Real, 世界模型, 具身智能</p>]]></description>
+      <category>Real2Worlds2Real</category>
+      <category>世界模型</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分]]></title>
+      <link>https://www.jiqizhixin.com/articles/633a55ea-1898-40a5-ad5d-27520c813aaf</link>
+      <guid>633a55ea-1898-40a5-ad5d-27520c813aaf</guid>
+      <pubDate>Fri, 11 Dec 2026 11:14:28 +0000</pubDate>
+      <description><![CDATA[<p>openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分</p><p>标签: AI 编程, openJiuwen</p>]]></description>
+      <category>AI 编程</category>
+      <category>openJiuwen</category>
+    </item>
+    <item>
+      <title><![CDATA[从细胞信号到分子结构：DeepMind与OpenAI同日公布两项研究进展]]></title>
+      <link>https://www.jiqizhixin.com/articles/4e123d0c-e906-479d-a679-4363e2fe9b1a</link>
+      <guid>4e123d0c-e906-479d-a679-4363e2fe9b1a</guid>
+      <pubDate>Fri, 11 Dec 2026 11:14:58 +0000</pubDate>
+      <description><![CDATA[<p>从细胞信号到分子结构：DeepMind与OpenAI同日公布两项研究进展</p><p>标签: 分子科学, AI for Science（AI4S）</p>]]></description>
+      <category>分子科学</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型]]></title>
+      <link>https://www.jiqizhixin.com/articles/5d33887f-da99-4310-9acf-03ebfcef6e5d</link>
+      <guid>5d33887f-da99-4310-9acf-03ebfcef6e5d</guid>
+      <pubDate>Fri, 11 Dec 2026 11:15:00 +0000</pubDate>
+      <description><![CDATA[<p>aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型</p><p>标签: 决策模型, 开源, aiXcoder</p>]]></description>
+      <category>决策模型</category>
       <category>开源</category>
+      <category>aiXcoder</category>
     </item>
     <item>
-      <title><![CDATA[物理版的GPT-6来了！Manifold AI流形空间推出Phycoder，用代码推演世界与规划动作]]></title>
-      <link>https://www.jiqizhixin.com/articles/aa6f1e70-9748-46aa-b738-6e586adc397e</link>
-      <guid>aa6f1e70-9748-46aa-b738-6e586adc397e</guid>
-      <pubDate>Thu, 10 Dec 2026 21:31:27 +0000</pubDate>
-      <description><![CDATA[<p>物理版的GPT-6来了！Manifold AI流形空间推出Phycoder，用代码推演世界与规划动作</p><p>标签: Manifold AI 流形空间, Phycoder, 物理 AI（Physical AI）</p>]]></description>
-      <category>Manifold AI 流形空间</category>
-      <category>Phycoder</category>
-      <category>物理 AI（Physical AI）</category>
+      <title><![CDATA[每人每天免费领 1 亿 Token，累计用掉 10 万亿！中国科大的「词元计划」]]></title>
+      <link>https://www.jiqizhixin.com/articles/074cbe3f-4afe-457b-828a-c2e165ff247b</link>
+      <guid>074cbe3f-4afe-457b-828a-c2e165ff247b</guid>
+      <pubDate>Fri, 11 Dec 2026 11:15:30 +0000</pubDate>
+      <description><![CDATA[<p>每人每天免费领 1 亿 Token，累计用掉 10 万亿！中国科大的「词元计划」</p><p>标签: 中国科大, token</p>]]></description>
+      <category>中国科大</category>
+      <category>token</category>
     </item>
     <item>
-      <title><![CDATA[一管血筛 11 种实体瘤，两滴血找微量突变：合肥科学岛液体活检的两条路线与临床关口]]></title>
-      <link>https://www.jiqizhixin.com/articles/25a47db2-8e44-4de5-95ce-a6d6ad7e1168</link>
-      <guid>25a47db2-8e44-4de5-95ce-a6d6ad7e1168</guid>
-      <pubDate>Thu, 10 Dec 2026 04:45:11 +0000</pubDate>
-      <description><![CDATA[<p>一管血筛 11 种实体瘤，两滴血找微量突变：合肥科学岛液体活检的两条路线与临床关口</p><p>标签: AI医疗, AI for Science（AI4S）</p>]]></description>
-      <category>AI医疗</category>
-      <category>AI for Science（AI4S）</category>
+      <title><![CDATA[让数据更好地服务业务，多彩新媒向高质量数据集服务商迈进]]></title>
+      <link>https://www.jiqizhixin.com/articles/16e1c458-1148-48b5-9bcf-1676de3fa2e0</link>
+      <guid>16e1c458-1148-48b5-9bcf-1676de3fa2e0</guid>
+      <pubDate>Fri, 11 Dec 2026 11:15:31 +0000</pubDate>
+      <description><![CDATA[<p>让数据更好地服务业务，多彩新媒向高质量数据集服务商迈进</p><p>标签: IPTV, 大数据技术</p>]]></description>
+      <category>IPTV</category>
+      <category>大数据技术</category>
     </item>
     <item>
-      <title><![CDATA[首个神经网络基础模型问世！直接学习5万个模型的权重]]></title>
-      <link>https://www.jiqizhixin.com/articles/ca172ba9-221a-433f-8456-2474e1d69c74</link>
-      <guid>ca172ba9-221a-433f-8456-2474e1d69c74</guid>
-      <pubDate>Thu, 10 Dec 2026 04:45:11 +0000</pubDate>
-      <description><![CDATA[<p>首个神经网络基础模型问世！直接学习5万个模型的权重</p><p>标签: Weight Space Labs, 神经网络, Theta</p>]]></description>
-      <category>Weight Space Labs</category>
-      <category>神经网络</category>
-      <category>Theta</category>
+      <title><![CDATA[外媒：DeepSeek将2月提交IPO申请，估值1.6万亿]]></title>
+      <link>https://www.jiqizhixin.com/articles/6f4a4794-c5c9-46cb-b890-f2a940620a0f</link>
+      <guid>6f4a4794-c5c9-46cb-b890-f2a940620a0f</guid>
+      <pubDate>Fri, 11 Dec 2026 11:16:02 +0000</pubDate>
+      <description><![CDATA[<p>外媒：DeepSeek将2月提交IPO申请，估值1.6万亿</p><p>标签: 公开募股（IPO）, DeepSeek</p>]]></description>
+      <category>公开募股（IPO）</category>
+      <category>DeepSeek</category>
     </item>
     <item>
-      <title><![CDATA[刚融超亿元！LogicOrigin要造物理版Claude Code]]></title>
-      <link>https://www.jiqizhixin.com/articles/270d9ca6-824c-4c5a-9958-29aee714f919</link>
-      <guid>270d9ca6-824c-4c5a-9958-29aee714f919</guid>
-      <pubDate>Thu, 10 Dec 2026 04:45:41 +0000</pubDate>
-      <description><![CDATA[<p>刚融超亿元！LogicOrigin要造物理版Claude Code</p><p>标签: 物理 AI（Physical AI）, 具身智能, LogicOrigin（逻辑起源）</p>]]></description>
-      <category>物理 AI（Physical AI）</category>
-      <category>具身智能</category>
-      <category>LogicOrigin（逻辑起源）</category>
-    </item>
-    <item>
-      <title><![CDATA[计算机视觉的GPT时刻？CMU伯克利团队发布通用视频模型可解100视觉任务]]></title>
-      <link>https://www.jiqizhixin.com/articles/d5037a76-8943-4511-a35a-1126bda27107</link>
-      <guid>d5037a76-8943-4511-a35a-1126bda27107</guid>
-      <pubDate>Wed, 09 Dec 2026 13:49:14 +0000</pubDate>
-      <description><![CDATA[<p>计算机视觉的GPT时刻？CMU伯克利团队发布通用视频模型可解100视觉任务</p><p>标签: 视频生成模型, Omni-Reason-1</p>]]></description>
-      <category>视频生成模型</category>
-      <category>Omni-Reason-1</category>
+      <title><![CDATA[首个网友共创的IP被官方认领，“千问大小姐”入驻千问APP]]></title>
+      <link>https://www.jiqizhixin.com/articles/f9feed11-6118-49e6-9b72-245b85e129d7</link>
+      <guid>f9feed11-6118-49e6-9b72-245b85e129d7</guid>
+      <pubDate>Fri, 11 Dec 2026 11:16:03 +0000</pubDate>
+      <description><![CDATA[<p>首个网友共创的IP被官方认领，“千问大小姐”入驻千问APP</p><p>标签: IP形象, 千问App</p>]]></description>
+      <category>IP形象</category>
+      <category>千问App</category>
     </item>
   </channel>
 </rss>
