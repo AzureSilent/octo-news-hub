@@ -4,8 +4,38 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:16:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:39:39 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[13万间房、380万个物体，代码世界模型终于有了自己的ImageNet]]></title>
+      <link>https://www.jiqizhixin.com/articles/add916c7-8506-4c8c-9c10-5f9604539669</link>
+      <guid>add916c7-8506-4c8c-9c10-5f9604539669</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>13万间房、380万个物体，代码世界模型终于有了自己的ImageNet</p><p>标签: HyperScene, 视频生成, 世界模型</p>]]></description>
+      <category>HyperScene</category>
+      <category>视频生成</category>
+      <category>世界模型</category>
+    </item>
+    <item>
+      <title><![CDATA[刚刚，商汤这个新产品，让大肥鱼活过来了]]></title>
+      <link>https://www.jiqizhixin.com/articles/24d5439e-0ad0-45b1-8572-14f9b24fe84c</link>
+      <guid>24d5439e-0ad0-45b1-8572-14f9b24fe84c</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>刚刚，商汤这个新产品，让大肥鱼活过来了</p><p>标签: 数字人, 商汤科技, 实时交互</p>]]></description>
+      <category>数字人</category>
+      <category>商汤科技</category>
+      <category>实时交互</category>
+    </item>
+    <item>
+      <title><![CDATA[小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区]]></title>
+      <link>https://www.jiqizhixin.com/articles/a9343dd1-5d4a-4c73-98c7-1ecc34fb7ca3</link>
+      <guid>a9343dd1-5d4a-4c73-98c7-1ecc34fb7ca3</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区</p><p>标签: 虹膜支付, 小米, 智能眼镜</p>]]></description>
+      <category>虹膜支付</category>
+      <category>小米</category>
+      <category>智能眼镜</category>
+    </item>
     <item>
       <title><![CDATA[33B大模型装进一张游戏显卡：北大与阿里开源流式音视频生成加速框架SparkStreamer]]></title>
       <link>https://www.jiqizhixin.com/articles/4531b669-ec1c-4dd6-bdd0-3cfa0ee01d4a</link>
@@ -90,33 +120,6 @@
       <description><![CDATA[<p>每人每天免费领 1 亿 Token，累计用掉 10 万亿！中国科大的「词元计划」</p><p>标签: 中国科大, token</p>]]></description>
       <category>中国科大</category>
       <category>token</category>
-    </item>
-    <item>
-      <title><![CDATA[让数据更好地服务业务，多彩新媒向高质量数据集服务商迈进]]></title>
-      <link>https://www.jiqizhixin.com/articles/16e1c458-1148-48b5-9bcf-1676de3fa2e0</link>
-      <guid>16e1c458-1148-48b5-9bcf-1676de3fa2e0</guid>
-      <pubDate>Fri, 11 Dec 2026 11:15:31 +0000</pubDate>
-      <description><![CDATA[<p>让数据更好地服务业务，多彩新媒向高质量数据集服务商迈进</p><p>标签: IPTV, 大数据技术</p>]]></description>
-      <category>IPTV</category>
-      <category>大数据技术</category>
-    </item>
-    <item>
-      <title><![CDATA[外媒：DeepSeek将2月提交IPO申请，估值1.6万亿]]></title>
-      <link>https://www.jiqizhixin.com/articles/6f4a4794-c5c9-46cb-b890-f2a940620a0f</link>
-      <guid>6f4a4794-c5c9-46cb-b890-f2a940620a0f</guid>
-      <pubDate>Fri, 11 Dec 2026 11:16:02 +0000</pubDate>
-      <description><![CDATA[<p>外媒：DeepSeek将2月提交IPO申请，估值1.6万亿</p><p>标签: 公开募股（IPO）, DeepSeek</p>]]></description>
-      <category>公开募股（IPO）</category>
-      <category>DeepSeek</category>
-    </item>
-    <item>
-      <title><![CDATA[首个网友共创的IP被官方认领，“千问大小姐”入驻千问APP]]></title>
-      <link>https://www.jiqizhixin.com/articles/f9feed11-6118-49e6-9b72-245b85e129d7</link>
-      <guid>f9feed11-6118-49e6-9b72-245b85e129d7</guid>
-      <pubDate>Fri, 11 Dec 2026 11:16:03 +0000</pubDate>
-      <description><![CDATA[<p>首个网友共创的IP被官方认领，“千问大小姐”入驻千问APP</p><p>标签: IP形象, 千问App</p>]]></description>
-      <category>IP形象</category>
-      <category>千问App</category>
     </item>
   </channel>
 </rss>
