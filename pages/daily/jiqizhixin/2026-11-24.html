@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>机器之心 - 2026年11月24日 文章列表</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 1.8em;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .header p {
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+        
+        .nav-links {
+            padding: 15px 30px;
+            background: #f9fafb;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .nav-link {
+            padding: 8px 16px;
+            background: white;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #374151;
+            transition: all 0.2s ease;
+        }
+        
+        .nav-link:hover {
+            background: #f3f4f6;
+            border-color: #9ca3af;
+        }
+        
+        .prev-link {
+            margin-right: auto;
+        }
+        
+        .next-link {
+            margin-left: auto;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .article {
+            border-bottom: 1px solid #e5e7eb;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+        }
+        
+        .article:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        .article-header {
+            cursor: pointer;
+            padding: 10px 0;
+            transition: background 0.2s ease;
+        }
+        
+        .article-header:hover {
+            background: #f9fafb;
+            margin: 0 -10px;
+            padding: 10px;
+            border-radius: 6px;
+        }
+        
+        .article-title {
+            font-size: 1.2em;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .article-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.9em;
+            color: #6b7280;
+            align-items: center;
+        }
+        
+        .article-time {
+            background: #e5e7eb;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        
+        .article-link a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .article-link a:hover {
+            text-decoration: underline;
+        }
+        
+        .article-content {
+            margin-top: 15px;
+            padding: 15px;
+            background: #f9fafb;
+            border-radius: 6px;
+            border-left: 3px solid #667eea;
+        }
+        
+        .article-summary {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .article-full {
+            color: #374151;
+        }
+        
+        .article-full img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        
+        .article-full p {
+            margin-bottom: 10px;
+        }
+        
+        .no-articles {
+            text-align: center;
+            padding: 60px 20px;
+            color: #6b7280;
+        }
+        
+        .footer {
+            background: #f9fafb;
+            padding: 20px;
+            text-align: center;
+            color: #6b7280;
+            border-top: 1px solid #e5e7eb;
+            font-size: 0.9em;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+            
+            .header {
+                padding: 20px;
+            }
+            
+            .article-title {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+    <script>
+        function toggleArticle(id) {
+            var content = document.getElementById('content-' + id);
+            if (content.style.display === 'none') {
+                content.style.display = 'block';
+            } else {
+                content.style.display = 'none';
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>机器之心 - 2026年11月24日 文章列表</h1>
+            <p>专业的人工智能媒体和服务平台</p>
+        </div>
+        
+        <div class="nav-links">
+        <a href="2026-11-23.html" class="nav-link prev-link">← 2026-11-23</a>
+        <a href="2026-11-25.html" class="nav-link next-link">2026-11-25 →</a>
+      </div>
+
+        
+        <div class="content">
+            
+    <article class="article" id="article-0">
+      <div class="article-header" onclick="toggleArticle(0)">
+        <h2 class="article-title">22. Gemini智能体寻找更快的量子算法，DeepMind引入形式化验证</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 22:24</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/b6ac5162-57da-4c0e-a799-f1c182dfedb4" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-0" style="display: none;">
+        <p>Gemini智能体寻找更快的量子算法，DeepMind引入形式化验证</p><p>标签: AI for Science（AI4S）, Google Quantum AI, Google DeepMind</p>
+      </div>
+    </article>
+    <article class="article" id="article-1">
+      <div class="article-header" onclick="toggleArticle(1)">
+        <h2 class="article-title">21. 从识别疾病到预测风险，蚂蚁百灵开源医疗健康预测模型LingSante Pulse</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 22:23</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/9e67cbcd-0f9e-4b4d-a1da-bbf21a6f6aea" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-1" style="display: none;">
+        <p>从识别疾病到预测风险，蚂蚁百灵开源医疗健康预测模型LingSante Pulse</p><p>标签: 蚂蚁百灵, LingSante Pulse, 医疗健康预测模型</p>
+      </div>
+    </article>
+    <article class="article" id="article-2">
+      <div class="article-header" onclick="toggleArticle(2)">
+        <h2 class="article-title">20. 豆包个人AI助理产品“小豆”开启邀请制公测</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 22:23</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/c87739a6-3c00-4650-a802-bd74d415962b" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-2" style="display: none;">
+        <p>豆包个人AI助理产品“小豆”开启邀请制公测</p><p>标签: 小豆, 个人AI助理, 豆包</p>
+      </div>
+    </article>
+    <article class="article" id="article-3">
+      <div class="article-header" onclick="toggleArticle(3)">
+        <h2 class="article-title">19. Manifold AI 流形空间联合清华等开源手部世界模型评测基准 HandWorldBench：从指尖出发的世界模型标尺</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 22:23</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/c1cff69a-00e6-4174-aa8b-a702685f25d6" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-3" style="display: none;">
+        <p>Manifold AI 流形空间联合清华等开源手部世界模型评测基准 HandWorldBench：从指尖出发的世界模型标尺</p><p>标签: HandWorldBench, 清华大学, Manifold AI 流形空间</p>
+      </div>
+    </article>
+    <article class="article" id="article-4">
+      <div class="article-header" onclick="toggleArticle(4)">
+        <h2 class="article-title">18. 多教师LLM蒸馏新突破：从参数更新几何出发，PMOPD让模型同时学好数学、推理与代码</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 22:22</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/9689caae-d2ee-45f0-b3ef-a1f83d0af1c6" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-4" style="display: none;">
+        <p>多教师LLM蒸馏新突破：从参数更新几何出发，PMOPD让模型同时学好数学、推理与代码</p><p>标签: PMOPD, 蚂蚁集团</p>
+      </div>
+    </article>
+    <article class="article" id="article-5">
+      <div class="article-header" onclick="toggleArticle(5)">
+        <h2 class="article-title">17. 迈向具身智能的GPT时刻！Einsia AI开源首个万级具身RL环境RoboUniverse-10K</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 22:22</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/de7d9b2c-e729-4d98-8af5-e96858badb79" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-5" style="display: none;">
+        <p>迈向具身智能的GPT时刻！Einsia AI开源首个万级具身RL环境RoboUniverse-10K</p><p>标签: RoboUniverse-10K, 清华大学, Einsia AI</p>
+      </div>
+    </article>
+    <article class="article" id="article-6">
+      <div class="article-header" onclick="toggleArticle(6)">
+        <h2 class="article-title">16. 具身智能商业化提速！网易灵动与柳工达成战略合作，单季作业量超去年全年</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 22:22</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/f5239e13-9ce1-40bf-a882-c6214a50b9fb" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-6" style="display: none;">
+        <p>具身智能商业化提速！网易灵动与柳工达成战略合作，单季作业量超去年全年</p><p>标签: 柳工集团, 网易灵动, bauma CHINA 2026</p>
+      </div>
+    </article>
+    <article class="article" id="article-7">
+      <div class="article-header" onclick="toggleArticle(7)">
+        <h2 class="article-title">15. EMNLP 2026杰出论文 | 统一多模态模型，想对了却画错了？UCSD、USC、UIUC与CMU提出UReason</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 22:22</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/96da974c-6ab4-4235-a530-ca8f99ebb40a" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-7" style="display: none;">
+        <p>EMNLP 2026杰出论文 | 统一多模态模型，想对了却画错了？UCSD、USC、UIUC与CMU提出UReason</p><p>标签: UReason, 加州大学圣地亚哥分校（UCSD）, EMNLP 2026</p>
+      </div>
+    </article>
+    <article class="article" id="article-8">
+      <div class="article-header" onclick="toggleArticle(8)">
+        <h2 class="article-title">14. 看一遍就会，60ms出手，最强生产力模型来了</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 22:22</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/7700abe9-cf91-47a4-abaf-2930cd8097d3" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-8" style="display: none;">
+        <p>看一遍就会，60ms出手，最强生产力模型来了</p><p>标签: G0.7, 星海图（Galaxea）</p>
+      </div>
+    </article>
+    <article class="article" id="article-9">
+      <div class="article-header" onclick="toggleArticle(9)">
+        <h2 class="article-title">13. 把质谱仪压缩进 10 升以内 | 合肥团队用 MEMS 芯片探索小型化新路径</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 11:33</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/b5ddfbaf-4af3-4bff-a438-296a67a3bf36" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-9" style="display: none;">
+        <p>把质谱仪压缩进 10 升以内 | 合肥团队用 MEMS 芯片探索小型化新路径</p><p>标签: MEMS, 合肥物质科学研究院</p>
+      </div>
+    </article>
+    <article class="article" id="article-10">
+      <div class="article-header" onclick="toggleArticle(10)">
+        <h2 class="article-title">12. 从2D图像到3D点云，机器人操作性能能提升多少？北大等团队提出JEPA4R</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 11:33</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/8c835bcd-b906-4703-9a37-dbad63c5382f" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-10" style="display: none;">
+        <p>从2D图像到3D点云，机器人操作性能能提升多少？北大等团队提出JEPA4R</p><p>标签: JEPA4R, UC Berkeley BAIR, 北京大学</p>
+      </div>
+    </article>
+    <article class="article" id="article-11">
+      <div class="article-header" onclick="toggleArticle(11)">
+        <h2 class="article-title">11. 继黎曼猜想后，Claude给出VP≠VNP证明！通过Lean 4形式化验证</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 11:32</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/33db949c-9f4a-4766-b0a4-fb8a5d34ebaf" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-11" style="display: none;">
+        <p>继黎曼猜想后，Claude给出VP≠VNP证明！通过Lean 4形式化验证</p><p>标签: Claude, Valiant 猜想, Anthropic</p>
+      </div>
+    </article>
+    <article class="article" id="article-12">
+      <div class="article-header" onclick="toggleArticle(12)">
+        <h2 class="article-title">10. 560B开源，医疗健康版DeepSeek来了！</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 11:32</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/d5ba3a2b-ecb3-4a0c-8399-04730496e1d9" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-12" style="display: none;">
+        <p>560B开源，医疗健康版DeepSeek来了！</p><p>标签: 百灵医疗健康模型, 蚂蚁集团</p>
+      </div>
+    </article>
+    <article class="article" id="article-13">
+      <div class="article-header" onclick="toggleArticle(13)">
+        <h2 class="article-title">9. 蚂蚁发布百灵医疗健康大模型，阿福能AI“望闻问切”了</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 00:40</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/8e7667af-625e-4971-8137-780275d03cb3" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-13" style="display: none;">
+        <p>蚂蚁发布百灵医疗健康大模型，阿福能AI“望闻问切”了</p><p>标签: 百灵医疗健康大模型, 蚂蚁集团</p>
+      </div>
+    </article>
+    <article class="article" id="article-14">
+      <div class="article-header" onclick="toggleArticle(14)">
+        <h2 class="article-title">8. OpenAI发布药物化学新基准，跨冲突性质识别有前景候选药物</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 00:39</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/32e8af29-38e1-46ed-8ac1-28def4023d2c" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-14" style="display: none;">
+        <p>OpenAI发布药物化学新基准，跨冲突性质识别有前景候选药物</p><p>标签: AI for Science（AI4S）, MedChemBench, OpenAI</p>
+      </div>
+    </article>
+    <article class="article" id="article-15">
+      <div class="article-header" onclick="toggleArticle(15)">
+        <h2 class="article-title">7. NeurIPS 26｜新国立提出PEEK：扩散生成采样「偷看」一步，相同步数下FID可压49点，即插即用</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 00:39</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/0fd672a4-0ee3-4067-a1d9-5ffb7c838ea8" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-15" style="display: none;">
+        <p>NeurIPS 26｜新国立提出PEEK：扩散生成采样「偷看」一步，相同步数下FID可压49点，即插即用</p><p>标签: NeurIPS 2026, PEEK, 新加坡国立大学</p>
+      </div>
+    </article>
+    <article class="article" id="article-16">
+      <div class="article-header" onclick="toggleArticle(16)">
+        <h2 class="article-title">6. Meta亚历山大王：超级智能即将到来，AI将接管一切科学研究</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 00:39</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/5eab0155-b08e-4a3a-91d2-678fe8dc32eb" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-16" style="display: none;">
+        <p>Meta亚历山大王：超级智能即将到来，AI将接管一切科学研究</p><p>标签: 超级智能, Alexandr Wang, MeTA</p>
+      </div>
+    </article>
+    <article class="article" id="article-17">
+      <div class="article-header" onclick="toggleArticle(17)">
+        <h2 class="article-title">5. 为下一代智算系统搭建开放模拟实验室，清华、无问芯穹开源系统级仿真平台Uni3Sim</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 00:39</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/04aad6e3-0e15-43a4-b47b-b4f8afaf08e1" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-17" style="display: none;">
+        <p>为下一代智算系统搭建开放模拟实验室，清华、无问芯穹开源系统级仿真平台Uni3Sim</p><p>标签: Uni3Sim, 清华大学, 无问芯穹（Infinigence-AI）</p>
+      </div>
+    </article>
+    <article class="article" id="article-18">
+      <div class="article-header" onclick="toggleArticle(18)">
+        <h2 class="article-title">4. 刚刚，GLM-5.4上线！全新的Loop Transformer架构亮相</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 00:38</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/c93befe6-059c-4c3f-94be-79c701d9bf22" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-18" style="display: none;">
+        <p>刚刚，GLM-5.4上线！全新的Loop Transformer架构亮相</p><p>标签: Loop Transformer, GLM-5.4</p>
+      </div>
+    </article>
+    <article class="article" id="article-19">
+      <div class="article-header" onclick="toggleArticle(19)">
+        <h2 class="article-title">3. 微信新开源模型，试图打造面向端侧应用的瑞士军刀</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 00:38</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/04d277dd-7354-42be-8d4e-45361ef8f57c" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-19" style="display: none;">
+        <p>微信新开源模型，试图打造面向端侧应用的瑞士军刀</p><p>标签: WePocketModel, 微信</p>
+      </div>
+    </article>
+    <article class="article" id="article-20">
+      <div class="article-header" onclick="toggleArticle(20)">
+        <h2 class="article-title">2. 北大开源PipeLink，让GPU算子优化成为可复用组件</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 00:38</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/7810f861-8bde-4331-9e91-406ca454fe46" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-20" style="display: none;">
+        <p>北大开源PipeLink，让GPU算子优化成为可复用组件</p><p>标签: PipeLink, 北京大学</p>
+      </div>
+    </article>
+    <article class="article" id="article-21">
+      <div class="article-header" onclick="toggleArticle(21)">
+        <h2 class="article-title">1. 突发！黄仁勋重任英伟达CEO，恢复全部职位</h2>
+        <div class="article-meta">
+          <span class="article-time">11-24 00:38</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/51152680-76ff-4bf9-bf9a-5fdd076c2b20" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-21" style="display: none;">
+        <p>突发！黄仁勋重任英伟达CEO，恢复全部职位</p><p>标签: 黄仁勋（Jensen Huang）, 英伟达</p>
+      </div>
+    </article>
+        </div>
+        
+        <div class="footer">
+            <p>生成时间: 2026-11-25 15:39:58</p>
+        </div>
+    </div>
+</body>
+</html>

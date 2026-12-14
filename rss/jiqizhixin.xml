@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title><![CDATA[机器之心]]></title>
+    <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 14 Dec 2026 16:30:25 +0000</lastBuildDate>
+    <ttl>60</ttl>
+    <item>
+      <title><![CDATA[换一波Agent经验就清零？UIUC等发布Relic，给多智能体团队立「规矩」]]></title>
+      <link>https://www.jiqizhixin.com/articles/33404917-10f4-4a9a-95fc-760461d07230</link>
+      <guid>33404917-10f4-4a9a-95fc-760461d07230</guid>
+      <pubDate>Mon, 14 Dec 2026 16:27:58 +0000</pubDate>
+      <description><![CDATA[<p>换一波Agent经验就清零？UIUC等发布Relic，给多智能体团队立「规矩」</p><p>标签: 多智能体协作, UIUC</p>]]></description>
+      <category>多智能体协作</category>
+      <category>UIUC</category>
+    </item>
+    <item>
+      <title><![CDATA[周末刷屏的GPT-6.3 Astra ，原来这么离谱]]></title>
+      <link>https://www.jiqizhixin.com/articles/12872a82-829e-49ff-94a1-2f829c30cfac</link>
+      <guid>12872a82-829e-49ff-94a1-2f829c30cfac</guid>
+      <pubDate>Mon, 14 Dec 2026 16:27:58 +0000</pubDate>
+      <description><![CDATA[<p>周末刷屏的GPT-6.3 Astra ，原来这么离谱</p><p>标签: GPT-6.3 Astra, OpenAI</p>]]></description>
+      <category>GPT-6.3 Astra</category>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title><![CDATA[影溯开源INSPATIO-R2S2R全链路系统：仅用仿真数据训练具身模型，实现零样本真机部署]]></title>
+      <link>https://www.jiqizhixin.com/articles/25ce7cf3-d20e-4297-a3a0-6a6e70c0e0bc</link>
+      <guid>25ce7cf3-d20e-4297-a3a0-6a6e70c0e0bc</guid>
+      <pubDate>Mon, 14 Dec 2026 16:28:27 +0000</pubDate>
+      <description><![CDATA[<p>影溯开源INSPATIO-R2S2R全链路系统：仅用仿真数据训练具身模型，实现零样本真机部署</p><p>标签: 开源, 影溯科技</p>]]></description>
+      <category>开源</category>
+      <category>影溯科技</category>
+    </item>
+    <item>
+      <title><![CDATA[仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教材]]></title>
+      <link>https://www.jiqizhixin.com/articles/15b62477-f808-4e3f-a178-ac6e086e197b</link>
+      <guid>15b62477-f808-4e3f-a178-ac6e086e197b</guid>
+      <pubDate>Mon, 14 Dec 2026 16:28:27 +0000</pubDate>
+      <description><![CDATA[<p>仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教材</p><p>标签: 微软亚研, VLA</p>]]></description>
+      <category>微软亚研</category>
+      <category>VLA</category>
+    </item>
+    <item>
+      <title><![CDATA[墨奇智能MoRA-World：机器人自己的「虚拟练兵场」]]></title>
+      <link>https://www.jiqizhixin.com/articles/036b36d6-7aca-43ce-9327-c9d226c94746</link>
+      <guid>036b36d6-7aca-43ce-9327-c9d226c94746</guid>
+      <pubDate>Mon, 14 Dec 2026 16:28:58 +0000</pubDate>
+      <description><![CDATA[<p>墨奇智能MoRA-World：机器人自己的「虚拟练兵场」</p><p>标签: 世界模型, 墨奇智能</p>]]></description>
+      <category>世界模型</category>
+      <category>墨奇智能</category>
+    </item>
+    <item>
+      <title><![CDATA[B站AI创造公开赛S2赛季公布新榜单，单月近7000名创作者参赛、投稿量突破1.5万]]></title>
+      <link>https://www.jiqizhixin.com/articles/1cc9bcfc-38b7-48c9-9064-9e62c59b04c8</link>
+      <guid>1cc9bcfc-38b7-48c9-9064-9e62c59b04c8</guid>
+      <pubDate>Mon, 14 Dec 2026 16:28:56 +0000</pubDate>
+      <description><![CDATA[<p>B站AI创造公开赛S2赛季公布新榜单，单月近7000名创作者参赛、投稿量突破1.5万</p><p>标签: build in bilibili·AI创造公开赛</p>]]></description>
+      <category>build in bilibili·AI创造公开赛</category>
+    </item>
+    <item>
+      <title><![CDATA[带团队这次我选TRAE！专业岗位全配齐，7×24小时在线协作]]></title>
+      <link>https://www.jiqizhixin.com/articles/b1bf3b30-f16e-4bff-bcb6-5b4adc2b7952</link>
+      <guid>b1bf3b30-f16e-4bff-bcb6-5b4adc2b7952</guid>
+      <pubDate>Mon, 14 Dec 2026 16:29:25 +0000</pubDate>
+      <description><![CDATA[<p>带团队这次我选TRAE！专业岗位全配齐，7×24小时在线协作</p><p>标签: Agent Teams, 基础模型, Trae</p>]]></description>
+      <category>Agent Teams</category>
+      <category>基础模型</category>
+      <category>Trae</category>
+    </item>
+    <item>
+      <title><![CDATA[Kosmo-GFM：让三维重建更准、更快]]></title>
+      <link>https://www.jiqizhixin.com/articles/71e2e0b0-9156-4fa5-8381-59a68ccc1e39</link>
+      <guid>71e2e0b0-9156-4fa5-8381-59a68ccc1e39</guid>
+      <pubDate>Mon, 14 Dec 2026 16:29:27 +0000</pubDate>
+      <description><![CDATA[<p>Kosmo-GFM：让三维重建更准、更快</p><p>标签: 三维模型, 3D 重建</p>]]></description>
+      <category>三维模型</category>
+      <category>3D 重建</category>
+    </item>
+    <item>
+      <title><![CDATA[获多家海外榜单实测及桌面应用采用，科大讯飞星火端侧模型开源三个多月下载破1000万]]></title>
+      <link>https://www.jiqizhixin.com/articles/124ba9b2-ccdb-4655-b2ba-e8111992da1c</link>
+      <guid>124ba9b2-ccdb-4655-b2ba-e8111992da1c</guid>
+      <pubDate>Mon, 14 Dec 2026 16:29:53 +0000</pubDate>
+      <description><![CDATA[<p>获多家海外榜单实测及桌面应用采用，科大讯飞星火端侧模型开源三个多月下载破1000万</p><p>标签: 讯飞星火, 科大讯飞</p>]]></description>
+      <category>讯飞星火</category>
+      <category>科大讯飞</category>
+    </item>
+    <item>
+      <title><![CDATA[扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作]]></title>
+      <link>https://www.jiqizhixin.com/articles/17043eaa-2be3-4346-9f88-fdfb2dbc15d2</link>
+      <guid>17043eaa-2be3-4346-9f88-fdfb2dbc15d2</guid>
+      <pubDate>Mon, 14 Dec 2026 16:29:56 +0000</pubDate>
+      <description><![CDATA[<p>扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作</p><p>标签: 孔令鹏, XAIR 2026, 扩散模型</p>]]></description>
+      <category>孔令鹏</category>
+      <category>XAIR 2026</category>
+      <category>扩散模型</category>
+    </item>
+    <item>
+      <title><![CDATA[NeurIPS2026 | 清华AIR联合水木分子提出StructEvo：从三维结构中寻找蛋白质改造线索，助力AI生物制药]]></title>
+      <link>https://www.jiqizhixin.com/articles/d5d846f6-e7ef-4ebc-ac1e-3f982512ed37</link>
+      <guid>d5d846f6-e7ef-4ebc-ac1e-3f982512ed37</guid>
+      <pubDate>Mon, 14 Dec 2026 16:30:23 +0000</pubDate>
+      <description><![CDATA[<p>NeurIPS2026 | 清华AIR联合水木分子提出StructEvo：从三维结构中寻找蛋白质改造线索，助力AI生物制药</p><p>标签: AI医药, AI for Science（AI4S）</p>]]></description>
+      <category>AI医药</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[后量子密码标准尚未被攻破，AI 已改变攻防规则：合肥的迁移考题]]></title>
+      <link>https://www.jiqizhixin.com/articles/8e9a13ed-30a1-4b81-9384-4c88f7be835f</link>
+      <guid>8e9a13ed-30a1-4b81-9384-4c88f7be835f</guid>
+      <pubDate>Mon, 14 Dec 2026 16:30:24 +0000</pubDate>
+      <description><![CDATA[<p>后量子密码标准尚未被攻破，AI 已改变攻防规则：合肥的迁移考题</p><p>标签: 后量子密码, AI安全</p>]]></description>
+      <category>后量子密码</category>
+      <category>AI安全</category>
+    </item>
+  </channel>
+</rss>
