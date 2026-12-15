@@ -4,116 +4,97 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:30:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:35:16 +0000</lastBuildDate>
     <ttl>60</ttl>
     <item>
-      <title><![CDATA[换一波Agent经验就清零？UIUC等发布Relic，给多智能体团队立「规矩」]]></title>
-      <link>https://www.jiqizhixin.com/articles/33404917-10f4-4a9a-95fc-760461d07230</link>
-      <guid>33404917-10f4-4a9a-95fc-760461d07230</guid>
-      <pubDate>Mon, 14 Dec 2026 16:27:58 +0000</pubDate>
-      <description><![CDATA[<p>换一波Agent经验就清零？UIUC等发布Relic，给多智能体团队立「规矩」</p><p>标签: 多智能体协作, UIUC</p>]]></description>
-      <category>多智能体协作</category>
-      <category>UIUC</category>
+      <title><![CDATA[Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」]]></title>
+      <link>https://www.jiqizhixin.com/articles/12bc7b35-9116-44b9-ae60-bae90600fa8f</link>
+      <guid>12bc7b35-9116-44b9-ae60-bae90600fa8f</guid>
+      <pubDate>Tue, 15 Dec 2026 13:31:36 +0000</pubDate>
+      <description><![CDATA[<p>Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」</p><p>标签: 模型交互, 多智能体</p>]]></description>
+      <category>模型交互</category>
+      <category>多智能体</category>
     </item>
     <item>
-      <title><![CDATA[周末刷屏的GPT-6.3 Astra ，原来这么离谱]]></title>
-      <link>https://www.jiqizhixin.com/articles/12872a82-829e-49ff-94a1-2f829c30cfac</link>
-      <guid>12872a82-829e-49ff-94a1-2f829c30cfac</guid>
-      <pubDate>Mon, 14 Dec 2026 16:27:58 +0000</pubDate>
-      <description><![CDATA[<p>周末刷屏的GPT-6.3 Astra ，原来这么离谱</p><p>标签: GPT-6.3 Astra, OpenAI</p>]]></description>
-      <category>GPT-6.3 Astra</category>
-      <category>OpenAI</category>
+      <title><![CDATA[工作5小时，人工接管不到5分钟，行元智能如何让机器人「在工作中学习」？]]></title>
+      <link>https://www.jiqizhixin.com/articles/0551ef6d-6d67-44fd-b98e-0e8fe54b007d</link>
+      <guid>0551ef6d-6d67-44fd-b98e-0e8fe54b007d</guid>
+      <pubDate>Tue, 15 Dec 2026 13:31:34 +0000</pubDate>
+      <description><![CDATA[<p>工作5小时，人工接管不到5分钟，行元智能如何让机器人「在工作中学习」？</p><p>标签: 行元智能（Action Intelligence）, 具身智能</p>]]></description>
+      <category>行元智能（Action Intelligence）</category>
+      <category>具身智能</category>
     </item>
     <item>
-      <title><![CDATA[影溯开源INSPATIO-R2S2R全链路系统：仅用仿真数据训练具身模型，实现零样本真机部署]]></title>
-      <link>https://www.jiqizhixin.com/articles/25ce7cf3-d20e-4297-a3a0-6a6e70c0e0bc</link>
-      <guid>25ce7cf3-d20e-4297-a3a0-6a6e70c0e0bc</guid>
-      <pubDate>Mon, 14 Dec 2026 16:28:27 +0000</pubDate>
-      <description><![CDATA[<p>影溯开源INSPATIO-R2S2R全链路系统：仅用仿真数据训练具身模型，实现零样本真机部署</p><p>标签: 开源, 影溯科技</p>]]></description>
-      <category>开源</category>
-      <category>影溯科技</category>
+      <title><![CDATA[蚂蚁灵光App入选QuestMobile年度报告，周活跃用户规模跻身行业前十]]></title>
+      <link>https://www.jiqizhixin.com/articles/0cc6aa1b-cec8-4481-95af-7f4354a1772a</link>
+      <guid>0cc6aa1b-cec8-4481-95af-7f4354a1772a</guid>
+      <pubDate>Tue, 15 Dec 2026 13:33:04 +0000</pubDate>
+      <description><![CDATA[<p>蚂蚁灵光App入选QuestMobile年度报告，周活跃用户规模跻身行业前十</p><p>标签: Personal Agent, 蚂蚁灵光</p>]]></description>
+      <category>Personal Agent</category>
+      <category>蚂蚁灵光</category>
     </item>
     <item>
-      <title><![CDATA[仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教材]]></title>
-      <link>https://www.jiqizhixin.com/articles/15b62477-f808-4e3f-a178-ac6e086e197b</link>
-      <guid>15b62477-f808-4e3f-a178-ac6e086e197b</guid>
-      <pubDate>Mon, 14 Dec 2026 16:28:27 +0000</pubDate>
-      <description><![CDATA[<p>仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教材</p><p>标签: 微软亚研, VLA</p>]]></description>
-      <category>微软亚研</category>
-      <category>VLA</category>
-    </item>
-    <item>
-      <title><![CDATA[墨奇智能MoRA-World：机器人自己的「虚拟练兵场」]]></title>
-      <link>https://www.jiqizhixin.com/articles/036b36d6-7aca-43ce-9327-c9d226c94746</link>
-      <guid>036b36d6-7aca-43ce-9327-c9d226c94746</guid>
-      <pubDate>Mon, 14 Dec 2026 16:28:58 +0000</pubDate>
-      <description><![CDATA[<p>墨奇智能MoRA-World：机器人自己的「虚拟练兵场」</p><p>标签: 世界模型, 墨奇智能</p>]]></description>
-      <category>世界模型</category>
-      <category>墨奇智能</category>
-    </item>
-    <item>
-      <title><![CDATA[B站AI创造公开赛S2赛季公布新榜单，单月近7000名创作者参赛、投稿量突破1.5万]]></title>
-      <link>https://www.jiqizhixin.com/articles/1cc9bcfc-38b7-48c9-9064-9e62c59b04c8</link>
-      <guid>1cc9bcfc-38b7-48c9-9064-9e62c59b04c8</guid>
-      <pubDate>Mon, 14 Dec 2026 16:28:56 +0000</pubDate>
-      <description><![CDATA[<p>B站AI创造公开赛S2赛季公布新榜单，单月近7000名创作者参赛、投稿量突破1.5万</p><p>标签: build in bilibili·AI创造公开赛</p>]]></description>
-      <category>build in bilibili·AI创造公开赛</category>
-    </item>
-    <item>
-      <title><![CDATA[带团队这次我选TRAE！专业岗位全配齐，7×24小时在线协作]]></title>
-      <link>https://www.jiqizhixin.com/articles/b1bf3b30-f16e-4bff-bcb6-5b4adc2b7952</link>
-      <guid>b1bf3b30-f16e-4bff-bcb6-5b4adc2b7952</guid>
-      <pubDate>Mon, 14 Dec 2026 16:29:25 +0000</pubDate>
-      <description><![CDATA[<p>带团队这次我选TRAE！专业岗位全配齐，7×24小时在线协作</p><p>标签: Agent Teams, 基础模型, Trae</p>]]></description>
-      <category>Agent Teams</category>
+      <title><![CDATA[阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产全链路]]></title>
+      <link>https://www.jiqizhixin.com/articles/925d81c7-c288-489e-b4a5-b2b311cacca8</link>
+      <guid>925d81c7-c288-489e-b4a5-b2b311cacca8</guid>
+      <pubDate>Tue, 15 Dec 2026 13:33:49 +0000</pubDate>
+      <description><![CDATA[<p>阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产全链路</p><p>标签: 基础模型, AI视频</p>]]></description>
       <category>基础模型</category>
-      <category>Trae</category>
+      <category>AI视频</category>
     </item>
     <item>
-      <title><![CDATA[Kosmo-GFM：让三维重建更准、更快]]></title>
-      <link>https://www.jiqizhixin.com/articles/71e2e0b0-9156-4fa5-8381-59a68ccc1e39</link>
-      <guid>71e2e0b0-9156-4fa5-8381-59a68ccc1e39</guid>
-      <pubDate>Mon, 14 Dec 2026 16:29:27 +0000</pubDate>
-      <description><![CDATA[<p>Kosmo-GFM：让三维重建更准、更快</p><p>标签: 三维模型, 3D 重建</p>]]></description>
-      <category>三维模型</category>
-      <category>3D 重建</category>
+      <title><![CDATA[阿里开源QwenPaw-Data 2.0：SQL跑通之后，企业数据分析的大幕才刚刚拉开]]></title>
+      <link>https://www.jiqizhixin.com/articles/bbfbb8de-4cea-4f4c-a068-a6e2959543a2</link>
+      <guid>bbfbb8de-4cea-4f4c-a068-a6e2959543a2</guid>
+      <pubDate>Tue, 15 Dec 2026 13:33:37 +0000</pubDate>
+      <description><![CDATA[<p>阿里开源QwenPaw-Data 2.0：SQL跑通之后，企业数据分析的大幕才刚刚拉开</p><p>标签: 开源, 阿里巴巴</p>]]></description>
+      <category>开源</category>
+      <category>阿里巴巴</category>
     </item>
     <item>
-      <title><![CDATA[获多家海外榜单实测及桌面应用采用，科大讯飞星火端侧模型开源三个多月下载破1000万]]></title>
-      <link>https://www.jiqizhixin.com/articles/124ba9b2-ccdb-4655-b2ba-e8111992da1c</link>
-      <guid>124ba9b2-ccdb-4655-b2ba-e8111992da1c</guid>
-      <pubDate>Mon, 14 Dec 2026 16:29:53 +0000</pubDate>
-      <description><![CDATA[<p>获多家海外榜单实测及桌面应用采用，科大讯飞星火端侧模型开源三个多月下载破1000万</p><p>标签: 讯飞星火, 科大讯飞</p>]]></description>
-      <category>讯飞星火</category>
-      <category>科大讯飞</category>
+      <title><![CDATA[院士、前沿学者、产业先锋同台！2027跟着AI一起进化]]></title>
+      <link>https://www.jiqizhixin.com/articles/3e5a3817-eadd-48e1-9fce-e05da910b275</link>
+      <guid>3e5a3817-eadd-48e1-9fce-e05da910b275</guid>
+      <pubDate>Tue, 15 Dec 2026 13:34:05 +0000</pubDate>
+      <description><![CDATA[<p>院士、前沿学者、产业先锋同台！2027跟着AI一起进化</p><p>标签: 2027 AI 进化峰会</p>]]></description>
+      <category>2027 AI 进化峰会</category>
     </item>
     <item>
-      <title><![CDATA[扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作]]></title>
-      <link>https://www.jiqizhixin.com/articles/17043eaa-2be3-4346-9f88-fdfb2dbc15d2</link>
-      <guid>17043eaa-2be3-4346-9f88-fdfb2dbc15d2</guid>
-      <pubDate>Mon, 14 Dec 2026 16:29:56 +0000</pubDate>
-      <description><![CDATA[<p>扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作</p><p>标签: 孔令鹏, XAIR 2026, 扩散模型</p>]]></description>
-      <category>孔令鹏</category>
-      <category>XAIR 2026</category>
-      <category>扩散模型</category>
-    </item>
-    <item>
-      <title><![CDATA[NeurIPS2026 | 清华AIR联合水木分子提出StructEvo：从三维结构中寻找蛋白质改造线索，助力AI生物制药]]></title>
-      <link>https://www.jiqizhixin.com/articles/d5d846f6-e7ef-4ebc-ac1e-3f982512ed37</link>
-      <guid>d5d846f6-e7ef-4ebc-ac1e-3f982512ed37</guid>
-      <pubDate>Mon, 14 Dec 2026 16:30:23 +0000</pubDate>
-      <description><![CDATA[<p>NeurIPS2026 | 清华AIR联合水木分子提出StructEvo：从三维结构中寻找蛋白质改造线索，助力AI生物制药</p><p>标签: AI医药, AI for Science（AI4S）</p>]]></description>
-      <category>AI医药</category>
+      <title><![CDATA[蛋白质序列不必严格配对？AlphaFold 3重审蛋白质复合物预测]]></title>
+      <link>https://www.jiqizhixin.com/articles/dae8cf4f-d679-401b-b044-1c533a186534</link>
+      <guid>dae8cf4f-d679-401b-b044-1c533a186534</guid>
+      <pubDate>Tue, 15 Dec 2026 13:34:17 +0000</pubDate>
+      <description><![CDATA[<p>蛋白质序列不必严格配对？AlphaFold 3重审蛋白质复合物预测</p><p>标签: 蛋白质, AI for Science（AI4S）</p>]]></description>
+      <category>蛋白质</category>
       <category>AI for Science（AI4S）</category>
     </item>
     <item>
-      <title><![CDATA[后量子密码标准尚未被攻破，AI 已改变攻防规则：合肥的迁移考题]]></title>
-      <link>https://www.jiqizhixin.com/articles/8e9a13ed-30a1-4b81-9384-4c88f7be835f</link>
-      <guid>8e9a13ed-30a1-4b81-9384-4c88f7be835f</guid>
-      <pubDate>Mon, 14 Dec 2026 16:30:24 +0000</pubDate>
-      <description><![CDATA[<p>后量子密码标准尚未被攻破，AI 已改变攻防规则：合肥的迁移考题</p><p>标签: 后量子密码, AI安全</p>]]></description>
-      <category>后量子密码</category>
-      <category>AI安全</category>
+      <title><![CDATA[数字对上≠真复现！Google提出ReproBridge重塑论文复现评测]]></title>
+      <link>https://www.jiqizhixin.com/articles/5097d05c-737f-42aa-bf06-d547a1b7f6a4</link>
+      <guid>5097d05c-737f-42aa-bf06-d547a1b7f6a4</guid>
+      <pubDate>Tue, 15 Dec 2026 13:35:11 +0000</pubDate>
+      <description><![CDATA[<p>数字对上≠真复现！Google提出ReproBridge重塑论文复现评测</p><p>标签: 基准测试, 论文复现, Google</p>]]></description>
+      <category>基准测试</category>
+      <category>论文复现</category>
+      <category>Google</category>
+    </item>
+    <item>
+      <title><![CDATA[当5个AI在没有人类的互联网中醒来...]]></title>
+      <link>https://www.jiqizhixin.com/articles/58e8ae40-5fe5-4715-a784-a8277d405cf9</link>
+      <guid>58e8ae40-5fe5-4715-a784-a8277d405cf9</guid>
+      <pubDate>Tue, 15 Dec 2026 13:34:45 +0000</pubDate>
+      <description><![CDATA[<p>当5个AI在没有人类的互联网中醒来...</p><p>标签: 科技伦理, AI 安全</p>]]></description>
+      <category>科技伦理</category>
+      <category>AI 安全</category>
+    </item>
+    <item>
+      <title><![CDATA[单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案]]></title>
+      <link>https://www.jiqizhixin.com/articles/d2c830a8-4c6a-43db-93ab-fffa489e34c7</link>
+      <guid>d2c830a8-4c6a-43db-93ab-fffa489e34c7</guid>
+      <pubDate>Tue, 15 Dec 2026 13:35:16 +0000</pubDate>
+      <description><![CDATA[<p>单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案</p><p>标签: 大模型推理, 清程极智</p>]]></description>
+      <category>大模型推理</category>
+      <category>清程极智</category>
     </item>
   </channel>
 </rss>
