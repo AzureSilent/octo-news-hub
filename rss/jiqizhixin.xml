@@ -4,8 +4,81 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:51:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:30:57 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成]]></title>
+      <link>https://www.jiqizhixin.com/articles/c801071b-e930-4b44-aae8-efcaef9746df</link>
+      <guid>c801071b-e930-4b44-aae8-efcaef9746df</guid>
+      <pubDate>Wed, 16 Dec 2026 18:29:25 +0000</pubDate>
+      <description><![CDATA[<p>用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成</p><p>标签: 北京大学, 推理模型</p>]]></description>
+      <category>北京大学</category>
+      <category>推理模型</category>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍]]></title>
+      <link>https://www.jiqizhixin.com/articles/b88e3d09-10fe-4e1a-b693-cdeb3ba56556</link>
+      <guid>b88e3d09-10fe-4e1a-b693-cdeb3ba56556</guid>
+      <pubDate>Wed, 16 Dec 2026 18:29:26 +0000</pubDate>
+      <description><![CDATA[<p>Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍</p><p>标签: 基础模型, AI Agent, Anthropic</p>]]></description>
+      <category>基础模型</category>
+      <category>AI Agent</category>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title><![CDATA[火山引擎亮出Managed Agents！一个API搞定Agent托管]]></title>
+      <link>https://www.jiqizhixin.com/articles/d2ff011e-385f-4d00-8593-0d036915087b</link>
+      <guid>d2ff011e-385f-4d00-8593-0d036915087b</guid>
+      <pubDate>Wed, 16 Dec 2026 18:29:54 +0000</pubDate>
+      <description><![CDATA[<p>火山引擎亮出Managed Agents！一个API搞定Agent托管</p><p>标签: AI 助手, 火山引擎</p>]]></description>
+      <category>AI 助手</category>
+      <category>火山引擎</category>
+    </item>
+    <item>
+      <title><![CDATA[AI证得出，人读得懂：UCLA把7万行黎曼猜想Lean证明压缩成「人的数学」]]></title>
+      <link>https://www.jiqizhixin.com/articles/6c29a00d-c021-4d48-8508-b817bd821091</link>
+      <guid>6c29a00d-c021-4d48-8508-b817bd821091</guid>
+      <pubDate>Wed, 16 Dec 2026 18:29:54 +0000</pubDate>
+      <description><![CDATA[<p>AI证得出，人读得懂：UCLA把7万行黎曼猜想Lean证明压缩成「人的数学」</p><p>标签: 黎曼猜想（Riemann Hypothesis）, UCLA</p>]]></description>
+      <category>黎曼猜想（Riemann Hypothesis）</category>
+      <category>UCLA</category>
+    </item>
+    <item>
+      <title><![CDATA[AI助手也有30天试用期？它能「转正」吗？]]></title>
+      <link>https://www.jiqizhixin.com/articles/b42fe0e3-3761-42ac-a4fd-c9036b0b7ce4</link>
+      <guid>b42fe0e3-3761-42ac-a4fd-c9036b0b7ce4</guid>
+      <pubDate>Wed, 16 Dec 2026 18:30:25 +0000</pubDate>
+      <description><![CDATA[<p>AI助手也有30天试用期？它能「转正」吗？</p><p>标签: 基准测试, AI 助手</p>]]></description>
+      <category>基准测试</category>
+      <category>AI 助手</category>
+    </item>
+    <item>
+      <title><![CDATA[谷歌Gemini 4科研新进展：解决量子难题、加速科学模拟、优化蛋白质预测]]></title>
+      <link>https://www.jiqizhixin.com/articles/1df62b9d-cd8e-4dd8-8c12-bac2acadc945</link>
+      <guid>1df62b9d-cd8e-4dd8-8c12-bac2acadc945</guid>
+      <pubDate>Wed, 16 Dec 2026 18:30:26 +0000</pubDate>
+      <description><![CDATA[<p>谷歌Gemini 4科研新进展：解决量子难题、加速科学模拟、优化蛋白质预测</p><p>标签: 谷歌, AI for Science（AI4S）</p>]]></description>
+      <category>谷歌</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[火山引擎发布豆包座舱助手双擎版，与AIVA联合首发AI座舱新体验]]></title>
+      <link>https://www.jiqizhixin.com/articles/d393d49c-7497-40e4-8749-5095c34fef75</link>
+      <guid>d393d49c-7497-40e4-8749-5095c34fef75</guid>
+      <pubDate>Wed, 16 Dec 2026 18:30:56 +0000</pubDate>
+      <description><![CDATA[<p>火山引擎发布豆包座舱助手双擎版，与AIVA联合首发AI座舱新体验</p><p>标签: 2026火山引擎FORCE原动力大会</p>]]></description>
+      <category>2026火山引擎FORCE原动力大会</category>
+    </item>
+    <item>
+      <title><![CDATA[Agentic Robot时代来了？二十余家机构联合提出OpenSauce，打造机器人技能版Hugging Face]]></title>
+      <link>https://www.jiqizhixin.com/articles/25500791-9982-431e-9564-1e02dcc749fd</link>
+      <guid>25500791-9982-431e-9564-1e02dcc749fd</guid>
+      <pubDate>Wed, 16 Dec 2026 18:30:57 +0000</pubDate>
+      <description><![CDATA[<p>Agentic Robot时代来了？二十余家机构联合提出OpenSauce，打造机器人技能版Hugging Face</p><p>标签: OpenSauce, 机械臂, 具身智能</p>]]></description>
+      <category>OpenSauce</category>
+      <category>机械臂</category>
+      <category>具身智能</category>
+    </item>
     <item>
       <title><![CDATA[炸场的Skydive，两位中国学生三年前就想到了？还有个加入了OpenAI]]></title>
       <link>https://www.jiqizhixin.com/articles/96ef467e-735c-47cc-b923-114e4b9bacf5</link>
@@ -41,77 +114,6 @@
       <description><![CDATA[<p>AI加速推动的后量子密码时代：一场等不到「枪响」的赛跑</p><p>标签: 后量子密码, 密码学</p>]]></description>
       <category>后量子密码</category>
       <category>密码学</category>
-    </item>
-    <item>
-      <title><![CDATA[Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」]]></title>
-      <link>https://www.jiqizhixin.com/articles/12bc7b35-9116-44b9-ae60-bae90600fa8f</link>
-      <guid>12bc7b35-9116-44b9-ae60-bae90600fa8f</guid>
-      <pubDate>Tue, 15 Dec 2026 13:31:36 +0000</pubDate>
-      <description><![CDATA[<p>Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」</p><p>标签: 模型交互, 多智能体</p>]]></description>
-      <category>模型交互</category>
-      <category>多智能体</category>
-    </item>
-    <item>
-      <title><![CDATA[工作5小时，人工接管不到5分钟，行元智能如何让机器人「在工作中学习」？]]></title>
-      <link>https://www.jiqizhixin.com/articles/0551ef6d-6d67-44fd-b98e-0e8fe54b007d</link>
-      <guid>0551ef6d-6d67-44fd-b98e-0e8fe54b007d</guid>
-      <pubDate>Tue, 15 Dec 2026 13:31:34 +0000</pubDate>
-      <description><![CDATA[<p>工作5小时，人工接管不到5分钟，行元智能如何让机器人「在工作中学习」？</p><p>标签: 行元智能（Action Intelligence）, 具身智能</p>]]></description>
-      <category>行元智能（Action Intelligence）</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应]]></title>
-      <link>https://www.jiqizhixin.com/articles/78f0423d-6925-4422-b890-4c52e1b7007b</link>
-      <guid>78f0423d-6925-4422-b890-4c52e1b7007b</guid>
-      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应</p><p>标签: HappyOyster 1.5, 阿里巴巴</p>]]></description>
-      <category>HappyOyster 1.5</category>
-      <category>阿里巴巴</category>
-    </item>
-    <item>
-      <title><![CDATA[爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜]]></title>
-      <link>https://www.jiqizhixin.com/articles/e7b1c34d-02c8-41bf-9f4e-c19127d6021a</link>
-      <guid>e7b1c34d-02c8-41bf-9f4e-c19127d6021a</guid>
-      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<p>爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜</p><p>标签: PixVerse（爱诗科技）, AI视频生成</p>]]></description>
-      <category>PixVerse（爱诗科技）</category>
-      <category>AI视频生成</category>
-    </item>
-    <item>
-      <title><![CDATA[蚂蚁灵光App入选QuestMobile年度报告，周活跃用户规模跻身行业前十]]></title>
-      <link>https://www.jiqizhixin.com/articles/0cc6aa1b-cec8-4481-95af-7f4354a1772a</link>
-      <guid>0cc6aa1b-cec8-4481-95af-7f4354a1772a</guid>
-      <pubDate>Tue, 15 Dec 2026 13:33:04 +0000</pubDate>
-      <description><![CDATA[<p>蚂蚁灵光App入选QuestMobile年度报告，周活跃用户规模跻身行业前十</p><p>标签: Personal Agent, 蚂蚁灵光</p>]]></description>
-      <category>Personal Agent</category>
-      <category>蚂蚁灵光</category>
-    </item>
-    <item>
-      <title><![CDATA[阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产全链路]]></title>
-      <link>https://www.jiqizhixin.com/articles/925d81c7-c288-489e-b4a5-b2b311cacca8</link>
-      <guid>925d81c7-c288-489e-b4a5-b2b311cacca8</guid>
-      <pubDate>Tue, 15 Dec 2026 13:33:49 +0000</pubDate>
-      <description><![CDATA[<p>阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产全链路</p><p>标签: 基础模型, AI视频</p>]]></description>
-      <category>基础模型</category>
-      <category>AI视频</category>
-    </item>
-    <item>
-      <title><![CDATA[阿里开源QwenPaw-Data 2.0：SQL跑通之后，企业数据分析的大幕才刚刚拉开]]></title>
-      <link>https://www.jiqizhixin.com/articles/bbfbb8de-4cea-4f4c-a068-a6e2959543a2</link>
-      <guid>bbfbb8de-4cea-4f4c-a068-a6e2959543a2</guid>
-      <pubDate>Tue, 15 Dec 2026 13:33:37 +0000</pubDate>
-      <description><![CDATA[<p>阿里开源QwenPaw-Data 2.0：SQL跑通之后，企业数据分析的大幕才刚刚拉开</p><p>标签: 开源, 阿里巴巴</p>]]></description>
-      <category>开源</category>
-      <category>阿里巴巴</category>
-    </item>
-    <item>
-      <title><![CDATA[院士、前沿学者、产业先锋同台！2027跟着AI一起进化]]></title>
-      <link>https://www.jiqizhixin.com/articles/3e5a3817-eadd-48e1-9fce-e05da910b275</link>
-      <guid>3e5a3817-eadd-48e1-9fce-e05da910b275</guid>
-      <pubDate>Tue, 15 Dec 2026 13:34:05 +0000</pubDate>
-      <description><![CDATA[<p>院士、前沿学者、产业先锋同台！2027跟着AI一起进化</p><p>标签: 2027 AI 进化峰会</p>]]></description>
-      <category>2027 AI 进化峰会</category>
     </item>
   </channel>
 </rss>
