@@ -4,8 +4,44 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:35:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:51:39 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[炸场的Skydive，两位中国学生三年前就想到了？还有个加入了OpenAI]]></title>
+      <link>https://www.jiqizhixin.com/articles/96ef467e-735c-47cc-b923-114e4b9bacf5</link>
+      <guid>96ef467e-735c-47cc-b923-114e4b9bacf5</guid>
+      <pubDate>Wed, 16 Dec 2026 06:50:53 +0000</pubDate>
+      <description><![CDATA[<p>炸场的Skydive，两位中国学生三年前就想到了？还有个加入了OpenAI</p><p>标签: Skydive, 人机交互</p>]]></description>
+      <category>Skydive</category>
+      <category>人机交互</category>
+    </item>
+    <item>
+      <title><![CDATA[泰国首台「离子阱量子计算机」，计划 2027 年落地：由合肥企业研发]]></title>
+      <link>https://www.jiqizhixin.com/articles/3fdb5b36-f706-46e3-bce3-73b8f089e8ce</link>
+      <guid>3fdb5b36-f706-46e3-bce3-73b8f089e8ce</guid>
+      <pubDate>Wed, 16 Dec 2026 06:50:10 +0000</pubDate>
+      <description><![CDATA[<p>泰国首台「离子阱量子计算机」，计划 2027 年落地：由合肥企业研发</p><p>标签: 离子阱量子计算机, 量子计算</p>]]></description>
+      <category>离子阱量子计算机</category>
+      <category>量子计算</category>
+    </item>
+    <item>
+      <title><![CDATA[Agent上下文不用每次重读了！ATTUNER直读现成Skill与记忆KV Cache]]></title>
+      <link>https://www.jiqizhixin.com/articles/08c7ecfd-1de7-4b4b-aeca-5aaa2db6cf3d</link>
+      <guid>08c7ecfd-1de7-4b4b-aeca-5aaa2db6cf3d</guid>
+      <pubDate>Wed, 16 Dec 2026 06:50:39 +0000</pubDate>
+      <description><![CDATA[<p>Agent上下文不用每次重读了！ATTUNER直读现成Skill与记忆KV Cache</p><p>标签: 基础设施, 推理加速</p>]]></description>
+      <category>基础设施</category>
+      <category>推理加速</category>
+    </item>
+    <item>
+      <title><![CDATA[AI加速推动的后量子密码时代：一场等不到「枪响」的赛跑]]></title>
+      <link>https://www.jiqizhixin.com/articles/15f138b5-1ffe-4816-99fd-7a0efaa88dc6</link>
+      <guid>15f138b5-1ffe-4816-99fd-7a0efaa88dc6</guid>
+      <pubDate>Wed, 16 Dec 2026 06:51:08 +0000</pubDate>
+      <description><![CDATA[<p>AI加速推动的后量子密码时代：一场等不到「枪响」的赛跑</p><p>标签: 后量子密码, 密码学</p>]]></description>
+      <category>后量子密码</category>
+      <category>密码学</category>
+    </item>
     <item>
       <title><![CDATA[Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」]]></title>
       <link>https://www.jiqizhixin.com/articles/12bc7b35-9116-44b9-ae60-bae90600fa8f</link>
@@ -23,6 +59,24 @@
       <description><![CDATA[<p>工作5小时，人工接管不到5分钟，行元智能如何让机器人「在工作中学习」？</p><p>标签: 行元智能（Action Intelligence）, 具身智能</p>]]></description>
       <category>行元智能（Action Intelligence）</category>
       <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应]]></title>
+      <link>https://www.jiqizhixin.com/articles/78f0423d-6925-4422-b890-4c52e1b7007b</link>
+      <guid>78f0423d-6925-4422-b890-4c52e1b7007b</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应</p><p>标签: HappyOyster 1.5, 阿里巴巴</p>]]></description>
+      <category>HappyOyster 1.5</category>
+      <category>阿里巴巴</category>
+    </item>
+    <item>
+      <title><![CDATA[爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜]]></title>
+      <link>https://www.jiqizhixin.com/articles/e7b1c34d-02c8-41bf-9f4e-c19127d6021a</link>
+      <guid>e7b1c34d-02c8-41bf-9f4e-c19127d6021a</guid>
+      <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜</p><p>标签: PixVerse（爱诗科技）, AI视频生成</p>]]></description>
+      <category>PixVerse（爱诗科技）</category>
+      <category>AI视频生成</category>
     </item>
     <item>
       <title><![CDATA[蚂蚁灵光App入选QuestMobile年度报告，周活跃用户规模跻身行业前十]]></title>
@@ -58,43 +112,6 @@
       <pubDate>Tue, 15 Dec 2026 13:34:05 +0000</pubDate>
       <description><![CDATA[<p>院士、前沿学者、产业先锋同台！2027跟着AI一起进化</p><p>标签: 2027 AI 进化峰会</p>]]></description>
       <category>2027 AI 进化峰会</category>
-    </item>
-    <item>
-      <title><![CDATA[蛋白质序列不必严格配对？AlphaFold 3重审蛋白质复合物预测]]></title>
-      <link>https://www.jiqizhixin.com/articles/dae8cf4f-d679-401b-b044-1c533a186534</link>
-      <guid>dae8cf4f-d679-401b-b044-1c533a186534</guid>
-      <pubDate>Tue, 15 Dec 2026 13:34:17 +0000</pubDate>
-      <description><![CDATA[<p>蛋白质序列不必严格配对？AlphaFold 3重审蛋白质复合物预测</p><p>标签: 蛋白质, AI for Science（AI4S）</p>]]></description>
-      <category>蛋白质</category>
-      <category>AI for Science（AI4S）</category>
-    </item>
-    <item>
-      <title><![CDATA[数字对上≠真复现！Google提出ReproBridge重塑论文复现评测]]></title>
-      <link>https://www.jiqizhixin.com/articles/5097d05c-737f-42aa-bf06-d547a1b7f6a4</link>
-      <guid>5097d05c-737f-42aa-bf06-d547a1b7f6a4</guid>
-      <pubDate>Tue, 15 Dec 2026 13:35:11 +0000</pubDate>
-      <description><![CDATA[<p>数字对上≠真复现！Google提出ReproBridge重塑论文复现评测</p><p>标签: 基准测试, 论文复现, Google</p>]]></description>
-      <category>基准测试</category>
-      <category>论文复现</category>
-      <category>Google</category>
-    </item>
-    <item>
-      <title><![CDATA[当5个AI在没有人类的互联网中醒来...]]></title>
-      <link>https://www.jiqizhixin.com/articles/58e8ae40-5fe5-4715-a784-a8277d405cf9</link>
-      <guid>58e8ae40-5fe5-4715-a784-a8277d405cf9</guid>
-      <pubDate>Tue, 15 Dec 2026 13:34:45 +0000</pubDate>
-      <description><![CDATA[<p>当5个AI在没有人类的互联网中醒来...</p><p>标签: 科技伦理, AI 安全</p>]]></description>
-      <category>科技伦理</category>
-      <category>AI 安全</category>
-    </item>
-    <item>
-      <title><![CDATA[单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案]]></title>
-      <link>https://www.jiqizhixin.com/articles/d2c830a8-4c6a-43db-93ab-fffa489e34c7</link>
-      <guid>d2c830a8-4c6a-43db-93ab-fffa489e34c7</guid>
-      <pubDate>Tue, 15 Dec 2026 13:35:16 +0000</pubDate>
-      <description><![CDATA[<p>单请求输出 1300 Token/s，清程极智首发华为昇腾 950 + DeepSeek 超高速推理方案</p><p>标签: 大模型推理, 清程极智</p>]]></description>
-      <category>大模型推理</category>
-      <category>清程极智</category>
     </item>
   </channel>
 </rss>
