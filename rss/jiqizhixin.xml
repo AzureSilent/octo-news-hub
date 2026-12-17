@@ -4,8 +4,64 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:53:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:43:29 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案]]></title>
+      <link>https://www.jiqizhixin.com/articles/ebaca7b8-6d6a-4e2e-8fb5-3265a4351430</link>
+      <guid>ebaca7b8-6d6a-4e2e-8fb5-3265a4351430</guid>
+      <pubDate>Thu, 17 Dec 2026 14:42:28 +0000</pubDate>
+      <description><![CDATA[<p>强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案</p><p>标签: CMU, 强化学习</p>]]></description>
+      <category>CMU</category>
+      <category>强化学习</category>
+    </item>
+    <item>
+      <title><![CDATA[这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成]]></title>
+      <link>https://www.jiqizhixin.com/articles/38eff8d0-7e9b-4005-aaea-1ef405f922fb</link>
+      <guid>38eff8d0-7e9b-4005-aaea-1ef405f922fb</guid>
+      <pubDate>Thu, 17 Dec 2026 14:42:28 +0000</pubDate>
+      <description><![CDATA[<p>这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成</p><p>标签: 视频生成模型, PixVerse（爱诗科技）</p>]]></description>
+      <category>视频生成模型</category>
+      <category>PixVerse（爱诗科技）</category>
+    </item>
+    <item>
+      <title><![CDATA[AIROB消费级四足机器人Brio首次公开亮相]]></title>
+      <link>https://www.jiqizhixin.com/articles/30192c6a-4bb5-4633-b143-845411d85f12</link>
+      <guid>30192c6a-4bb5-4633-b143-845411d85f12</guid>
+      <pubDate>Thu, 17 Dec 2026 14:42:56 +0000</pubDate>
+      <description><![CDATA[<p>AIROB消费级四足机器人Brio首次公开亮相</p><p>标签: 四足机器人, 赛力斯, 2026火山引擎FORCE原动力大会</p>]]></description>
+      <category>四足机器人</category>
+      <category>赛力斯</category>
+      <category>2026火山引擎FORCE原动力大会</category>
+    </item>
+    <item>
+      <title><![CDATA[MIT数学家验完Claude的41项证明，又挖出了62项定理]]></title>
+      <link>https://www.jiqizhixin.com/articles/d8f2577b-e0aa-4768-8fdf-64425c0331e1</link>
+      <guid>d8f2577b-e0aa-4768-8fdf-64425c0331e1</guid>
+      <pubDate>Thu, 17 Dec 2026 14:42:57 +0000</pubDate>
+      <description><![CDATA[<p>MIT数学家验完Claude的41项证明，又挖出了62项定理</p><p>标签: Claude, 形式化验证（Formal Verification）, AI for Science（AI4S）</p>]]></description>
+      <category>Claude</category>
+      <category>形式化验证（Formal Verification）</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[从局部最优到跨阶段协同：快手UniRec重构级联排序优化]]></title>
+      <link>https://www.jiqizhixin.com/articles/f82a77da-a048-4f74-ab19-24827de17f58</link>
+      <guid>f82a77da-a048-4f74-ab19-24827de17f58</guid>
+      <pubDate>Thu, 17 Dec 2026 14:43:28 +0000</pubDate>
+      <description><![CDATA[<p>从局部最优到跨阶段协同：快手UniRec重构级联排序优化</p><p>标签: 跨阶段协同, 快手</p>]]></description>
+      <category>跨阶段协同</category>
+      <category>快手</category>
+    </item>
+    <item>
+      <title><![CDATA[钛虎机器人发布行星关节模组 PG 系列，直击人形机器人承重关节痛点]]></title>
+      <link>https://www.jiqizhixin.com/articles/4db8bc4f-972d-41c5-b7be-83f353faa00a</link>
+      <guid>4db8bc4f-972d-41c5-b7be-83f353faa00a</guid>
+      <pubDate>Thu, 17 Dec 2026 14:43:29 +0000</pubDate>
+      <description><![CDATA[<p>钛虎机器人发布行星关节模组 PG 系列，直击人形机器人承重关节痛点</p><p>标签: 具身智能体, 钛虎机器人</p>]]></description>
+      <category>具身智能体</category>
+      <category>钛虎机器人</category>
+    </item>
     <item>
       <title><![CDATA[6台相机如何搞定空间/体积视频重建？清华等斩获SIGGRAPH Asia 2026顶级挑战赛冠军]]></title>
       <link>https://www.jiqizhixin.com/articles/81d43078-86c9-43dd-814d-4e5f7f39bc33</link>
@@ -60,62 +116,6 @@
       <description><![CDATA[<p>2026 量子科技和产业大会在合肥举行，中国量子产业发展到了哪一步？</p><p>标签: 量子产业, 2026 量子科技和产业大会</p>]]></description>
       <category>量子产业</category>
       <category>2026 量子科技和产业大会</category>
-    </item>
-    <item>
-      <title><![CDATA[AnySearch 全面升级代码搜索能力，新增工程问答与二跳读取]]></title>
-      <link>https://www.jiqizhixin.com/articles/1f9e414d-7a07-4061-8767-ea38248a2eff</link>
-      <guid>1f9e414d-7a07-4061-8767-ea38248a2eff</guid>
-      <pubDate>Thu, 17 Dec 2026 07:53:22 +0000</pubDate>
-      <description><![CDATA[<p>AnySearch 全面升级代码搜索能力，新增工程问答与二跳读取</p><p>标签: AnySearch, 代码搜索</p>]]></description>
-      <category>AnySearch</category>
-      <category>代码搜索</category>
-    </item>
-    <item>
-      <title><![CDATA[从冻结表征到端到端学习，清华叉院联合千寻智能，MIT等探索世界动作模型新范式]]></title>
-      <link>https://www.jiqizhixin.com/articles/aa577c6e-b11d-4886-afbd-81a7e0c0cd13</link>
-      <guid>aa577c6e-b11d-4886-afbd-81a7e0c0cd13</guid>
-      <pubDate>Thu, 17 Dec 2026 07:53:25 +0000</pubDate>
-      <description><![CDATA[<p>从冻结表征到端到端学习，清华叉院联合千寻智能，MIT等探索世界动作模型新范式</p><p>标签: 具身智能, 世界动作模型</p>]]></description>
-      <category>具身智能</category>
-      <category>世界动作模型</category>
-    </item>
-    <item>
-      <title><![CDATA[7分钟：机器人长程能力暴涨10倍，π1模型问世]]></title>
-      <link>https://www.jiqizhixin.com/articles/e9cacd26-301f-40a2-a7c6-e2773f399a9e</link>
-      <guid>e9cacd26-301f-40a2-a7c6-e2773f399a9e</guid>
-      <pubDate>Thu, 17 Dec 2026 07:53:54 +0000</pubDate>
-      <description><![CDATA[<p>7分钟：机器人长程能力暴涨10倍，π1模型问世</p><p>标签: 人形机器人, VLA, 具身智能</p>]]></description>
-      <category>人形机器人</category>
-      <category>VLA</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成]]></title>
-      <link>https://www.jiqizhixin.com/articles/c801071b-e930-4b44-aae8-efcaef9746df</link>
-      <guid>c801071b-e930-4b44-aae8-efcaef9746df</guid>
-      <pubDate>Wed, 16 Dec 2026 18:29:25 +0000</pubDate>
-      <description><![CDATA[<p>用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成</p><p>标签: 北京大学, 推理模型</p>]]></description>
-      <category>北京大学</category>
-      <category>推理模型</category>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍]]></title>
-      <link>https://www.jiqizhixin.com/articles/b88e3d09-10fe-4e1a-b693-cdeb3ba56556</link>
-      <guid>b88e3d09-10fe-4e1a-b693-cdeb3ba56556</guid>
-      <pubDate>Wed, 16 Dec 2026 18:29:26 +0000</pubDate>
-      <description><![CDATA[<p>Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍</p><p>标签: 基础模型, AI Agent, Anthropic</p>]]></description>
-      <category>基础模型</category>
-      <category>AI Agent</category>
-      <category>Anthropic</category>
-    </item>
-    <item>
-      <title><![CDATA[火山引擎亮出Managed Agents！一个API搞定Agent托管]]></title>
-      <link>https://www.jiqizhixin.com/articles/d2ff011e-385f-4d00-8593-0d036915087b</link>
-      <guid>d2ff011e-385f-4d00-8593-0d036915087b</guid>
-      <pubDate>Wed, 16 Dec 2026 18:29:54 +0000</pubDate>
-      <description><![CDATA[<p>火山引擎亮出Managed Agents！一个API搞定Agent托管</p><p>标签: AI 助手, 火山引擎</p>]]></description>
-      <category>AI 助手</category>
-      <category>火山引擎</category>
     </item>
   </channel>
 </rss>
