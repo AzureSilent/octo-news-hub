@@ -4,8 +4,36 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:29:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:11:55 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分]]></title>
+      <link>https://www.jiqizhixin.com/articles/5e3ebe68-9af7-4ade-b375-dc1feac45fdd</link>
+      <guid>5e3ebe68-9af7-4ade-b375-dc1feac45fdd</guid>
+      <pubDate>Fri, 18 Dec 2026 20:11:25 +0000</pubDate>
+      <description><![CDATA[<p>GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分</p><p>标签: 机器人, AI测评, 具身智能</p>]]></description>
+      <category>机器人</category>
+      <category>AI测评</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光]]></title>
+      <link>https://www.jiqizhixin.com/articles/2323673b-c1f4-4206-88d3-36fff1d79446</link>
+      <guid>2323673b-c1f4-4206-88d3-36fff1d79446</guid>
+      <pubDate>Fri, 18 Dec 2026 20:11:25 +0000</pubDate>
+      <description><![CDATA[<p>「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光</p><p>标签: 递归自我改进（RSI）, 谷歌</p>]]></description>
+      <category>递归自我改进（RSI）</category>
+      <category>谷歌</category>
+    </item>
+    <item>
+      <title><![CDATA[GPT-6.3 Astra封神视频，被打假了？]]></title>
+      <link>https://www.jiqizhixin.com/articles/2fdd23f4-a019-40b3-853f-acc17b685085</link>
+      <guid>2fdd23f4-a019-40b3-853f-acc17b685085</guid>
+      <pubDate>Fri, 18 Dec 2026 20:11:55 +0000</pubDate>
+      <description><![CDATA[<p>GPT-6.3 Astra封神视频，被打假了？</p><p>标签: AI 安全, GPT-6.3 Astra</p>]]></description>
+      <category>AI 安全</category>
+      <category>GPT-6.3 Astra</category>
+    </item>
     <item>
       <title><![CDATA[让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产品思路]]></title>
       <link>https://www.jiqizhixin.com/articles/16d8ade2-abdd-48da-a5e7-37af63ee4d8f</link>
@@ -90,34 +118,6 @@
       <description><![CDATA[<p>当Agent学会「越狱」：亚马逊云科技用「纵深信任」给AI划边界</p><p>标签: AI安全, 亚马逊云科技</p>]]></description>
       <category>AI安全</category>
       <category>亚马逊云科技</category>
-    </item>
-    <item>
-      <title><![CDATA[AI生成的世界，终于可以伸手改变了！LynnReal AI携手创智开源全新世界模型，包揽HandWorldBench总榜前二]]></title>
-      <link>https://www.jiqizhixin.com/articles/b24c3fcd-e0f8-4e7a-9924-1bca0568968b</link>
-      <guid>b24c3fcd-e0f8-4e7a-9924-1bca0568968b</guid>
-      <pubDate>Fri, 18 Dec 2026 07:28:18 +0000</pubDate>
-      <description><![CDATA[<p>AI生成的世界，终于可以伸手改变了！LynnReal AI携手创智开源全新世界模型，包揽HandWorldBench总榜前二</p><p>标签: 上海创智学院, 灵泷视界（LynnReal）, 世界模型</p>]]></description>
-      <category>上海创智学院</category>
-      <category>灵泷视界（LynnReal）</category>
-      <category>世界模型</category>
-    </item>
-    <item>
-      <title><![CDATA[刚刚，Anthropic拿出1亿美元，请全球科学家验证Claude的数百条「生物猜想」]]></title>
-      <link>https://www.jiqizhixin.com/articles/14319403-6a6e-40a4-bdeb-5915f6347ec7</link>
-      <guid>14319403-6a6e-40a4-bdeb-5915f6347ec7</guid>
-      <pubDate>Fri, 18 Dec 2026 07:28:16 +0000</pubDate>
-      <description><![CDATA[<p>刚刚，Anthropic拿出1亿美元，请全球科学家验证Claude的数百条「生物猜想」</p><p>标签: Claude, Anthropic</p>]]></description>
-      <category>Claude</category>
-      <category>Anthropic</category>
-    </item>
-    <item>
-      <title><![CDATA[强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案]]></title>
-      <link>https://www.jiqizhixin.com/articles/ebaca7b8-6d6a-4e2e-8fb5-3265a4351430</link>
-      <guid>ebaca7b8-6d6a-4e2e-8fb5-3265a4351430</guid>
-      <pubDate>Thu, 17 Dec 2026 14:42:28 +0000</pubDate>
-      <description><![CDATA[<p>强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案</p><p>标签: CMU, 强化学习</p>]]></description>
-      <category>CMU</category>
-      <category>强化学习</category>
     </item>
   </channel>
 </rss>
