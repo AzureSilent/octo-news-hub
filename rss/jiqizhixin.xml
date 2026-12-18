@@ -4,8 +4,17 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:28:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:29:17 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产品思路]]></title>
+      <link>https://www.jiqizhixin.com/articles/16d8ade2-abdd-48da-a5e7-37af63ee4d8f</link>
+      <guid>16d8ade2-abdd-48da-a5e7-37af63ee4d8f</guid>
+      <pubDate>Fri, 18 Dec 2026 14:29:17 +0000</pubDate>
+      <description><![CDATA[<p>让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产品思路</p><p>标签: 演讲, 2026火山引擎FORCE原动力大会</p>]]></description>
+      <category>演讲</category>
+      <category>2026火山引擎FORCE原动力大会</category>
+    </item>
     <item>
       <title><![CDATA[技术开源｜具身大脑变小了，还能一样聪明吗？]]></title>
       <link>https://www.jiqizhixin.com/articles/fc5b0a7a-5aad-4571-9254-2d5efa63782b</link>
@@ -109,15 +118,6 @@
       <description><![CDATA[<p>强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案</p><p>标签: CMU, 强化学习</p>]]></description>
       <category>CMU</category>
       <category>强化学习</category>
-    </item>
-    <item>
-      <title><![CDATA[这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成]]></title>
-      <link>https://www.jiqizhixin.com/articles/38eff8d0-7e9b-4005-aaea-1ef405f922fb</link>
-      <guid>38eff8d0-7e9b-4005-aaea-1ef405f922fb</guid>
-      <pubDate>Thu, 17 Dec 2026 14:42:28 +0000</pubDate>
-      <description><![CDATA[<p>这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成</p><p>标签: 视频生成模型, PixVerse（爱诗科技）</p>]]></description>
-      <category>视频生成模型</category>
-      <category>PixVerse（爱诗科技）</category>
     </item>
   </channel>
 </rss>
