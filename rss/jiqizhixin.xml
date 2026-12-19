@@ -4,8 +4,26 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:42:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:59:04 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[让AI为芯片「降温」：Discovered Materials缩短材料研发周期]]></title>
+      <link>https://www.jiqizhixin.com/articles/9ab35315-44cb-4a41-a419-3c7c39b4ae5b</link>
+      <guid>9ab35315-44cb-4a41-a419-3c7c39b4ae5b</guid>
+      <pubDate>Sat, 19 Dec 2026 17:59:04 +0000</pubDate>
+      <description><![CDATA[<p>让AI为芯片「降温」：Discovered Materials缩短材料研发周期</p><p>标签: 材料研发, AI for Science（AI4S）</p>]]></description>
+      <category>材料研发</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑]]></title>
+      <link>https://www.jiqizhixin.com/articles/10e376e0-0ffc-4e9c-8de6-946b12cd8f9b</link>
+      <guid>10e376e0-0ffc-4e9c-8de6-946b12cd8f9b</guid>
+      <pubDate>Sat, 19 Dec 2026 17:58:58 +0000</pubDate>
+      <description><![CDATA[<p>告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑</p><p>标签: 自动驾驶, 三维重建</p>]]></description>
+      <category>自动驾驶</category>
+      <category>三维重建</category>
+    </item>
     <item>
       <title><![CDATA[OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户]]></title>
       <link>https://www.jiqizhixin.com/articles/5f02c90f-22cd-4690-85d8-d69146866290</link>
@@ -95,24 +113,6 @@
       <description><![CDATA[<p>「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光</p><p>标签: 递归自我改进（RSI）, 谷歌</p>]]></description>
       <category>递归自我改进（RSI）</category>
       <category>谷歌</category>
-    </item>
-    <item>
-      <title><![CDATA[GPT-6.3 Astra封神视频，被打假了？]]></title>
-      <link>https://www.jiqizhixin.com/articles/2fdd23f4-a019-40b3-853f-acc17b685085</link>
-      <guid>2fdd23f4-a019-40b3-853f-acc17b685085</guid>
-      <pubDate>Fri, 18 Dec 2026 20:11:55 +0000</pubDate>
-      <description><![CDATA[<p>GPT-6.3 Astra封神视频，被打假了？</p><p>标签: AI 安全, GPT-6.3 Astra</p>]]></description>
-      <category>AI 安全</category>
-      <category>GPT-6.3 Astra</category>
-    </item>
-    <item>
-      <title><![CDATA[让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产品思路]]></title>
-      <link>https://www.jiqizhixin.com/articles/16d8ade2-abdd-48da-a5e7-37af63ee4d8f</link>
-      <guid>16d8ade2-abdd-48da-a5e7-37af63ee4d8f</guid>
-      <pubDate>Fri, 18 Dec 2026 14:29:17 +0000</pubDate>
-      <description><![CDATA[<p>让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产品思路</p><p>标签: 演讲, 2026火山引擎FORCE原动力大会</p>]]></description>
-      <category>演讲</category>
-      <category>2026火山引擎FORCE原动力大会</category>
     </item>
   </channel>
 </rss>
