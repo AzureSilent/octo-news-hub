@@ -4,8 +4,79 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:06:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:42:15 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户]]></title>
+      <link>https://www.jiqizhixin.com/articles/5f02c90f-22cd-4690-85d8-d69146866290</link>
+      <guid>5f02c90f-22cd-4690-85d8-d69146866290</guid>
+      <pubDate>Sat, 19 Dec 2026 13:40:51 +0000</pubDate>
+      <description><![CDATA[<p>OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户</p><p>标签: AI 安全, OpenAI</p>]]></description>
+      <category>AI 安全</category>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title><![CDATA[Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈]]></title>
+      <link>https://www.jiqizhixin.com/articles/f4bd014a-9f14-4bdf-9c1c-9c92b83376a7</link>
+      <guid>f4bd014a-9f14-4bdf-9c1c-9c92b83376a7</guid>
+      <pubDate>Sat, 19 Dec 2026 13:40:49 +0000</pubDate>
+      <description><![CDATA[<p>Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈</p><p>标签: 智能体评测, 多模态智能体</p>]]></description>
+      <category>智能体评测</category>
+      <category>多模态智能体</category>
+    </item>
+    <item>
+      <title><![CDATA[单卡就能跑！Meta开源30B新模型，编程跑分追平2.8T Kimi]]></title>
+      <link>https://www.jiqizhixin.com/articles/58fa954d-9d43-40eb-8e40-93ecad0d8b4f</link>
+      <guid>58fa954d-9d43-40eb-8e40-93ecad0d8b4f</guid>
+      <pubDate>Sat, 19 Dec 2026 13:41:16 +0000</pubDate>
+      <description><![CDATA[<p>单卡就能跑！Meta开源30B新模型，编程跑分追平2.8T Kimi</p><p>标签: MeTA, 开源模型</p>]]></description>
+      <category>MeTA</category>
+      <category>开源模型</category>
+    </item>
+    <item>
+      <title><![CDATA[跨维智能贾奎：论物理AI的绝对尺度与永恒性及其与大语言模型的关系]]></title>
+      <link>https://www.jiqizhixin.com/articles/214221a1-a3f3-4df3-980e-32c479b3d213</link>
+      <guid>214221a1-a3f3-4df3-980e-32c479b3d213</guid>
+      <pubDate>Sat, 19 Dec 2026 13:41:20 +0000</pubDate>
+      <description><![CDATA[<p>跨维智能贾奎：论物理AI的绝对尺度与永恒性及其与大语言模型的关系</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Agent与Policy协同进化：让机器人系统从执行经验中持续提升]]></title>
+      <link>https://www.jiqizhixin.com/articles/3121c4b4-43f4-43d1-b1c5-4a820023b2f1</link>
+      <guid>3121c4b4-43f4-43d1-b1c5-4a820023b2f1</guid>
+      <pubDate>Sat, 19 Dec 2026 13:41:44 +0000</pubDate>
+      <description><![CDATA[<p>Agent与Policy协同进化：让机器人系统从执行经验中持续提升</p><p>标签: 华为诺亚方舟实验室, 协同进化, 具身智能</p>]]></description>
+      <category>华为诺亚方舟实验室</category>
+      <category>协同进化</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[Skydive创死具身？7大模型迎来首个RUA实时大考，结果反转了]]></title>
+      <link>https://www.jiqizhixin.com/articles/c8e89166-a047-43ee-9056-853a0762f034</link>
+      <guid>c8e89166-a047-43ee-9056-853a0762f034</guid>
+      <pubDate>Sat, 19 Dec 2026 13:41:48 +0000</pubDate>
+      <description><![CDATA[<p>Skydive创死具身？7大模型迎来首个RUA实时大考，结果反转了</p><p>标签: 具身智能, 智能体</p>]]></description>
+      <category>具身智能</category>
+      <category>智能体</category>
+    </item>
+    <item>
+      <title><![CDATA[刚刚，Gemini Helium来了！]]></title>
+      <link>https://www.jiqizhixin.com/articles/ea4d3646-bc16-406c-be60-9b97c771d71a</link>
+      <guid>ea4d3646-bc16-406c-be60-9b97c771d71a</guid>
+      <pubDate>Sat, 19 Dec 2026 13:42:12 +0000</pubDate>
+      <description><![CDATA[<p>刚刚，Gemini Helium来了！</p><p>标签: Gemini Helium, 谷歌</p>]]></description>
+      <category>Gemini Helium</category>
+      <category>谷歌</category>
+    </item>
+    <item>
+      <title><![CDATA[刚刚，Anthropic开源编程语言Rattle！Rust危？]]></title>
+      <link>https://www.jiqizhixin.com/articles/98343095-72b9-4a13-9197-64f7a889905c</link>
+      <guid>98343095-72b9-4a13-9197-64f7a889905c</guid>
+      <pubDate>Sat, 19 Dec 2026 13:42:15 +0000</pubDate>
+      <description><![CDATA[<p>刚刚，Anthropic开源编程语言Rattle！Rust危？</p><p>标签: 形式化验证（Formal Verification）, 编程语言</p>]]></description>
+      <category>形式化验证（Formal Verification）</category>
+      <category>编程语言</category>
+    </item>
     <item>
       <title><![CDATA[GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分]]></title>
       <link>https://www.jiqizhixin.com/articles/5e3ebe68-9af7-4ade-b375-dc1feac45fdd</link>
@@ -42,82 +113,6 @@
       <description><![CDATA[<p>让AI越来越轻，让理解越来越深：灵宇宙顾嘉唯分享下一代AI产品思路</p><p>标签: 演讲, 2026火山引擎FORCE原动力大会</p>]]></description>
       <category>演讲</category>
       <category>2026火山引擎FORCE原动力大会</category>
-    </item>
-    <item>
-      <title><![CDATA[技术开源｜具身大脑变小了，还能一样聪明吗？]]></title>
-      <link>https://www.jiqizhixin.com/articles/fc5b0a7a-5aad-4571-9254-2d5efa63782b</link>
-      <guid>fc5b0a7a-5aad-4571-9254-2d5efa63782b</guid>
-      <pubDate>Fri, 18 Dec 2026 07:26:14 +0000</pubDate>
-      <description><![CDATA[<p>技术开源｜具身大脑变小了，还能一样聪明吗？</p><p>标签: 白泽通境（BAIZ）, 开源</p>]]></description>
-      <category>白泽通境（BAIZ）</category>
-      <category>开源</category>
-    </item>
-    <item>
-      <title><![CDATA[火山引擎 FORCE 大会 GenMedia 论坛：AI 深入影视、广告与实体产业链路]]></title>
-      <link>https://www.jiqizhixin.com/articles/605cb5c7-3202-49ee-86b8-264579efb3eb</link>
-      <guid>605cb5c7-3202-49ee-86b8-264579efb3eb</guid>
-      <pubDate>Fri, 18 Dec 2026 07:26:18 +0000</pubDate>
-      <description><![CDATA[<p>火山引擎 FORCE 大会 GenMedia 论坛：AI 深入影视、广告与实体产业链路</p><p>标签: 2026火山引擎FORCE原动力大会</p>]]></description>
-      <category>2026火山引擎FORCE原动力大会</category>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic发布AI辅助生物学研究目录，筛选出270条有价值猜想]]></title>
-      <link>https://www.jiqizhixin.com/articles/0b758cf5-48af-4c39-bf82-fd3a6637ab81</link>
-      <guid>0b758cf5-48af-4c39-bf82-fd3a6637ab81</guid>
-      <pubDate>Fri, 18 Dec 2026 07:26:44 +0000</pubDate>
-      <description><![CDATA[<p>Anthropic发布AI辅助生物学研究目录，筛选出270条有价值猜想</p><p>标签: 智能体, AI for Science（AI4S）, Anthropic</p>]]></description>
-      <category>智能体</category>
-      <category>AI for Science（AI4S）</category>
-      <category>Anthropic</category>
-    </item>
-    <item>
-      <title><![CDATA[开放权重模型前五！Mistral联手英伟达连发两款新模型]]></title>
-      <link>https://www.jiqizhixin.com/articles/3390c73c-1b15-4425-a76b-5cf21f342b79</link>
-      <guid>3390c73c-1b15-4425-a76b-5cf21f342b79</guid>
-      <pubDate>Fri, 18 Dec 2026 07:26:46 +0000</pubDate>
-      <description><![CDATA[<p>开放权重模型前五！Mistral联手英伟达连发两款新模型</p><p>标签: 开放权重模型, 英伟达, Mistral</p>]]></description>
-      <category>开放权重模型</category>
-      <category>英伟达</category>
-      <category>Mistral</category>
-    </item>
-    <item>
-      <title><![CDATA[从「预测单结构」到「开源决策框架」：智源发布OCDDE，揭示AI制药的推理时扩展潜力]]></title>
-      <link>https://www.jiqizhixin.com/articles/eadf4f38-0abd-444b-ad37-3c134e825151</link>
-      <guid>eadf4f38-0abd-444b-ad37-3c134e825151</guid>
-      <pubDate>Fri, 18 Dec 2026 07:27:15 +0000</pubDate>
-      <description><![CDATA[<p>从「预测单结构」到「开源决策框架」：智源发布OCDDE，揭示AI制药的推理时扩展潜力</p><p>标签: AI医疗, 开源, 北京智源人工智能研究院</p>]]></description>
-      <category>AI医疗</category>
-      <category>开源</category>
-      <category>北京智源人工智能研究院</category>
-    </item>
-    <item>
-      <title><![CDATA[不只在高压线旁巡检，合肥企业让飞行机器人「上手」拧螺栓！]]></title>
-      <link>https://www.jiqizhixin.com/articles/42a681bc-1f90-4f28-a811-a6a22ef1a444</link>
-      <guid>42a681bc-1f90-4f28-a811-a6a22ef1a444</guid>
-      <pubDate>Fri, 18 Dec 2026 07:27:16 +0000</pubDate>
-      <description><![CDATA[<p>不只在高压线旁巡检，合肥企业让飞行机器人「上手」拧螺栓！</p><p>标签: 2026 科漂创新创业大会, 无人机</p>]]></description>
-      <category>2026 科漂创新创业大会</category>
-      <category>无人机</category>
-    </item>
-    <item>
-      <title><![CDATA[上海交大、复旦团队逆向分析Skydive，开源双脑桌面智能体Open Skydive]]></title>
-      <link>https://www.jiqizhixin.com/articles/4a7bc81d-f5bc-497d-8ccc-543169f7ef6f</link>
-      <guid>4a7bc81d-f5bc-497d-8ccc-543169f7ef6f</guid>
-      <pubDate>Fri, 18 Dec 2026 07:27:44 +0000</pubDate>
-      <description><![CDATA[<p>上海交大、复旦团队逆向分析Skydive，开源双脑桌面智能体Open Skydive</p><p>标签: 智能体, 复旦大学, 上海交通大学, 开源</p>]]></description>
-      <category>智能体</category>
-      <category>复旦大学</category>
-      <category>上海交通大学</category>
-      <category>开源</category>
-    </item>
-    <item>
-      <title><![CDATA[当Agent学会「越狱」：亚马逊云科技用「纵深信任」给AI划边界]]></title>
-      <link>https://www.jiqizhixin.com/articles/e7483984-1aa5-4630-a2d3-7e742bbe8e7c</link>
-      <guid>e7483984-1aa5-4630-a2d3-7e742bbe8e7c</guid>
-      <pubDate>Fri, 18 Dec 2026 07:27:46 +0000</pubDate>
-      <description><![CDATA[<p>当Agent学会「越狱」：亚马逊云科技用「纵深信任」给AI划边界</p><p>标签: AI安全, 亚马逊云科技</p>]]></description>
-      <category>AI安全</category>
-      <category>亚马逊云科技</category>
     </item>
   </channel>
 </rss>
