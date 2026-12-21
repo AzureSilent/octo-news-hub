@@ -4,8 +4,56 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:01:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:34:39 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi]]></title>
+      <link>https://www.jiqizhixin.com/articles/9bae7ae6-0b1a-41e5-b22d-3bf66963a4ce</link>
+      <guid>9bae7ae6-0b1a-41e5-b22d-3bf66963a4ce</guid>
+      <pubDate>Mon, 21 Dec 2026 17:33:44 +0000</pubDate>
+      <description><![CDATA[<p>理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi</p><p>标签: MeTA, 香港大学, 统一多模态模型</p>]]></description>
+      <category>MeTA</category>
+      <category>香港大学</category>
+      <category>统一多模态模型</category>
+    </item>
+    <item>
+      <title><![CDATA[前沿交汇｜AI Agent 迎战量子真机！惨败]]></title>
+      <link>https://www.jiqizhixin.com/articles/31fa54e2-59b3-4545-a608-2c201e4e7f52</link>
+      <guid>31fa54e2-59b3-4545-a608-2c201e4e7f52</guid>
+      <pubDate>Mon, 21 Dec 2026 17:33:45 +0000</pubDate>
+      <description><![CDATA[<p>前沿交汇｜AI Agent 迎战量子真机！惨败</p><p>标签: 智能体, 量子计算</p>]]></description>
+      <category>智能体</category>
+      <category>量子计算</category>
+    </item>
+    <item>
+      <title><![CDATA[50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样本Sim2Real迁移]]></title>
+      <link>https://www.jiqizhixin.com/articles/887262fb-5d92-4373-9e18-44cd842a543e</link>
+      <guid>887262fb-5d92-4373-9e18-44cd842a543e</guid>
+      <pubDate>Mon, 21 Dec 2026 17:34:12 +0000</pubDate>
+      <description><![CDATA[<p>50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样本Sim2Real迁移</p><p>标签: 人形机器人, 具身智能</p>]]></description>
+      <category>人形机器人</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[日处理超100万亿Token！DeepSeek揭秘为何用6000块SSD做缓存]]></title>
+      <link>https://www.jiqizhixin.com/articles/1f690783-0bc4-4813-9530-d6d1d681947e</link>
+      <guid>1f690783-0bc4-4813-9530-d6d1d681947e</guid>
+      <pubDate>Mon, 21 Dec 2026 17:34:12 +0000</pubDate>
+      <description><![CDATA[<p>日处理超100万亿Token！DeepSeek揭秘为何用6000块SSD做缓存</p><p>标签: DeepSeek, 大模型, AI 基础设施</p>]]></description>
+      <category>DeepSeek</category>
+      <category>大模型</category>
+      <category>AI 基础设施</category>
+    </item>
+    <item>
+      <title><![CDATA[「你需要爱因斯坦给你倒咖啡吗？」地平线押注端侧具身智能]]></title>
+      <link>https://www.jiqizhixin.com/articles/269bdd80-2975-4da5-a629-faa4c53dc97f</link>
+      <guid>269bdd80-2975-4da5-a629-faa4c53dc97f</guid>
+      <pubDate>Mon, 21 Dec 2026 17:34:39 +0000</pubDate>
+      <description><![CDATA[<p>「你需要爱因斯坦给你倒咖啡吗？」地平线押注端侧具身智能</p><p>标签: 智能体, 具身智能, 地平线技术生态大会上</p>]]></description>
+      <category>智能体</category>
+      <category>具身智能</category>
+      <category>地平线技术生态大会上</category>
+    </item>
     <item>
       <title><![CDATA[酶活性达野生型14倍，闭环自我改进的蛋白世界模型来了]]></title>
       <link>https://www.jiqizhixin.com/articles/c0e4593f-5c43-4c78-b048-1f94e7de2c93</link>
@@ -70,55 +118,6 @@
       <category>递归自我改进（RSI）</category>
       <category>优必选科技</category>
       <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？]]></title>
-      <link>https://www.jiqizhixin.com/articles/9331dd13-e375-4163-8a31-d53d0ca0e5ff</link>
-      <guid>9331dd13-e375-4163-8a31-d53d0ca0e5ff</guid>
-      <pubDate>Mon, 21 Dec 2026 08:01:25 +0000</pubDate>
-      <description><![CDATA[<p>Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？</p><p>标签: 人工智能治理, 基础模型, Anthropic</p>]]></description>
-      <category>人工智能治理</category>
-      <category>基础模型</category>
-      <category>Anthropic</category>
-    </item>
-    <item>
-      <title><![CDATA[答对了未必找全，看全了未必答对：ROAM-Bench揭开具身空间智能的「侥幸」与困境]]></title>
-      <link>https://www.jiqizhixin.com/articles/72e0a95b-3961-4134-af74-eefc00124962</link>
-      <guid>72e0a95b-3961-4134-af74-eefc00124962</guid>
-      <pubDate>Sun, 20 Dec 2026 13:52:46 +0000</pubDate>
-      <description><![CDATA[<p>答对了未必找全，看全了未必答对：ROAM-Bench揭开具身空间智能的「侥幸」与困境</p><p>标签: 多模态, 空间智能, 具身智能</p>]]></description>
-      <category>多模态</category>
-      <category>空间智能</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用]]></title>
-      <link>https://www.jiqizhixin.com/articles/7ff09d3a-e44a-4121-8673-6faddf0841b2</link>
-      <guid>7ff09d3a-e44a-4121-8673-6faddf0841b2</guid>
-      <pubDate>Sun, 20 Dec 2026 13:52:43 +0000</pubDate>
-      <description><![CDATA[<p>开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用</p><p>标签: 人工智能治理, 开源抵制, Anthropic</p>]]></description>
-      <category>人工智能治理</category>
-      <category>开源抵制</category>
-      <category>Anthropic</category>
-    </item>
-    <item>
-      <title><![CDATA[突发｜美国刚刚加码EDA管制，国产光子仿真引擎就宣布开源！]]></title>
-      <link>https://www.jiqizhixin.com/articles/5183f7f3-a071-4b08-8a33-373b7a6dfa0b</link>
-      <guid>5183f7f3-a071-4b08-8a33-373b7a6dfa0b</guid>
-      <pubDate>Sun, 20 Dec 2026 13:53:11 +0000</pubDate>
-      <description><![CDATA[<p>突发｜美国刚刚加码EDA管制，国产光子仿真引擎就宣布开源！</p><p>标签: 开源, 国产光子仿真引擎</p>]]></description>
-      <category>开源</category>
-      <category>国产光子仿真引擎</category>
-    </item>
-    <item>
-      <title><![CDATA[全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能]]></title>
-      <link>https://www.jiqizhixin.com/articles/1ef2608d-2cd0-42c9-a16d-9c498ea03642</link>
-      <guid>1ef2608d-2cd0-42c9-a16d-9c498ea03642</guid>
-      <pubDate>Sun, 20 Dec 2026 13:53:14 +0000</pubDate>
-      <description><![CDATA[<p>全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能</p><p>标签: AI开发, 垄断, Anthropic</p>]]></description>
-      <category>AI开发</category>
-      <category>垄断</category>
-      <category>Anthropic</category>
     </item>
   </channel>
 </rss>
