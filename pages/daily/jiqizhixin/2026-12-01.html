@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>机器之心 - 2026年12月01日 文章列表</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 1.8em;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .header p {
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+        
+        .nav-links {
+            padding: 15px 30px;
+            background: #f9fafb;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .nav-link {
+            padding: 8px 16px;
+            background: white;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #374151;
+            transition: all 0.2s ease;
+        }
+        
+        .nav-link:hover {
+            background: #f3f4f6;
+            border-color: #9ca3af;
+        }
+        
+        .prev-link {
+            margin-right: auto;
+        }
+        
+        .next-link {
+            margin-left: auto;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .article {
+            border-bottom: 1px solid #e5e7eb;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+        }
+        
+        .article:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        .article-header {
+            cursor: pointer;
+            padding: 10px 0;
+            transition: background 0.2s ease;
+        }
+        
+        .article-header:hover {
+            background: #f9fafb;
+            margin: 0 -10px;
+            padding: 10px;
+            border-radius: 6px;
+        }
+        
+        .article-title {
+            font-size: 1.2em;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .article-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.9em;
+            color: #6b7280;
+            align-items: center;
+        }
+        
+        .article-time {
+            background: #e5e7eb;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        
+        .article-link a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .article-link a:hover {
+            text-decoration: underline;
+        }
+        
+        .article-content {
+            margin-top: 15px;
+            padding: 15px;
+            background: #f9fafb;
+            border-radius: 6px;
+            border-left: 3px solid #667eea;
+        }
+        
+        .article-summary {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .article-full {
+            color: #374151;
+        }
+        
+        .article-full img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        
+        .article-full p {
+            margin-bottom: 10px;
+        }
+        
+        .no-articles {
+            text-align: center;
+            padding: 60px 20px;
+            color: #6b7280;
+        }
+        
+        .footer {
+            background: #f9fafb;
+            padding: 20px;
+            text-align: center;
+            color: #6b7280;
+            border-top: 1px solid #e5e7eb;
+            font-size: 0.9em;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+            
+            .header {
+                padding: 20px;
+            }
+            
+            .article-title {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+    <script>
+        function toggleArticle(id) {
+            var content = document.getElementById('content-' + id);
+            if (content.style.display === 'none') {
+                content.style.display = 'block';
+            } else {
+                content.style.display = 'none';
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>机器之心 - 2026年12月01日 文章列表</h1>
+            <p>专业的人工智能媒体和服务平台</p>
+        </div>
+        
+        <div class="nav-links">
+        <a href="2026-11-30.html" class="nav-link prev-link">← 2026-11-30</a>
+        <a href="2026-12-02.html" class="nav-link next-link">2026-12-02 →</a>
+      </div>
+
+        
+        <div class="content">
+            
+    <article class="article" id="article-0">
+      <div class="article-header" onclick="toggleArticle(0)">
+        <h2 class="article-title">23. ChatGPT四周年，奥特曼要给超级智能设限！人类必须掌握未来</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 16:01</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/61bf5ea3-8513-415f-8807-5e2e6b6c25cb" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-0" style="display: none;">
+        <p>ChatGPT四周年，奥特曼要给超级智能设限！人类必须掌握未来</p><p>标签: 超级智能, OpenAI, Sam Altman</p>
+      </div>
+    </article>
+    <article class="article" id="article-1">
+      <div class="article-header" onclick="toggleArticle(1)">
+        <h2 class="article-title">22. 突发！Anthropic下一代模型预训练推迟至少六周</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 16:00</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/04632274-517a-4256-8cd6-9a8f5963c325" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-1" style="display: none;">
+        <p>突发！Anthropic下一代模型预训练推迟至少六周</p><p>标签: 达里奥・阿莫迪（Dario Amodei）, Anthropic</p>
+      </div>
+    </article>
+    <article class="article" id="article-2">
+      <div class="article-header" onclick="toggleArticle(2)">
+        <h2 class="article-title">21. 体积仅为同类方案的千分之一，中科大突破 90% 量子存储效率门槛</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 16:00</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/3ab305b5-d574-4c7b-b96f-d6b6f808ac6a" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-2" style="display: none;">
+        <p>体积仅为同类方案的千分之一，中科大突破 90% 量子存储效率门槛</p><p>标签: 固态量子存储, 中国科学技术大学</p>
+      </div>
+    </article>
+    <article class="article" id="article-3">
+      <div class="article-header" onclick="toggleArticle(3)">
+        <h2 class="article-title">20. GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 16:00</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/ca1eb95d-64fb-4c1b-a871-3464ca076800" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-3" style="display: none;">
+        <p>GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者</p><p>标签: AI开源先锋计划, 哔哩哔哩</p>
+      </div>
+    </article>
+    <article class="article" id="article-4">
+      <div class="article-header" onclick="toggleArticle(4)">
+        <h2 class="article-title">19. 比DSpark再提速40%！jetspec++让投机解码学会预判与自我修正</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 16:00</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/21335edf-f1b0-42ee-a43a-b84209a95776" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-4" style="display: none;">
+        <p>比DSpark再提速40%！jetspec++让投机解码学会预判与自我修正</p><p>标签: JetSpec++, JetSpec</p>
+      </div>
+    </article>
+    <article class="article" id="article-5">
+      <div class="article-header" onclick="toggleArticle(5)">
+        <h2 class="article-title">18. Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 15:59</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/582a35b8-c9cd-4890-8eee-1717d5c675f7" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-5" style="display: none;">
+        <p>Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告</p><p>标签: 格密码学（lattice cryptography）, Anthropic</p>
+      </div>
+    </article>
+    <article class="article" id="article-6">
+      <div class="article-header" onclick="toggleArticle(6)">
+        <h2 class="article-title">17. 前阿里字节大模型核心团队出手：百万美元从零训出一线大模型</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 15:59</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/9390fda3-c35f-48d4-9164-486bbfc4350e" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-6" style="display: none;">
+        <p>前阿里字节大模型核心团队出手：百万美元从零训出一线大模型</p><p>标签: InfiX-V1, InfiX</p>
+      </div>
+    </article>
+    <article class="article" id="article-7">
+      <div class="article-header" onclick="toggleArticle(7)">
+        <h2 class="article-title">16. Molecule.one与Google合作搭建AI实验室，31天验证新化学合成路线</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 15:59</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/764afe73-92e8-4f6e-b3c2-17b165e6b811" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-7" style="display: none;">
+        <p>Molecule.one与Google合作搭建AI实验室，31天验证新化学合成路线</p><p>标签: AI for Science（AI4S）, Google DeepMind, Molecule.one</p>
+      </div>
+    </article>
+    <article class="article" id="article-8">
+      <div class="article-header" onclick="toggleArticle(8)">
+        <h2 class="article-title">15. 一架钢琴，912种考验：OmniPiano给具身智能出了一道难题</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 15:59</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/62326812-cff9-4315-a166-a480f2d86198" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-8" style="display: none;">
+        <p>一架钢琴，912种考验：OmniPiano给具身智能出了一道难题</p><p>标签: 上海交通大学, 加州大学伯克利分校, OmniPiano</p>
+      </div>
+    </article>
+    <article class="article" id="article-9">
+      <div class="article-header" onclick="toggleArticle(9)">
+        <h2 class="article-title">14. 刚刚，阶跃发布新一代旗舰模型Step 5！一手实测来了</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 15:58</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/b261322a-a2cf-4708-aed5-ea0a67a558b4" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-9" style="display: none;">
+        <p>刚刚，阶跃发布新一代旗舰模型Step 5！一手实测来了</p><p>标签: Step 5, 阶跃星辰</p>
+      </div>
+    </article>
+    <article class="article" id="article-10">
+      <div class="article-header" onclick="toggleArticle(10)">
+        <h2 class="article-title">13. 具身智能国标启动 浙江人形SPIRE 2.0加速“脑进化”</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 15:58</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/cac8b2a0-792e-4576-97c9-26d81360c14e" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-10" style="display: none;">
+        <p>具身智能国标启动 浙江人形SPIRE 2.0加速“脑进化”</p><p>标签: SPIRE 2.0, 浙江人形机器人创新中心, 具身智能</p>
+      </div>
+    </article>
+    <article class="article" id="article-11">
+      <div class="article-header" onclick="toggleArticle(11)">
+        <h2 class="article-title">12. 线性注意力大「瘦身」！循环状态无损压到6-bit</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:35</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/2e0bca8b-4012-4de2-86ca-47b0ce70ba6b" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-11" style="display: none;">
+        <p>线性注意力大「瘦身」！循环状态无损压到6-bit</p><p>标签: STEPQuant, 中科院自动化所, 浙江大学</p>
+      </div>
+    </article>
+    <article class="article" id="article-12">
+      <div class="article-header" onclick="toggleArticle(12)">
+        <h2 class="article-title">11. 不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:35</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/cfdf7c81-870f-4484-ac1a-f8291b20af3f" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-12" style="display: none;">
+        <p>不加数据、不扩参数，训练速度狂飙近7倍！这家公司让AI自己重构网络架构</p><p>标签: V-JEPA, SuperMimic, 元环智能</p>
+      </div>
+    </article>
+    <article class="article" id="article-13">
+      <div class="article-header" onclick="toggleArticle(13)">
+        <h2 class="article-title">10. Nature丨腾讯等团队开发AI平台设计双靶点治疗肽，取得双重验证</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:35</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/4421b6c5-8c75-41c7-91a8-ab3b43b216f2" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-13" style="display: none;">
+        <p>Nature丨腾讯等团队开发AI平台设计双靶点治疗肽，取得双重验证</p><p>标签: AI for Science（AI4S）, ORIDTP, Nature</p>
+      </div>
+    </article>
+    <article class="article" id="article-14">
+      <div class="article-header" onclick="toggleArticle(14)">
+        <h2 class="article-title">9. 48小时提交150个复杂具身任务，自变量举办“全球最高水平黑客松”，高校共建埋下行业生态种子</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:35</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/d54b2044-f271-4069-962f-ae1bd9338da8" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-14" style="display: none;">
+        <p>48小时提交150个复杂具身任务，自变量举办“全球最高水平黑客松”，高校共建埋下行业生态种子</p><p>标签: 具亮计划·全球具身智能黑客松, 自变量机器人（X Square Robot）</p>
+      </div>
+    </article>
+    <article class="article" id="article-15">
+      <div class="article-header" onclick="toggleArticle(15)">
+        <h2 class="article-title">8. 破局「落地战」：具身智能如何迈向规模化应用？</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:34</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/8cb66466-b7ad-4b5d-9fac-f72f844bbca7" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-15" style="display: none;">
+        <p>破局「落地战」：具身智能如何迈向规模化应用？</p><p>标签: 2026 宝山·智能机器人产业大会, 具身智能</p>
+      </div>
+    </article>
+    <article class="article" id="article-16">
+      <div class="article-header" onclick="toggleArticle(16)">
+        <h2 class="article-title">7. 具身路在何方？智源发布原生具身世界系统悟界·Innata-0</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:34</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/9dfc61e2-1f6a-4934-9221-f7bdeb1f72ab" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-16" style="display: none;">
+        <p>具身路在何方？智源发布原生具身世界系统悟界·Innata-0</p><p>标签: REAL 物理 AI 开放日, 悟界·Innata-0, 智源研究院</p>
+      </div>
+    </article>
+    <article class="article" id="article-17">
+      <div class="article-header" onclick="toggleArticle(17)">
+        <h2 class="article-title">6. TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:34</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/9ff0d613-d743-4e7f-9c29-05efe0c839b8" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-17" style="display: none;">
+        <p>TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管</p><p>标签: TRAE宝 2.0, 字节跳动</p>
+      </div>
+    </article>
+    <article class="article" id="article-18">
+      <div class="article-header" onclick="toggleArticle(18)">
+        <h2 class="article-title">5. 字节跳动发布音频创作模型Seed Audio 1.5</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:34</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/be0b652c-db4c-440a-a4f3-fd304e29e1dd" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-18" style="display: none;">
+        <p>字节跳动发布音频创作模型Seed Audio 1.5</p><p>标签: Seed Audio 1.5, 音频创作模型, 字节跳动</p>
+      </div>
+    </article>
+    <article class="article" id="article-19">
+      <div class="article-header" onclick="toggleArticle(19)">
+        <h2 class="article-title">4. 马斯克也听说了：AI疑似攻破RSA，21位密码学大牛紧急集结</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:33</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/e98c3605-9f7d-4e93-bb55-79e9d7d2adb2" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-19" style="display: none;">
+        <p>马斯克也听说了：AI疑似攻破RSA，21位密码学大牛紧急集结</p><p>标签: RSA-2048, 密码学</p>
+      </div>
+    </article>
+    <article class="article" id="article-20">
+      <div class="article-header" onclick="toggleArticle(20)">
+        <h2 class="article-title">3. 大晓Mundo：让世界模型真正可编辑、可交互、可仿真</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:33</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/079303b8-14f1-4bc9-ac04-c21cc1be267e" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-20" style="display: none;">
+        <p>大晓Mundo：让世界模型真正可编辑、可交互、可仿真</p><p>标签: 世界模型, Mundo, 南洋理工大学S-Lab, 大晓机器人（ACE ROBOTICS）</p>
+      </div>
+    </article>
+    <article class="article" id="article-21">
+      <div class="article-header" onclick="toggleArticle(21)">
+        <h2 class="article-title">2. 只改一个loss，推测解码平均加速比再提8%～9.7%：哈佛MIT新作入选NeurIPS Spotlight，Meta新基模已在用</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:33</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/0b35a315-de2c-41a5-9993-61948eeea8d1" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-21" style="display: none;">
+        <p>只改一个loss，推测解码平均加速比再提8%～9.7%：哈佛MIT新作入选NeurIPS Spotlight，Meta新基模已在用</p><p>标签: D-PACE, NeurIPS 2026 Spotlight</p>
+      </div>
+    </article>
+    <article class="article" id="article-22">
+      <div class="article-header" onclick="toggleArticle(22)">
+        <h2 class="article-title">1. 开发者需要的PA长什么样？TRAE宝2.0全面升级！关机也能开发，越用越懂你</h2>
+        <div class="article-meta">
+          <span class="article-time">12-01 01:33</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/e4945a3b-7984-4219-96fb-878b96987c36" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-22" style="display: none;">
+        <p>开发者需要的PA长什么样？TRAE宝2.0全面升级！关机也能开发，越用越懂你</p><p>标签: 字节跳动, TRAE宝 2.0, Trae</p>
+      </div>
+    </article>
+        </div>
+        
+        <div class="footer">
+            <p>生成时间: 2026-12-01 16:01:19</p>
+        </div>
+    </div>
+</body>
+</html>
