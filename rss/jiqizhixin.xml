@@ -4,8 +4,37 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:51:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:34:26 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[获中国信通院权威认可！无问芯穹通过词元（Token）服务安全可信专项评测]]></title>
+      <link>https://www.jiqizhixin.com/articles/f94d2f4e-10b3-4f43-93ee-bb98e7ea0030</link>
+      <guid>f94d2f4e-10b3-4f43-93ee-bb98e7ea0030</guid>
+      <pubDate>Tue, 22 Dec 2026 04:33:59 +0000</pubDate>
+      <description><![CDATA[<p>获中国信通院权威认可！无问芯穹通过词元（Token）服务安全可信专项评测</p><p>标签: 2027中国信通院深度观察报告会, 无问芯穹（Infinigence-AI）</p>]]></description>
+      <category>2027中国信通院深度观察报告会</category>
+      <category>无问芯穹（Infinigence-AI）</category>
+    </item>
+    <item>
+      <title><![CDATA[登顶WorldOracle双榜！EtherWM跑通33B分钟级世界模型]]></title>
+      <link>https://www.jiqizhixin.com/articles/520a410c-50ee-4fcf-ba8c-53cb97aeff28</link>
+      <guid>520a410c-50ee-4fcf-ba8c-53cb97aeff28</guid>
+      <pubDate>Tue, 22 Dec 2026 04:34:00 +0000</pubDate>
+      <description><![CDATA[<p>登顶WorldOracle双榜！EtherWM跑通33B分钟级世界模型</p><p>标签: 智能体, 具身智能, 世界模型</p>]]></description>
+      <category>智能体</category>
+      <category>具身智能</category>
+      <category>世界模型</category>
+    </item>
+    <item>
+      <title><![CDATA[突发！新王Claude Opus 5.6登场，8比0横扫GPT-6.3 Astra]]></title>
+      <link>https://www.jiqizhixin.com/articles/69088d4c-a4f2-4c6f-9a5a-e4500ced466c</link>
+      <guid>69088d4c-a4f2-4c6f-9a5a-e4500ced466c</guid>
+      <pubDate>Tue, 22 Dec 2026 04:34:26 +0000</pubDate>
+      <description><![CDATA[<p>突发！新王Claude Opus 5.6登场，8比0横扫GPT-6.3 Astra</p><p>标签: Claude Opus 5.6, 基础模型, Anthropic</p>]]></description>
+      <category>Claude Opus 5.6</category>
+      <category>基础模型</category>
+      <category>Anthropic</category>
+    </item>
     <item>
       <title><![CDATA[理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi]]></title>
       <link>https://www.jiqizhixin.com/articles/9bae7ae6-0b1a-41e5-b22d-3bf66963a4ce</link>
@@ -90,34 +119,6 @@
       <description><![CDATA[<p>这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了</p><p>标签: AI安全, Anthropic</p>]]></description>
       <category>AI安全</category>
       <category>Anthropic</category>
-    </item>
-    <item>
-      <title><![CDATA[灵溪人工智能与精神健康大会在沪举办 灵溪实验室开源多模态心理大模型]]></title>
-      <link>https://www.jiqizhixin.com/articles/17814c1d-5c19-4721-83b3-fd37f38a1825</link>
-      <guid>17814c1d-5c19-4721-83b3-fd37f38a1825</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:51 +0000</pubDate>
-      <description><![CDATA[<p>灵溪人工智能与精神健康大会在沪举办 灵溪实验室开源多模态心理大模型</p><p>标签: AI医疗, 灵溪人工智能与精神健康大会</p>]]></description>
-      <category>AI医疗</category>
-      <category>灵溪人工智能与精神健康大会</category>
-    </item>
-    <item>
-      <title><![CDATA[无人在环：让AI智能体自己为机器人搭建Harness，最难精细操作任务登顶，真机零样本部署]]></title>
-      <link>https://www.jiqizhixin.com/articles/725bedc3-c696-49d3-8428-c25ac6495845</link>
-      <guid>725bedc3-c696-49d3-8428-c25ac6495845</guid>
-      <pubDate>Mon, 21 Dec 2026 08:00:55 +0000</pubDate>
-      <description><![CDATA[<p>无人在环：让AI智能体自己为机器人搭建Harness，最难精细操作任务登顶，真机零样本部署</p><p>标签: 具身智能, 智能体</p>]]></description>
-      <category>具身智能</category>
-      <category>智能体</category>
-    </item>
-    <item>
-      <title><![CDATA[从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式]]></title>
-      <link>https://www.jiqizhixin.com/articles/0790ef0b-d173-4220-a333-989068b706e4</link>
-      <guid>0790ef0b-d173-4220-a333-989068b706e4</guid>
-      <pubDate>Mon, 21 Dec 2026 08:01:20 +0000</pubDate>
-      <description><![CDATA[<p>从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式</p><p>标签: 递归自我改进（RSI）, 优必选科技, 具身智能</p>]]></description>
-      <category>递归自我改进（RSI）</category>
-      <category>优必选科技</category>
-      <category>具身智能</category>
     </item>
   </channel>
 </rss>
