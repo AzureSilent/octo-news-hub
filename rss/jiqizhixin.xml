@@ -4,8 +4,103 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:50:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:00:14 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM]]></title>
+      <link>https://www.jiqizhixin.com/articles/3f4fe671-2955-4b25-aa07-25090401624a</link>
+      <guid>3f4fe671-2955-4b25-aa07-25090401624a</guid>
+      <pubDate>Wed, 23 Dec 2026 07:58:17 +0000</pubDate>
+      <description><![CDATA[<p>让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM</p><p>标签: 具身智能, 灵巧手</p>]]></description>
+      <category>具身智能</category>
+      <category>灵巧手</category>
+    </item>
+    <item>
+      <title><![CDATA[当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法]]></title>
+      <link>https://www.jiqizhixin.com/articles/11ab13da-0728-4b18-8551-941aab59b50c</link>
+      <guid>11ab13da-0728-4b18-8551-941aab59b50c</guid>
+      <pubDate>Wed, 23 Dec 2026 07:58:15 +0000</pubDate>
+      <description><![CDATA[<p>当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法</p><p>标签: 中联重科, 人形机器人, 具身智能</p>]]></description>
+      <category>中联重科</category>
+      <category>人形机器人</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案]]></title>
+      <link>https://www.jiqizhixin.com/articles/f06e79d4-59de-49a6-bd89-3aaa995996dc</link>
+      <guid>f06e79d4-59de-49a6-bd89-3aaa995996dc</guid>
+      <pubDate>Wed, 23 Dec 2026 07:58:47 +0000</pubDate>
+      <description><![CDATA[<p>超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案</p><p>标签: 开源, 智子芯元</p>]]></description>
+      <category>开源</category>
+      <category>智子芯元</category>
+    </item>
+    <item>
+      <title><![CDATA[中科类脑专访 | 每百万 Token 电费省三成，算电协同如何降低 AI 推理成本？]]></title>
+      <link>https://www.jiqizhixin.com/articles/05c80191-7d74-4c94-9d2a-4c2377e27c13</link>
+      <guid>05c80191-7d74-4c94-9d2a-4c2377e27c13</guid>
+      <pubDate>Wed, 23 Dec 2026 07:58:46 +0000</pubDate>
+      <description><![CDATA[<p>中科类脑专访 | 每百万 Token 电费省三成，算电协同如何降低 AI 推理成本？</p><p>标签: 推理成本, 大模型, 中科类脑</p>]]></description>
+      <category>推理成本</category>
+      <category>大模型</category>
+      <category>中科类脑</category>
+    </item>
+    <item>
+      <title><![CDATA[西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可]]></title>
+      <link>https://www.jiqizhixin.com/articles/0005eaea-84fe-415b-9ded-d0f1fe93d825</link>
+      <guid>0005eaea-84fe-415b-9ded-d0f1fe93d825</guid>
+      <pubDate>Wed, 23 Dec 2026 07:59:15 +0000</pubDate>
+      <description><![CDATA[<p>西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可</p><p>标签: 帕金森症, AI医疗, AI for Science（AI4S）</p>]]></description>
+      <category>帕金森症</category>
+      <category>AI医疗</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[4B SOTA机器人智能体（RUA）：低成本训练，27B级性能]]></title>
+      <link>https://www.jiqizhixin.com/articles/2a171f0d-6448-42b1-8646-2759faba6c5b</link>
+      <guid>2a171f0d-6448-42b1-8646-2759faba6c5b</guid>
+      <pubDate>Wed, 23 Dec 2026 07:59:14 +0000</pubDate>
+      <description><![CDATA[<p>4B SOTA机器人智能体（RUA）：低成本训练，27B级性能</p><p>标签: 智能体, 具身智能</p>]]></description>
+      <category>智能体</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[顶级模型全部失效！亿万级暗数据底座DarkChem，真实实验跑出Scaling Law]]></title>
+      <link>https://www.jiqizhixin.com/articles/0d6f5e99-4834-4a29-841d-9fa0c9190ba7</link>
+      <guid>0d6f5e99-4834-4a29-841d-9fa0c9190ba7</guid>
+      <pubDate>Wed, 23 Dec 2026 07:59:43 +0000</pubDate>
+      <description><![CDATA[<p>顶级模型全部失效！亿万级暗数据底座DarkChem，真实实验跑出Scaling Law</p><p>标签: 化学, 生物医药, 数据标注</p>]]></description>
+      <category>化学</category>
+      <category>生物医药</category>
+      <category>数据标注</category>
+    </item>
+    <item>
+      <title><![CDATA[不用教师、一步采样也能跑RL：DiffusionPOND像「胡萝卜钓竿」牵引少步扩散模型自我进化]]></title>
+      <link>https://www.jiqizhixin.com/articles/785b44f8-968a-4d8c-aa12-a625c3502f5c</link>
+      <guid>785b44f8-968a-4d8c-aa12-a625c3502f5c</guid>
+      <pubDate>Wed, 23 Dec 2026 07:59:42 +0000</pubDate>
+      <description><![CDATA[<p>不用教师、一步采样也能跑RL：DiffusionPOND像「胡萝卜钓竿」牵引少步扩散模型自我进化</p><p>标签: 扩散模型, 生成式 AI, 强化学习（RL）</p>]]></description>
+      <category>扩散模型</category>
+      <category>生成式 AI</category>
+      <category>强化学习（RL）</category>
+    </item>
+    <item>
+      <title><![CDATA[刚刚，OpenAI自曝：叫停万级Agent实验，3个月内41次暂停模型输出]]></title>
+      <link>https://www.jiqizhixin.com/articles/3a7dcc37-f30c-4126-944d-193f61a7de80</link>
+      <guid>3a7dcc37-f30c-4126-944d-193f61a7de80</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:13 +0000</pubDate>
+      <description><![CDATA[<p>刚刚，OpenAI自曝：叫停万级Agent实验，3个月内41次暂停模型输出</p><p>标签: Agent, OpenAI</p>]]></description>
+      <category>Agent</category>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title><![CDATA[中科慧思 Hyperhands 联合科研团队取得视触觉传感技术突破，筑牢灵巧手精细化作业核心底座]]></title>
+      <link>https://www.jiqizhixin.com/articles/1a5e05f6-e356-440e-a59f-43ae539fe135</link>
+      <guid>1a5e05f6-e356-440e-a59f-43ae539fe135</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:12 +0000</pubDate>
+      <description><![CDATA[<p>中科慧思 Hyperhands 联合科研团队取得视触觉传感技术突破，筑牢灵巧手精细化作业核心底座</p><p>标签: 灵巧手, 具身智能</p>]]></description>
+      <category>灵巧手</category>
+      <category>具身智能</category>
+    </item>
     <item>
       <title><![CDATA[厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理仿真平台]]></title>
       <link>https://www.jiqizhixin.com/articles/0fecc2bc-7f38-472f-8fac-a4c40a83293c</link>
@@ -23,100 +118,6 @@
       <description><![CDATA[<p>让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合</p><p>标签: 形式化验证（Formal Verification）, 具身智能</p>]]></description>
       <category>形式化验证（Formal Verification）</category>
       <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[GPT-Ada强势席卷具身！参评登顶的是国内权威榜单RoboColiseum]]></title>
-      <link>https://www.jiqizhixin.com/articles/6a1ed943-25c9-4565-ba1e-6ed8bab67a80</link>
-      <guid>6a1ed943-25c9-4565-ba1e-6ed8bab67a80</guid>
-      <pubDate>Tue, 22 Dec 2026 13:04:02 +0000</pubDate>
-      <description><![CDATA[<p>GPT-Ada强势席卷具身！参评登顶的是国内权威榜单RoboColiseum</p><p>标签: OpenAI, 具身智能, GPT</p>]]></description>
-      <category>OpenAI</category>
-      <category>具身智能</category>
-      <category>GPT</category>
-    </item>
-    <item>
-      <title><![CDATA[让生图系统学会「用对参考」：LongBanana用4670项检查，拆解多图生成的错误]]></title>
-      <link>https://www.jiqizhixin.com/articles/75d9417f-2ea1-4b35-8da2-71416b7b1aac</link>
-      <guid>75d9417f-2ea1-4b35-8da2-71416b7b1aac</guid>
-      <pubDate>Tue, 22 Dec 2026 13:04:01 +0000</pubDate>
-      <description><![CDATA[<p>让生图系统学会「用对参考」：LongBanana用4670项检查，拆解多图生成的错误</p><p>标签: 智能体, 图像生成, 可灵 AI</p>]]></description>
-      <category>智能体</category>
-      <category>图像生成</category>
-      <category>可灵 AI</category>
-    </item>
-    <item>
-      <title><![CDATA[Claude Opus 5.6好不好用？它好像不太想让你用]]></title>
-      <link>https://www.jiqizhixin.com/articles/868ad537-9f07-4664-8147-1e2bf3a639c4</link>
-      <guid>868ad537-9f07-4664-8147-1e2bf3a639c4</guid>
-      <pubDate>Tue, 22 Dec 2026 13:04:29 +0000</pubDate>
-      <description><![CDATA[<p>Claude Opus 5.6好不好用？它好像不太想让你用</p><p>标签: Anthropic, Claude Opus 5.6</p>]]></description>
-      <category>Anthropic</category>
-      <category>Claude Opus 5.6</category>
-    </item>
-    <item>
-      <title><![CDATA[GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新答案]]></title>
-      <link>https://www.jiqizhixin.com/articles/d8934ee0-0423-4377-b395-f912a45f050d</link>
-      <guid>d8934ee0-0423-4377-b395-f912a45f050d</guid>
-      <pubDate>Tue, 22 Dec 2026 13:04:29 +0000</pubDate>
-      <description><![CDATA[<p>GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新答案</p><p>标签: 具身智能, 动作模型, ChatGPT</p>]]></description>
-      <category>具身智能</category>
-      <category>动作模型</category>
-      <category>ChatGPT</category>
-    </item>
-    <item>
-      <title><![CDATA[2027 AI进化峰会全日程揭晓！与前沿探索者预见下一轮智能跃迁]]></title>
-      <link>https://www.jiqizhixin.com/articles/795fe9f6-e645-4dc8-86f7-160c51f5e82b</link>
-      <guid>795fe9f6-e645-4dc8-86f7-160c51f5e82b</guid>
-      <pubDate>Tue, 22 Dec 2026 13:04:56 +0000</pubDate>
-      <description><![CDATA[<p>2027 AI进化峰会全日程揭晓！与前沿探索者预见下一轮智能跃迁</p><p>标签: 2027 AI进化峰会</p>]]></description>
-      <category>2027 AI进化峰会</category>
-    </item>
-    <item>
-      <title><![CDATA[Claude Sonnet 5.5登顶，多拿4.5分成本高出15倍，Einsia AI发布长程黑盒软件复现基准]]></title>
-      <link>https://www.jiqizhixin.com/articles/f7f1618d-eab4-471b-8966-e3658a328bff</link>
-      <guid>f7f1618d-eab4-471b-8966-e3658a328bff</guid>
-      <pubDate>Tue, 22 Dec 2026 13:04:57 +0000</pubDate>
-      <description><![CDATA[<p>Claude Sonnet 5.5登顶，多拿4.5分成本高出15倍，Einsia AI发布长程黑盒软件复现基准</p><p>标签: Einsia AI, Claude Sonnet 5.5</p>]]></description>
-      <category>Einsia AI</category>
-      <category>Claude Sonnet 5.5</category>
-    </item>
-    <item>
-      <title><![CDATA[GPT参与构建M理论宇宙模型，推导更简洁的亚稳态解]]></title>
-      <link>https://www.jiqizhixin.com/articles/4f19d077-4452-4db5-9621-c004c3aab7aa</link>
-      <guid>4f19d077-4452-4db5-9621-c004c3aab7aa</guid>
-      <pubDate>Tue, 22 Dec 2026 13:05:24 +0000</pubDate>
-      <description><![CDATA[<p>GPT参与构建M理论宇宙模型，推导更简洁的亚稳态解</p><p>标签: OpenAI, AI for Science（AI4S）</p>]]></description>
-      <category>OpenAI</category>
-      <category>AI for Science（AI4S）</category>
-    </item>
-    <item>
-      <title><![CDATA[逆矩阵发布 PhysisSilicon，世界模型开始释放产业价值]]></title>
-      <link>https://www.jiqizhixin.com/articles/8ec69e75-4fe8-4058-91cd-e1d783d6eb1d</link>
-      <guid>8ec69e75-4fe8-4058-91cd-e1d783d6eb1d</guid>
-      <pubDate>Tue, 22 Dec 2026 13:05:26 +0000</pubDate>
-      <description><![CDATA[<p>逆矩阵发布 PhysisSilicon，世界模型开始释放产业价值</p><p>标签: 递归自我改进（RSI）, 逆矩阵, 世界模型</p>]]></description>
-      <category>递归自我改进（RSI）</category>
-      <category>逆矩阵</category>
-      <category>世界模型</category>
-    </item>
-    <item>
-      <title><![CDATA[合肥优艾智合冲刺港股 IPO | 从晶圆厂到燃煤电厂，一家机器人公司的系统生意]]></title>
-      <link>https://www.jiqizhixin.com/articles/10c51b20-f4be-453c-bac5-b2c3695a4695</link>
-      <guid>10c51b20-f4be-453c-bac5-b2c3695a4695</guid>
-      <pubDate>Tue, 22 Dec 2026 13:05:52 +0000</pubDate>
-      <description><![CDATA[<p>合肥优艾智合冲刺港股 IPO | 从晶圆厂到燃煤电厂，一家机器人公司的系统生意</p><p>标签: 工业AI, 智能制造, 具身智能</p>]]></description>
-      <category>工业AI</category>
-      <category>智能制造</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[获中国信通院权威认可！无问芯穹通过词元（Token）服务安全可信专项评测]]></title>
-      <link>https://www.jiqizhixin.com/articles/f94d2f4e-10b3-4f43-93ee-bb98e7ea0030</link>
-      <guid>f94d2f4e-10b3-4f43-93ee-bb98e7ea0030</guid>
-      <pubDate>Tue, 22 Dec 2026 04:33:59 +0000</pubDate>
-      <description><![CDATA[<p>获中国信通院权威认可！无问芯穹通过词元（Token）服务安全可信专项评测</p><p>标签: 2027中国信通院深度观察报告会, 无问芯穹（Infinigence-AI）</p>]]></description>
-      <category>2027中国信通院深度观察报告会</category>
-      <category>无问芯穹（Infinigence-AI）</category>
     </item>
   </channel>
 </rss>
