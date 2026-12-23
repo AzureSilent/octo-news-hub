@@ -4,8 +4,45 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:00:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:25:51 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[Claude能发现暗物质吗？物理学家用AI把实验成本减半]]></title>
+      <link>https://www.jiqizhixin.com/articles/c5a78b07-13bf-4644-a44c-eddf15180cf4</link>
+      <guid>c5a78b07-13bf-4644-a44c-eddf15180cf4</guid>
+      <pubDate>Wed, 23 Dec 2026 15:25:20 +0000</pubDate>
+      <description><![CDATA[<p>Claude能发现暗物质吗？物理学家用AI把实验成本减半</p><p>标签: Claude, AI for Science（AI4S）</p>]]></description>
+      <category>Claude</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代]]></title>
+      <link>https://www.jiqizhixin.com/articles/3d7eed97-226f-4596-ba83-fdea37ee799e</link>
+      <guid>3d7eed97-226f-4596-ba83-fdea37ee799e</guid>
+      <pubDate>Wed, 23 Dec 2026 15:25:21 +0000</pubDate>
+      <description><![CDATA[<p>物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代</p><p>标签: 基础模型, 物原科技</p>]]></description>
+      <category>基础模型</category>
+      <category>物原科技</category>
+    </item>
+    <item>
+      <title><![CDATA[LogicOrigin：找到权重空间编程的数学机理，0.4秒教会机器人后空翻]]></title>
+      <link>https://www.jiqizhixin.com/articles/63687880-53be-41bd-b010-8e97ca4435a7</link>
+      <guid>63687880-53be-41bd-b010-8e97ca4435a7</guid>
+      <pubDate>Wed, 23 Dec 2026 15:25:51 +0000</pubDate>
+      <description><![CDATA[<p>LogicOrigin：找到权重空间编程的数学机理，0.4秒教会机器人后空翻</p><p>标签: 模型压缩, LogicOrigin（逻辑起源）, 具身智能</p>]]></description>
+      <category>模型压缩</category>
+      <category>LogicOrigin（逻辑起源）</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[MoveBench 横评 29 款大模型，AI 教练最难的一关是个性化编课]]></title>
+      <link>https://www.jiqizhixin.com/articles/f251a524-aad9-4ce6-a6ef-af084ef8fe4a</link>
+      <guid>f251a524-aad9-4ce6-a6ef-af084ef8fe4a</guid>
+      <pubDate>Wed, 23 Dec 2026 15:25:51 +0000</pubDate>
+      <description><![CDATA[<p>MoveBench 横评 29 款大模型，AI 教练最难的一关是个性化编课</p><p>标签: 大模型, 运动健康</p>]]></description>
+      <category>大模型</category>
+      <category>运动健康</category>
+    </item>
     <item>
       <title><![CDATA[让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM]]></title>
       <link>https://www.jiqizhixin.com/articles/3f4fe671-2955-4b25-aa07-25090401624a</link>
@@ -82,42 +119,6 @@
       <category>扩散模型</category>
       <category>生成式 AI</category>
       <category>强化学习（RL）</category>
-    </item>
-    <item>
-      <title><![CDATA[刚刚，OpenAI自曝：叫停万级Agent实验，3个月内41次暂停模型输出]]></title>
-      <link>https://www.jiqizhixin.com/articles/3a7dcc37-f30c-4126-944d-193f61a7de80</link>
-      <guid>3a7dcc37-f30c-4126-944d-193f61a7de80</guid>
-      <pubDate>Wed, 23 Dec 2026 08:00:13 +0000</pubDate>
-      <description><![CDATA[<p>刚刚，OpenAI自曝：叫停万级Agent实验，3个月内41次暂停模型输出</p><p>标签: Agent, OpenAI</p>]]></description>
-      <category>Agent</category>
-      <category>OpenAI</category>
-    </item>
-    <item>
-      <title><![CDATA[中科慧思 Hyperhands 联合科研团队取得视触觉传感技术突破，筑牢灵巧手精细化作业核心底座]]></title>
-      <link>https://www.jiqizhixin.com/articles/1a5e05f6-e356-440e-a59f-43ae539fe135</link>
-      <guid>1a5e05f6-e356-440e-a59f-43ae539fe135</guid>
-      <pubDate>Wed, 23 Dec 2026 08:00:12 +0000</pubDate>
-      <description><![CDATA[<p>中科慧思 Hyperhands 联合科研团队取得视触觉传感技术突破，筑牢灵巧手精细化作业核心底座</p><p>标签: 灵巧手, 具身智能</p>]]></description>
-      <category>灵巧手</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理仿真平台]]></title>
-      <link>https://www.jiqizhixin.com/articles/0fecc2bc-7f38-472f-8fac-a4c40a83293c</link>
-      <guid>0fecc2bc-7f38-472f-8fac-a4c40a83293c</guid>
-      <pubDate>Tue, 22 Dec 2026 13:03:33 +0000</pubDate>
-      <description><![CDATA[<p>厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理仿真平台</p><p>标签: 智能体, 厘清智能</p>]]></description>
-      <category>智能体</category>
-      <category>厘清智能</category>
-    </item>
-    <item>
-      <title><![CDATA[让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合]]></title>
-      <link>https://www.jiqizhixin.com/articles/54064bbe-2e5d-455c-9290-819af86d4ac0</link>
-      <guid>54064bbe-2e5d-455c-9290-819af86d4ac0</guid>
-      <pubDate>Tue, 22 Dec 2026 13:03:33 +0000</pubDate>
-      <description><![CDATA[<p>让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合</p><p>标签: 形式化验证（Formal Verification）, 具身智能</p>]]></description>
-      <category>形式化验证（Formal Verification）</category>
-      <category>具身智能</category>
     </item>
   </channel>
 </rss>
