@@ -4,8 +4,65 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:00:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:23:36 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra]]></title>
+      <link>https://www.jiqizhixin.com/articles/5c5d8e25-2995-4a60-9e3f-7f2eacde6da2</link>
+      <guid>5c5d8e25-2995-4a60-9e3f-7f2eacde6da2</guid>
+      <pubDate>Thu, 24 Dec 2026 08:22:37 +0000</pubDate>
+      <description><![CDATA[<p>国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra</p><p>标签: 开源, 智能体, 具身智能</p>]]></description>
+      <category>开源</category>
+      <category>智能体</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[Google用多智能体与正向模拟拆分子，拓扑相似度可达0.98]]></title>
+      <link>https://www.jiqizhixin.com/articles/6c4c0e85-c908-476b-b08f-1498d3cad9f7</link>
+      <guid>6c4c0e85-c908-476b-b08f-1498d3cad9f7</guid>
+      <pubDate>Thu, 24 Dec 2026 08:22:37 +0000</pubDate>
+      <description><![CDATA[<p>Google用多智能体与正向模拟拆分子，拓扑相似度可达0.98</p><p>标签: 智能体, 谷歌, AI for Science（AI4S）</p>]]></description>
+      <category>智能体</category>
+      <category>谷歌</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[GPT-6.3看得更省，Skydive反应更快，这个开源模型两件事一起做了]]></title>
+      <link>https://www.jiqizhixin.com/articles/427db7e8-71f8-45cc-bed6-914c925b362c</link>
+      <guid>427db7e8-71f8-45cc-bed6-914c925b362c</guid>
+      <pubDate>Thu, 24 Dec 2026 08:23:06 +0000</pubDate>
+      <description><![CDATA[<p>GPT-6.3看得更省，Skydive反应更快，这个开源模型两件事一起做了</p><p>标签: 开源, 流式视频理解, 多模态大模型</p>]]></description>
+      <category>开源</category>
+      <category>流式视频理解</category>
+      <category>多模态大模型</category>
+    </item>
+    <item>
+      <title><![CDATA[跨维物理AI引擎抹平大模型性能代差，国产开源轻量模型比肩GPT-6 Astra]]></title>
+      <link>https://www.jiqizhixin.com/articles/a1be9658-a750-44b9-9a5c-640e78011ffb</link>
+      <guid>a1be9658-a750-44b9-9a5c-640e78011ffb</guid>
+      <pubDate>Thu, 24 Dec 2026 08:23:07 +0000</pubDate>
+      <description><![CDATA[<p>跨维物理AI引擎抹平大模型性能代差，国产开源轻量模型比肩GPT-6 Astra</p><p>标签: 物理 AI（Physical AI）, 具身智能</p>]]></description>
+      <category>物理 AI（Physical AI）</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[量子纠错也要「抢时间」：合肥国家实验室等提出微秒级并行解码方案]]></title>
+      <link>https://www.jiqizhixin.com/articles/f1b97219-1f61-4af0-aabd-d67f9da63ef9</link>
+      <guid>f1b97219-1f61-4af0-aabd-d67f9da63ef9</guid>
+      <pubDate>Thu, 24 Dec 2026 08:23:35 +0000</pubDate>
+      <description><![CDATA[<p>量子纠错也要「抢时间」：合肥国家实验室等提出微秒级并行解码方案</p><p>标签: AI 基础设施, 量子纠错</p>]]></description>
+      <category>AI 基础设施</category>
+      <category>量子纠错</category>
+    </item>
+    <item>
+      <title><![CDATA[让模型在太空执行任务：“云尖沐曦号”背后的国产GPU实践]]></title>
+      <link>https://www.jiqizhixin.com/articles/f2bc51c1-cba9-4cf8-a23e-e7ba5367f246</link>
+      <guid>f2bc51c1-cba9-4cf8-a23e-e7ba5367f246</guid>
+      <pubDate>Thu, 24 Dec 2026 08:23:35 +0000</pubDate>
+      <description><![CDATA[<p>让模型在太空执行任务：“云尖沐曦号”背后的国产GPU实践</p><p>标签: 商业航天, GPU</p>]]></description>
+      <category>商业航天</category>
+      <category>GPU</category>
+    </item>
     <item>
       <title><![CDATA[Claude能发现暗物质吗？物理学家用AI把实验成本减半]]></title>
       <link>https://www.jiqizhixin.com/articles/c5a78b07-13bf-4644-a44c-eddf15180cf4</link>
@@ -61,64 +118,6 @@
       <category>中联重科</category>
       <category>人形机器人</category>
       <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案]]></title>
-      <link>https://www.jiqizhixin.com/articles/f06e79d4-59de-49a6-bd89-3aaa995996dc</link>
-      <guid>f06e79d4-59de-49a6-bd89-3aaa995996dc</guid>
-      <pubDate>Wed, 23 Dec 2026 07:58:47 +0000</pubDate>
-      <description><![CDATA[<p>超越DeepInfer！生产实测吞吐提升26.2%，智子芯元开源DeepSeek × 昇腾950DT推理方案</p><p>标签: 开源, 智子芯元</p>]]></description>
-      <category>开源</category>
-      <category>智子芯元</category>
-    </item>
-    <item>
-      <title><![CDATA[中科类脑专访 | 每百万 Token 电费省三成，算电协同如何降低 AI 推理成本？]]></title>
-      <link>https://www.jiqizhixin.com/articles/05c80191-7d74-4c94-9d2a-4c2377e27c13</link>
-      <guid>05c80191-7d74-4c94-9d2a-4c2377e27c13</guid>
-      <pubDate>Wed, 23 Dec 2026 07:58:46 +0000</pubDate>
-      <description><![CDATA[<p>中科类脑专访 | 每百万 Token 电费省三成，算电协同如何降低 AI 推理成本？</p><p>标签: 推理成本, 大模型, 中科类脑</p>]]></description>
-      <category>推理成本</category>
-      <category>大模型</category>
-      <category>中科类脑</category>
-    </item>
-    <item>
-      <title><![CDATA[西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可]]></title>
-      <link>https://www.jiqizhixin.com/articles/0005eaea-84fe-415b-9ded-d0f1fe93d825</link>
-      <guid>0005eaea-84fe-415b-9ded-d0f1fe93d825</guid>
-      <pubDate>Wed, 23 Dec 2026 07:59:15 +0000</pubDate>
-      <description><![CDATA[<p>西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可</p><p>标签: 帕金森症, AI医疗, AI for Science（AI4S）</p>]]></description>
-      <category>帕金森症</category>
-      <category>AI医疗</category>
-      <category>AI for Science（AI4S）</category>
-    </item>
-    <item>
-      <title><![CDATA[4B SOTA机器人智能体（RUA）：低成本训练，27B级性能]]></title>
-      <link>https://www.jiqizhixin.com/articles/2a171f0d-6448-42b1-8646-2759faba6c5b</link>
-      <guid>2a171f0d-6448-42b1-8646-2759faba6c5b</guid>
-      <pubDate>Wed, 23 Dec 2026 07:59:14 +0000</pubDate>
-      <description><![CDATA[<p>4B SOTA机器人智能体（RUA）：低成本训练，27B级性能</p><p>标签: 智能体, 具身智能</p>]]></description>
-      <category>智能体</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[顶级模型全部失效！亿万级暗数据底座DarkChem，真实实验跑出Scaling Law]]></title>
-      <link>https://www.jiqizhixin.com/articles/0d6f5e99-4834-4a29-841d-9fa0c9190ba7</link>
-      <guid>0d6f5e99-4834-4a29-841d-9fa0c9190ba7</guid>
-      <pubDate>Wed, 23 Dec 2026 07:59:43 +0000</pubDate>
-      <description><![CDATA[<p>顶级模型全部失效！亿万级暗数据底座DarkChem，真实实验跑出Scaling Law</p><p>标签: 化学, 生物医药, 数据标注</p>]]></description>
-      <category>化学</category>
-      <category>生物医药</category>
-      <category>数据标注</category>
-    </item>
-    <item>
-      <title><![CDATA[不用教师、一步采样也能跑RL：DiffusionPOND像「胡萝卜钓竿」牵引少步扩散模型自我进化]]></title>
-      <link>https://www.jiqizhixin.com/articles/785b44f8-968a-4d8c-aa12-a625c3502f5c</link>
-      <guid>785b44f8-968a-4d8c-aa12-a625c3502f5c</guid>
-      <pubDate>Wed, 23 Dec 2026 07:59:42 +0000</pubDate>
-      <description><![CDATA[<p>不用教师、一步采样也能跑RL：DiffusionPOND像「胡萝卜钓竿」牵引少步扩散模型自我进化</p><p>标签: 扩散模型, 生成式 AI, 强化学习（RL）</p>]]></description>
-      <category>扩散模型</category>
-      <category>生成式 AI</category>
-      <category>强化学习（RL）</category>
     </item>
   </channel>
 </rss>
