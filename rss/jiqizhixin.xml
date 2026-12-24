@@ -4,8 +4,55 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:23:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:55:34 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了]]></title>
+      <link>https://www.jiqizhixin.com/articles/bee520a3-ff1d-4778-aafa-e8996f4d5c86</link>
+      <guid>bee520a3-ff1d-4778-aafa-e8996f4d5c86</guid>
+      <pubDate>Thu, 24 Dec 2026 16:54:31 +0000</pubDate>
+      <description><![CDATA[<p>DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了</p><p>标签: AI 智能体, DeepSeek</p>]]></description>
+      <category>AI 智能体</category>
+      <category>DeepSeek</category>
+    </item>
+    <item>
+      <title><![CDATA[面壁智能MiniCPM-o 5.5亮相，全双工AI迈入原生智能体时代]]></title>
+      <link>https://www.jiqizhixin.com/articles/8ac7e776-c901-493c-a979-06f1943bf2f8</link>
+      <guid>8ac7e776-c901-493c-a979-06f1943bf2f8</guid>
+      <pubDate>Thu, 24 Dec 2026 16:54:31 +0000</pubDate>
+      <description><![CDATA[<p>面壁智能MiniCPM-o 5.5亮相，全双工AI迈入原生智能体时代</p><p>标签: 智能体, 全模态大模型</p>]]></description>
+      <category>智能体</category>
+      <category>全模态大模型</category>
+    </item>
+    <item>
+      <title><![CDATA[全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界第三]]></title>
+      <link>https://www.jiqizhixin.com/articles/24668676-4a6f-4f7f-8e62-f3416ece84aa</link>
+      <guid>24668676-4a6f-4f7f-8e62-f3416ece84aa</guid>
+      <pubDate>Thu, 24 Dec 2026 16:55:00 +0000</pubDate>
+      <description><![CDATA[<p>全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界第三</p><p>标签: 密码学, AI 安全</p>]]></description>
+      <category>密码学</category>
+      <category>AI 安全</category>
+    </item>
+    <item>
+      <title><![CDATA[让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构]]></title>
+      <link>https://www.jiqizhixin.com/articles/bfe98012-a1c2-4892-b9c2-ff61ec3dd43c</link>
+      <guid>bfe98012-a1c2-4892-b9c2-ff61ec3dd43c</guid>
+      <pubDate>Thu, 24 Dec 2026 16:55:02 +0000</pubDate>
+      <description><![CDATA[<p>让大模型像手风琴一样伸缩，清华开源Loop Transformer新架构</p><p>标签: 大模型, 开源, 清华大学</p>]]></description>
+      <category>大模型</category>
+      <category>开源</category>
+      <category>清华大学</category>
+    </item>
+    <item>
+      <title><![CDATA[国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌]]></title>
+      <link>https://www.jiqizhixin.com/articles/a58ebd15-c090-4412-bc44-fbb14546a9cd</link>
+      <guid>a58ebd15-c090-4412-bc44-fbb14546a9cd</guid>
+      <pubDate>Thu, 24 Dec 2026 16:55:34 +0000</pubDate>
+      <description><![CDATA[<p>国产GPU最值得冲的大会！摩尔线程MDC将亮出「训练」与「光追」两张王牌</p><p>标签: MUSA 开发者大会（MDC 2026）, GPU, 摩尔线程</p>]]></description>
+      <category>MUSA 开发者大会（MDC 2026）</category>
+      <category>GPU</category>
+      <category>摩尔线程</category>
+    </item>
     <item>
       <title><![CDATA[国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra]]></title>
       <link>https://www.jiqizhixin.com/articles/5c5d8e25-2995-4a60-9e3f-7f2eacde6da2</link>
@@ -71,53 +118,6 @@
       <description><![CDATA[<p>Claude能发现暗物质吗？物理学家用AI把实验成本减半</p><p>标签: Claude, AI for Science（AI4S）</p>]]></description>
       <category>Claude</category>
       <category>AI for Science（AI4S）</category>
-    </item>
-    <item>
-      <title><![CDATA[物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代]]></title>
-      <link>https://www.jiqizhixin.com/articles/3d7eed97-226f-4596-ba83-fdea37ee799e</link>
-      <guid>3d7eed97-226f-4596-ba83-fdea37ee799e</guid>
-      <pubDate>Wed, 23 Dec 2026 15:25:21 +0000</pubDate>
-      <description><![CDATA[<p>物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代</p><p>标签: 基础模型, 物原科技</p>]]></description>
-      <category>基础模型</category>
-      <category>物原科技</category>
-    </item>
-    <item>
-      <title><![CDATA[LogicOrigin：找到权重空间编程的数学机理，0.4秒教会机器人后空翻]]></title>
-      <link>https://www.jiqizhixin.com/articles/63687880-53be-41bd-b010-8e97ca4435a7</link>
-      <guid>63687880-53be-41bd-b010-8e97ca4435a7</guid>
-      <pubDate>Wed, 23 Dec 2026 15:25:51 +0000</pubDate>
-      <description><![CDATA[<p>LogicOrigin：找到权重空间编程的数学机理，0.4秒教会机器人后空翻</p><p>标签: 模型压缩, LogicOrigin（逻辑起源）, 具身智能</p>]]></description>
-      <category>模型压缩</category>
-      <category>LogicOrigin（逻辑起源）</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[MoveBench 横评 29 款大模型，AI 教练最难的一关是个性化编课]]></title>
-      <link>https://www.jiqizhixin.com/articles/f251a524-aad9-4ce6-a6ef-af084ef8fe4a</link>
-      <guid>f251a524-aad9-4ce6-a6ef-af084ef8fe4a</guid>
-      <pubDate>Wed, 23 Dec 2026 15:25:51 +0000</pubDate>
-      <description><![CDATA[<p>MoveBench 横评 29 款大模型，AI 教练最难的一关是个性化编课</p><p>标签: 大模型, 运动健康</p>]]></description>
-      <category>大模型</category>
-      <category>运动健康</category>
-    </item>
-    <item>
-      <title><![CDATA[让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM]]></title>
-      <link>https://www.jiqizhixin.com/articles/3f4fe671-2955-4b25-aa07-25090401624a</link>
-      <guid>3f4fe671-2955-4b25-aa07-25090401624a</guid>
-      <pubDate>Wed, 23 Dec 2026 07:58:17 +0000</pubDate>
-      <description><![CDATA[<p>让人类经验成为灵巧手的训练教材：清华、生数科技推出DexWAM</p><p>标签: 具身智能, 灵巧手</p>]]></description>
-      <category>具身智能</category>
-      <category>灵巧手</category>
-    </item>
-    <item>
-      <title><![CDATA[当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法]]></title>
-      <link>https://www.jiqizhixin.com/articles/11ab13da-0728-4b18-8551-941aab59b50c</link>
-      <guid>11ab13da-0728-4b18-8551-941aab59b50c</guid>
-      <pubDate>Wed, 23 Dec 2026 07:58:15 +0000</pubDate>
-      <description><![CDATA[<p>当钢铁巨兽与人形机器人共享「大脑」：中联重科的物理AI解法</p><p>标签: 中联重科, 人形机器人, 具身智能</p>]]></description>
-      <category>中联重科</category>
-      <category>人形机器人</category>
-      <category>具身智能</category>
     </item>
   </channel>
 </rss>
