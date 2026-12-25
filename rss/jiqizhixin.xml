@@ -4,8 +4,45 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:15:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:36:04 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[扔掉显式3D反倒更准？仅650卡时，TAMU联合斯坦福把相机控制精准到每一帧]]></title>
+      <link>https://www.jiqizhixin.com/articles/2eb5463a-7965-464d-acfe-d438822c11a2</link>
+      <guid>2eb5463a-7965-464d-acfe-d438822c11a2</guid>
+      <pubDate>Fri, 25 Dec 2026 03:35:34 +0000</pubDate>
+      <description><![CDATA[<p>扔掉显式3D反倒更准？仅650卡时，TAMU联合斯坦福把相机控制精准到每一帧</p><p>标签: 空间智能, 三维重建, 视频生成</p>]]></description>
+      <category>空间智能</category>
+      <category>三维重建</category>
+      <category>视频生成</category>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人]]></title>
+      <link>https://www.jiqizhixin.com/articles/9862fc94-44d5-4194-8062-9faa5a02335e</link>
+      <guid>9862fc94-44d5-4194-8062-9faa5a02335e</guid>
+      <pubDate>Fri, 25 Dec 2026 03:35:34 +0000</pubDate>
+      <description><![CDATA[<p>OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人</p><p>标签: 智能体, OpenAI</p>]]></description>
+      <category>智能体</category>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title><![CDATA[AAAI 2027｜浙大提出Scene-Designer：让AI不只会建场景，还能懂设计！]]></title>
+      <link>https://www.jiqizhixin.com/articles/2962563a-67a9-45f4-89d3-60a7b908b0cf</link>
+      <guid>2962563a-67a9-45f4-89d3-60a7b908b0cf</guid>
+      <pubDate>Fri, 25 Dec 2026 03:36:04 +0000</pubDate>
+      <description><![CDATA[<p>AAAI 2027｜浙大提出Scene-Designer：让AI不只会建场景，还能懂设计！</p><p>标签: 设计智能（Design Intelligence）, 浙江大学</p>]]></description>
+      <category>设计智能（Design Intelligence）</category>
+      <category>浙江大学</category>
+    </item>
+    <item>
+      <title><![CDATA[Claude Code之父又来教大家用AI了]]></title>
+      <link>https://www.jiqizhixin.com/articles/62cd4697-7f5a-44e8-b72c-691e1eb9ec09</link>
+      <guid>62cd4697-7f5a-44e8-b72c-691e1eb9ec09</guid>
+      <pubDate>Fri, 25 Dec 2026 03:36:03 +0000</pubDate>
+      <description><![CDATA[<p>Claude Code之父又来教大家用AI了</p><p>标签: AI用法, Claude Code</p>]]></description>
+      <category>AI用法</category>
+      <category>Claude Code</category>
+    </item>
     <item>
       <title><![CDATA[DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了]]></title>
       <link>https://www.jiqizhixin.com/articles/bee520a3-ff1d-4778-aafa-e8996f4d5c86</link>
@@ -82,42 +119,6 @@
       <category>开源</category>
       <category>流式视频理解</category>
       <category>多模态大模型</category>
-    </item>
-    <item>
-      <title><![CDATA[跨维物理AI引擎抹平大模型性能代差，国产开源轻量模型比肩GPT-6 Astra]]></title>
-      <link>https://www.jiqizhixin.com/articles/a1be9658-a750-44b9-9a5c-640e78011ffb</link>
-      <guid>a1be9658-a750-44b9-9a5c-640e78011ffb</guid>
-      <pubDate>Thu, 24 Dec 2026 08:23:07 +0000</pubDate>
-      <description><![CDATA[<p>跨维物理AI引擎抹平大模型性能代差，国产开源轻量模型比肩GPT-6 Astra</p><p>标签: 物理 AI（Physical AI）, 具身智能</p>]]></description>
-      <category>物理 AI（Physical AI）</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[量子纠错也要「抢时间」：合肥国家实验室等提出微秒级并行解码方案]]></title>
-      <link>https://www.jiqizhixin.com/articles/f1b97219-1f61-4af0-aabd-d67f9da63ef9</link>
-      <guid>f1b97219-1f61-4af0-aabd-d67f9da63ef9</guid>
-      <pubDate>Thu, 24 Dec 2026 08:23:35 +0000</pubDate>
-      <description><![CDATA[<p>量子纠错也要「抢时间」：合肥国家实验室等提出微秒级并行解码方案</p><p>标签: AI 基础设施, 量子纠错</p>]]></description>
-      <category>AI 基础设施</category>
-      <category>量子纠错</category>
-    </item>
-    <item>
-      <title><![CDATA[让模型在太空执行任务：“云尖沐曦号”背后的国产GPU实践]]></title>
-      <link>https://www.jiqizhixin.com/articles/f2bc51c1-cba9-4cf8-a23e-e7ba5367f246</link>
-      <guid>f2bc51c1-cba9-4cf8-a23e-e7ba5367f246</guid>
-      <pubDate>Thu, 24 Dec 2026 08:23:35 +0000</pubDate>
-      <description><![CDATA[<p>让模型在太空执行任务：“云尖沐曦号”背后的国产GPU实践</p><p>标签: 商业航天, GPU</p>]]></description>
-      <category>商业航天</category>
-      <category>GPU</category>
-    </item>
-    <item>
-      <title><![CDATA[Claude能发现暗物质吗？物理学家用AI把实验成本减半]]></title>
-      <link>https://www.jiqizhixin.com/articles/c5a78b07-13bf-4644-a44c-eddf15180cf4</link>
-      <guid>c5a78b07-13bf-4644-a44c-eddf15180cf4</guid>
-      <pubDate>Wed, 23 Dec 2026 15:25:20 +0000</pubDate>
-      <description><![CDATA[<p>Claude能发现暗物质吗？物理学家用AI把实验成本减半</p><p>标签: Claude, AI for Science（AI4S）</p>]]></description>
-      <category>Claude</category>
-      <category>AI for Science（AI4S）</category>
     </item>
   </channel>
 </rss>
