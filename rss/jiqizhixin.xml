@@ -4,8 +4,45 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 10:43:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:02:07 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药]]></title>
+      <link>https://www.jiqizhixin.com/articles/f2751348-9d6f-4837-8888-d98a74512c59</link>
+      <guid>f2751348-9d6f-4837-8888-d98a74512c59</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<p>超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药</p><p>标签: 创新药企, AI for Science（AI4S）</p>]]></description>
+      <category>创新药企</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI翁家翌：Astra 6.3手搓AI，代码击败神经网络]]></title>
+      <link>https://www.jiqizhixin.com/articles/61c9a646-2fb0-4ce8-9ca9-033a35a01142</link>
+      <guid>61c9a646-2fb0-4ce8-9ca9-033a35a01142</guid>
+      <pubDate>Sat, 26 Dec 2026 17:01:37 +0000</pubDate>
+      <description><![CDATA[<p>OpenAI翁家翌：Astra 6.3手搓AI，代码击败神经网络</p><p>标签: 大模型, 强化学习</p>]]></description>
+      <category>大模型</category>
+      <category>强化学习</category>
+    </item>
+    <item>
+      <title><![CDATA[不走Sora老路，OpenAI让GPT-Ada直接创造世界]]></title>
+      <link>https://www.jiqizhixin.com/articles/992b891f-113c-42c6-a43c-53782f508f8d</link>
+      <guid>992b891f-113c-42c6-a43c-53782f508f8d</guid>
+      <pubDate>Sat, 26 Dec 2026 17:02:07 +0000</pubDate>
+      <description><![CDATA[<p>不走Sora老路，OpenAI让GPT-Ada直接创造世界</p><p>标签: 动画生成, 世界模型</p>]]></description>
+      <category>动画生成</category>
+      <category>世界模型</category>
+    </item>
+    <item>
+      <title><![CDATA[MirrorLife｜人和机器人住进同一栋别墅]]></title>
+      <link>https://www.jiqizhixin.com/articles/86e37069-daf6-4d4c-a9e6-43351cdefcef</link>
+      <guid>86e37069-daf6-4d4c-a9e6-43351cdefcef</guid>
+      <pubDate>Sat, 26 Dec 2026 17:02:07 +0000</pubDate>
+      <description><![CDATA[<p>MirrorLife｜人和机器人住进同一栋别墅</p><p>标签: 仿真世界, 具身智能, 世界模型</p>]]></description>
+      <category>仿真世界</category>
+      <category>具身智能</category>
+      <category>世界模型</category>
+    </item>
     <item>
       <title><![CDATA[只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指令跟随？字节跳动Seed、清华等提出VTA]]></title>
       <link>https://www.jiqizhixin.com/articles/90524e6e-dc41-4a74-8ce7-4f35ea5a32b6</link>
@@ -76,45 +113,6 @@
       <description><![CDATA[<p>从修复骨骼到制造芯片，大卫・贝克团队探索AI设计蛋白质引导矿物生长</p><p>标签: 蛋白质设计, AI for Science（AI4S）</p>]]></description>
       <category>蛋白质设计</category>
       <category>AI for Science（AI4S）</category>
-    </item>
-    <item>
-      <title><![CDATA[开源版李飞飞Atlas？清华哈工大ArgsWorld让自回归扩散世界模型告别纯视频，直接生成3DGS资产⁠]]></title>
-      <link>https://www.jiqizhixin.com/articles/151577f3-aea1-4375-a434-e95a4ac53a47</link>
-      <guid>151577f3-aea1-4375-a434-e95a4ac53a47</guid>
-      <pubDate>Fri, 25 Dec 2026 11:11:47 +0000</pubDate>
-      <description><![CDATA[<p>开源版李飞飞Atlas？清华哈工大ArgsWorld让自回归扩散世界模型告别纯视频，直接生成3DGS资产⁠</p><p>标签: 生成式 AI, 空间智能, 世界模型</p>]]></description>
-      <category>生成式 AI</category>
-      <category>空间智能</category>
-      <category>世界模型</category>
-    </item>
-    <item>
-      <title><![CDATA[AI音乐开始「精装修」了！阿里HappyShrimp 2.0实测]]></title>
-      <link>https://www.jiqizhixin.com/articles/b7649c9f-d0fa-413f-ad12-4cc30ee011da</link>
-      <guid>b7649c9f-d0fa-413f-ad12-4cc30ee011da</guid>
-      <pubDate>Fri, 25 Dec 2026 11:12:15 +0000</pubDate>
-      <description><![CDATA[<p>AI音乐开始「精装修」了！阿里HappyShrimp 2.0实测</p><p>标签: 阿里巴巴, AI音乐</p>]]></description>
-      <category>阿里巴巴</category>
-      <category>AI音乐</category>
-    </item>
-    <item>
-      <title><![CDATA[从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM]]></title>
-      <link>https://www.jiqizhixin.com/articles/be5df509-ede5-4443-be45-cd5868172ae3</link>
-      <guid>be5df509-ede5-4443-be45-cd5868172ae3</guid>
-      <pubDate>Fri, 25 Dec 2026 11:12:18 +0000</pubDate>
-      <description><![CDATA[<p>从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM</p><p>标签: 实时推理, 具身智能, 世界动作模型</p>]]></description>
-      <category>实时推理</category>
-      <category>具身智能</category>
-      <category>世界动作模型</category>
-    </item>
-    <item>
-      <title><![CDATA[腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速]]></title>
-      <link>https://www.jiqizhixin.com/articles/95b4dc0e-31d7-4a2b-97e0-30bf55b464dd</link>
-      <guid>95b4dc0e-31d7-4a2b-97e0-30bf55b464dd</guid>
-      <pubDate>Fri, 25 Dec 2026 11:12:45 +0000</pubDate>
-      <description><![CDATA[<p>腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速</p><p>标签: 大模型强化学习, MiniMax, 腾讯云</p>]]></description>
-      <category>大模型强化学习</category>
-      <category>MiniMax</category>
-      <category>腾讯云</category>
     </item>
   </channel>
 </rss>
