@@ -4,8 +4,54 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:32:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:43:23 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指令跟随？字节跳动Seed、清华等提出VTA]]></title>
+      <link>https://www.jiqizhixin.com/articles/90524e6e-dc41-4a74-8ce7-4f35ea5a32b6</link>
+      <guid>90524e6e-dc41-4a74-8ce7-4f35ea5a32b6</guid>
+      <pubDate>Sat, 26 Dec 2026 10:42:13 +0000</pubDate>
+      <description><![CDATA[<p>只用20小时机器人数据，就能完成未见任务的泛化以及细粒度的指令跟随？字节跳动Seed、清华等提出VTA</p><p>标签: 具身智能, 视频生成</p>]]></description>
+      <category>具身智能</category>
+      <category>视频生成</category>
+    </item>
+    <item>
+      <title><![CDATA[AI Agent有自己的操作系统了，连屏幕都能按需生成]]></title>
+      <link>https://www.jiqizhixin.com/articles/4a1f9bf9-18ba-4536-a932-169494441c46</link>
+      <guid>4a1f9bf9-18ba-4536-a932-169494441c46</guid>
+      <pubDate>Sat, 26 Dec 2026 10:42:53 +0000</pubDate>
+      <description><![CDATA[<p>AI Agent有自己的操作系统了，连屏幕都能按需生成</p><p>标签: 开源, AI Agent</p>]]></description>
+      <category>开源</category>
+      <category>AI Agent</category>
+    </item>
+    <item>
+      <title><![CDATA[冲进全球第一梯队的元宝搜索，到底有多能打？]]></title>
+      <link>https://www.jiqizhixin.com/articles/fe60ce17-7ce1-45fe-8943-971d557d3562</link>
+      <guid>fe60ce17-7ce1-45fe-8943-971d557d3562</guid>
+      <pubDate>Sat, 26 Dec 2026 10:42:43 +0000</pubDate>
+      <description><![CDATA[<p>冲进全球第一梯队的元宝搜索，到底有多能打？</p><p>标签: 基础设施, AI搜索范式, 元宝</p>]]></description>
+      <category>基础设施</category>
+      <category>AI搜索范式</category>
+      <category>元宝</category>
+    </item>
+    <item>
+      <title><![CDATA[AAAI 2027 Oral｜SCOT：从Token竞争重新思考大模型解码]]></title>
+      <link>https://www.jiqizhixin.com/articles/9792954d-b312-45ee-8f3e-e1bbc4633128</link>
+      <guid>9792954d-b312-45ee-8f3e-e1bbc4633128</guid>
+      <pubDate>Sat, 26 Dec 2026 10:43:17 +0000</pubDate>
+      <description><![CDATA[<p>AAAI 2027 Oral｜SCOT：从Token竞争重新思考大模型解码</p><p>标签: 大模型采样, 推理加速</p>]]></description>
+      <category>大模型采样</category>
+      <category>推理加速</category>
+    </item>
+    <item>
+      <title><![CDATA[Claude擅自删除蛋白质数据，斯坦福博士生怒了]]></title>
+      <link>https://www.jiqizhixin.com/articles/26f381bb-ad5e-4d6a-9585-27bb25fab962</link>
+      <guid>26f381bb-ad5e-4d6a-9585-27bb25fab962</guid>
+      <pubDate>Sat, 26 Dec 2026 10:43:23 +0000</pubDate>
+      <description><![CDATA[<p>Claude擅自删除蛋白质数据，斯坦福博士生怒了</p><p>标签: AI 安全, Claude</p>]]></description>
+      <category>AI 安全</category>
+      <category>Claude</category>
+    </item>
     <item>
       <title><![CDATA[少年锋芒，星光汇聚｜2026云程奖颁奖典礼暨云程After Party举行]]></title>
       <link>https://www.jiqizhixin.com/articles/121f6671-24be-4723-822f-c3abfca229d8</link>
@@ -69,52 +115,6 @@
       <category>大模型强化学习</category>
       <category>MiniMax</category>
       <category>腾讯云</category>
-    </item>
-    <item>
-      <title><![CDATA[机器人如何跟上产线变化？走进三星RX Lab China]]></title>
-      <link>https://www.jiqizhixin.com/articles/5cd03b60-6130-4ddb-99f1-9103f37818a5</link>
-      <guid>5cd03b60-6130-4ddb-99f1-9103f37818a5</guid>
-      <pubDate>Fri, 25 Dec 2026 11:12:47 +0000</pubDate>
-      <description><![CDATA[<p>机器人如何跟上产线变化？走进三星RX Lab China</p><p>标签: 强化学习, 具身智能工业机器人</p>]]></description>
-      <category>强化学习</category>
-      <category>具身智能工业机器人</category>
-    </item>
-    <item>
-      <title><![CDATA[仅用开源数据打穿具身预训练，潜界开源Versal，给Agent一双听话的「手」]]></title>
-      <link>https://www.jiqizhixin.com/articles/8084c6e5-9219-4606-915a-6253ee156aac</link>
-      <guid>8084c6e5-9219-4606-915a-6253ee156aac</guid>
-      <pubDate>Fri, 25 Dec 2026 11:13:16 +0000</pubDate>
-      <description><![CDATA[<p>仅用开源数据打穿具身预训练，潜界开源Versal，给Agent一双听话的「手」</p><p>标签: 开源大模型, 具身智能</p>]]></description>
-      <category>开源大模型</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[一根管线装下 31 条通道，合肥企业为「人造太阳」降温]]></title>
-      <link>https://www.jiqizhixin.com/articles/f7a9ee4c-f483-4508-a2ad-c4ae13c20126</link>
-      <guid>f7a9ee4c-f483-4508-a2ad-c4ae13c20126</guid>
-      <pubDate>Fri, 25 Dec 2026 11:13:17 +0000</pubDate>
-      <description><![CDATA[<p>一根管线装下 31 条通道，合肥企业为「人造太阳」降温</p><p>标签: 低温工程, 可控核聚变</p>]]></description>
-      <category>低温工程</category>
-      <category>可控核聚变</category>
-    </item>
-    <item>
-      <title><![CDATA[扔掉显式3D反倒更准？仅650卡时，TAMU联合斯坦福把相机控制精准到每一帧]]></title>
-      <link>https://www.jiqizhixin.com/articles/2eb5463a-7965-464d-acfe-d438822c11a2</link>
-      <guid>2eb5463a-7965-464d-acfe-d438822c11a2</guid>
-      <pubDate>Fri, 25 Dec 2026 03:35:34 +0000</pubDate>
-      <description><![CDATA[<p>扔掉显式3D反倒更准？仅650卡时，TAMU联合斯坦福把相机控制精准到每一帧</p><p>标签: 空间智能, 三维重建, 视频生成</p>]]></description>
-      <category>空间智能</category>
-      <category>三维重建</category>
-      <category>视频生成</category>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人]]></title>
-      <link>https://www.jiqizhixin.com/articles/9862fc94-44d5-4194-8062-9faa5a02335e</link>
-      <guid>9862fc94-44d5-4194-8062-9faa5a02335e</guid>
-      <pubDate>Fri, 25 Dec 2026 03:35:34 +0000</pubDate>
-      <description><![CDATA[<p>OpenAI智能体，自己创造了中国武侠世界，还结婚生子，有点吓人</p><p>标签: 智能体, OpenAI</p>]]></description>
-      <category>智能体</category>
-      <category>OpenAI</category>
     </item>
   </channel>
 </rss>
