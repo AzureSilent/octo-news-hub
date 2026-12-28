@@ -4,8 +4,26 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:58:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:25:37 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[零标注、零训练、零微调：TabXLLM让大语言模型直接上手预测新表格，平均性能超过部分32-shot专业模型]]></title>
+      <link>https://www.jiqizhixin.com/articles/1af86d23-ae13-4141-a6d9-a283e6c57c76</link>
+      <guid>1af86d23-ae13-4141-a6d9-a283e6c57c76</guid>
+      <pubDate>Mon, 28 Dec 2026 20:25:37 +0000</pubDate>
+      <description><![CDATA[<p>零标注、零训练、零微调：TabXLLM让大语言模型直接上手预测新表格，平均性能超过部分32-shot专业模型</p><p>标签: 强化学习, 大语言模型</p>]]></description>
+      <category>强化学习</category>
+      <category>大语言模型</category>
+    </item>
+    <item>
+      <title><![CDATA[大模型吞掉具身？先过实时作业关！中国公司开源5B模型迎战Astra]]></title>
+      <link>https://www.jiqizhixin.com/articles/8794f7d6-f658-47e1-8316-dfb2a284a470</link>
+      <guid>8794f7d6-f658-47e1-8316-dfb2a284a470</guid>
+      <pubDate>Mon, 28 Dec 2026 20:25:37 +0000</pubDate>
+      <description><![CDATA[<p>大模型吞掉具身？先过实时作业关！中国公司开源5B模型迎战Astra</p><p>标签: 原力灵机, 机械手臂</p>]]></description>
+      <category>原力灵机</category>
+      <category>机械手臂</category>
+    </item>
     <item>
       <title><![CDATA[海外媒体热议中国多尺度物理仿真平台，厘清智能白皮书引发全球关注]]></title>
       <link>https://www.jiqizhixin.com/articles/0329bc00-2abe-4bda-9291-39ab4508872f</link>
@@ -98,24 +116,6 @@
       <description><![CDATA[<p>CMU @ ICLR'27 | AI已经会做研究了，但它有研究品味吗？</p><p>标签: LLM agents, IdeaTaste</p>]]></description>
       <category>LLM agents</category>
       <category>IdeaTaste</category>
-    </item>
-    <item>
-      <title><![CDATA[突发！谷歌发出警告，禁止用Gemini破解密码系统]]></title>
-      <link>https://www.jiqizhixin.com/articles/a939f3c5-6955-4ca5-8a76-782c2b040ffe</link>
-      <guid>a939f3c5-6955-4ca5-8a76-782c2b040ffe</guid>
-      <pubDate>Mon, 28 Dec 2026 01:46:15 +0000</pubDate>
-      <description><![CDATA[<p>突发！谷歌发出警告，禁止用Gemini破解密码系统</p><p>标签: Gemini, 谷歌</p>]]></description>
-      <category>Gemini</category>
-      <category>谷歌</category>
-    </item>
-    <item>
-      <title><![CDATA[2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁]]></title>
-      <link>https://www.jiqizhixin.com/articles/71a8505d-9957-4ae5-9984-506d7fe6066a</link>
-      <guid>71a8505d-9957-4ae5-9984-506d7fe6066a</guid>
-      <pubDate>Sun, 27 Dec 2026 14:55:12 +0000</pubDate>
-      <description><![CDATA[<p>2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁</p><p>标签: 2027AI 进化峰会, 具身智能</p>]]></description>
-      <category>2027AI 进化峰会</category>
-      <category>具身智能</category>
     </item>
   </channel>
 </rss>
