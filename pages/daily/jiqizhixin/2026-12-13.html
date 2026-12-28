@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>机器之心 - 2026年12月13日 文章列表</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 1.8em;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .header p {
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+        
+        .nav-links {
+            padding: 15px 30px;
+            background: #f9fafb;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .nav-link {
+            padding: 8px 16px;
+            background: white;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #374151;
+            transition: all 0.2s ease;
+        }
+        
+        .nav-link:hover {
+            background: #f3f4f6;
+            border-color: #9ca3af;
+        }
+        
+        .prev-link {
+            margin-right: auto;
+        }
+        
+        .next-link {
+            margin-left: auto;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .article {
+            border-bottom: 1px solid #e5e7eb;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+        }
+        
+        .article:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        .article-header {
+            cursor: pointer;
+            padding: 10px 0;
+            transition: background 0.2s ease;
+        }
+        
+        .article-header:hover {
+            background: #f9fafb;
+            margin: 0 -10px;
+            padding: 10px;
+            border-radius: 6px;
+        }
+        
+        .article-title {
+            font-size: 1.2em;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        .article-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.9em;
+            color: #6b7280;
+            align-items: center;
+        }
+        
+        .article-time {
+            background: #e5e7eb;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        
+        .article-link a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .article-link a:hover {
+            text-decoration: underline;
+        }
+        
+        .article-content {
+            margin-top: 15px;
+            padding: 15px;
+            background: #f9fafb;
+            border-radius: 6px;
+            border-left: 3px solid #667eea;
+        }
+        
+        .article-summary {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .article-full {
+            color: #374151;
+        }
+        
+        .article-full img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        
+        .article-full p {
+            margin-bottom: 10px;
+        }
+        
+        .no-articles {
+            text-align: center;
+            padding: 60px 20px;
+            color: #6b7280;
+        }
+        
+        .footer {
+            background: #f9fafb;
+            padding: 20px;
+            text-align: center;
+            color: #6b7280;
+            border-top: 1px solid #e5e7eb;
+            font-size: 0.9em;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+            
+            .header {
+                padding: 20px;
+            }
+            
+            .article-title {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+    <script>
+        function toggleArticle(id) {
+            var content = document.getElementById('content-' + id);
+            if (content.style.display === 'none') {
+                content.style.display = 'block';
+            } else {
+                content.style.display = 'none';
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>机器之心 - 2026年12月13日 文章列表</h1>
+            <p>专业的人工智能媒体和服务平台</p>
+        </div>
+        
+        <div class="nav-links">
+        <a href="2026-12-12.html" class="nav-link prev-link">← 2026-12-12</a>
+        <a href="2026-12-14.html" class="nav-link next-link">2026-12-14 →</a>
+      </div>
+
+        
+        <div class="content">
+            
+    <article class="article" id="article-0">
+      <div class="article-header" onclick="toggleArticle(0)">
+        <h2 class="article-title">18. 刚刚，OpenAI连发12篇数学论文！82页挑战abc猜想，黎曼猜想再迎新证明</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 17:20</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/3c60f99b-d075-4054-9cb8-9c0b24694a95" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-0" style="display: none;">
+        <p>刚刚，OpenAI连发12篇数学论文！82页挑战abc猜想，黎曼猜想再迎新证明</p><p>标签: OpenAI, AI for Science（AI4S）</p>
+      </div>
+    </article>
+    <article class="article" id="article-1">
+      <div class="article-header" onclick="toggleArticle(1)">
+        <h2 class="article-title">17. 迈向机器意识：多模态AI中，也有一个「类意识全局工作空间」？</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 17:20</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/e1a6b381-1abd-4406-928e-165546dd076b" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-1" style="display: none;">
+        <p>迈向机器意识：多模态AI中，也有一个「类意识全局工作空间」？</p><p>标签: 认知科学, 大模型</p>
+      </div>
+    </article>
+    <article class="article" id="article-2">
+      <div class="article-header" onclick="toggleArticle(2)">
+        <h2 class="article-title">16. OpenAI震撼首发！AI开始创造人类读不懂的数学理论了</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 17:20</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/e45ebf0d-9eeb-4f00-aed8-3e8aa020ecd2" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-2" style="display: none;">
+        <p>OpenAI震撼首发！AI开始创造人类读不懂的数学理论了</p><p>标签: Anthropic, OpenAI</p>
+      </div>
+    </article>
+    <article class="article" id="article-3">
+      <div class="article-header" onclick="toggleArticle(3)">
+        <h2 class="article-title">15. AI已在机器学习前沿做出专家认可的新发现！伯克利全面检验：几乎全面超越人类最佳方法</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 17:20</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/cb6d46f0-fef3-45d8-ae8c-18afa5c9124b" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-3" style="display: none;">
+        <p>AI已在机器学习前沿做出专家认可的新发现！伯克利全面检验：几乎全面超越人类最佳方法</p><p>标签: 大模型, AI 科研</p>
+      </div>
+    </article>
+    <article class="article" id="article-4">
+      <div class="article-header" onclick="toggleArticle(4)">
+        <h2 class="article-title">14. 机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 17:20</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/1357d64f-691f-40a9-9ab3-65106b076ca3" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-4" style="display: none;">
+        <p>机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力</p><p>标签: 智能体, 具身智能</p>
+      </div>
+    </article>
+    <article class="article" id="article-5">
+      <div class="article-header" onclick="toggleArticle(5)">
+        <h2 class="article-title">13. 显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 17:20</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/cb9bc4b1-479a-4c96-9b9e-d4add6c3de15" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-5" style="display: none;">
+        <p>显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash</p><p>标签: DeepSeek V4.1 Flash, SSD</p>
+      </div>
+    </article>
+    <article class="article" id="article-6">
+      <div class="article-header" onclick="toggleArticle(6)">
+        <h2 class="article-title">12. 刚刚，OpenAI发布GPT-6.3 Astra！首次原生理解音视频</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:11</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/2a889b07-ea9f-44af-84be-93c6a7e8007c" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-6" style="display: none;">
+        <p>刚刚，OpenAI发布GPT-6.3 Astra！首次原生理解音视频</p><p>标签: 多模态, GPT6.3Astra, OpenAI</p>
+      </div>
+    </article>
+    <article class="article" id="article-7">
+      <div class="article-header" onclick="toggleArticle(7)">
+        <h2 class="article-title">11. 实时视觉交互路在何方？智源、北大联合发布首个基于扩散语言的流式视频理解模型StreamDLM</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:11</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/0a1e2ef8-87b0-4267-954c-2cf3f21538ab" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-7" style="display: none;">
+        <p>实时视觉交互路在何方？智源、北大联合发布首个基于扩散语言的流式视频理解模型StreamDLM</p><p>标签: 具身智能, 流式视频理解</p>
+      </div>
+    </article>
+    <article class="article" id="article-8">
+      <div class="article-header" onclick="toggleArticle(8)">
+        <h2 class="article-title">10. OpenAI设立首家中国子公司</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:10</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/e7257796-bb18-47e7-91f8-267a0210d74b" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-8" style="display: none;">
+        <p>OpenAI设立首家中国子公司</p><p>标签: AI 硬件, OpenAI</p>
+      </div>
+    </article>
+    <article class="article" id="article-9">
+      <div class="article-header" onclick="toggleArticle(9)">
+        <h2 class="article-title">9. AI不只会写游戏，还能自己玩、自己升级！Video Generation+Agent让游戏持续进化</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:10</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/07bb0bce-fc94-4fc3-b6a7-e33e3c8a33c2" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-9" style="display: none;">
+        <p>AI不只会写游戏，还能自己玩、自己升级！Video Generation+Agent让游戏持续进化</p><p>标签: AI 编程, 视频生成</p>
+      </div>
+    </article>
+    <article class="article" id="article-10">
+      <div class="article-header" onclick="toggleArticle(10)">
+        <h2 class="article-title">8. 速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:10</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/30ab4743-e6b9-46a9-95ba-e59769ec3431" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-10" style="display: none;">
+        <p>速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式</p><p>标签: 北大, 具身智能</p>
+      </div>
+    </article>
+    <article class="article" id="article-11">
+      <div class="article-header" onclick="toggleArticle(11)">
+        <h2 class="article-title">7. 正面硬刚Runway！中国团队拿下SIGGRAPH Asia大奖，首度公开「单卡实时世界模型」底层秘密</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:10</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/67293ed7-c879-4064-bc4b-da7f9bf25ce9" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-11" style="display: none;">
+        <p>正面硬刚Runway！中国团队拿下SIGGRAPH Asia大奖，首度公开「单卡实时世界模型」底层秘密</p><p>标签: AI视频生成, AIGC</p>
+      </div>
+    </article>
+    <article class="article" id="article-12">
+      <div class="article-header" onclick="toggleArticle(12)">
+        <h2 class="article-title">6. 不建图谱、不用向量库，9B开源模型写代码读懂一周长视频</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:09</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/15cac22d-7032-4409-a4d9-afe39b095cbe" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-12" style="display: none;">
+        <p>不建图谱、不用向量库，9B开源模型写代码读懂一周长视频</p><p>标签: PMM, 开源</p>
+      </div>
+    </article>
+    <article class="article" id="article-13">
+      <div class="article-header" onclick="toggleArticle(13)">
+        <h2 class="article-title">5. ATEC2026真机决赛在港启动，蚂蚁集团董事长井贤栋出席开幕礼并致辞</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:09</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/f15790b4-4f01-42ed-811d-1a02fee548c0" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-13" style="display: none;">
+        <p>ATEC2026真机决赛在港启动，蚂蚁集团董事长井贤栋出席开幕礼并致辞</p><p>标签: 蚂蚁集团, ATEC2026</p>
+      </div>
+    </article>
+    <article class="article" id="article-14">
+      <div class="article-header" onclick="toggleArticle(14)">
+        <h2 class="article-title">4. MolReJev：如何让决策模型利用实验示例做分子预测？</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:09</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/1304c576-4fe3-4816-b0c3-dc8611c79126" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-14" style="display: none;">
+        <p>MolReJev：如何让决策模型利用实验示例做分子预测？</p><p>标签: AI 制药, AI for Science（AI4S）</p>
+      </div>
+    </article>
+    <article class="article" id="article-15">
+      <div class="article-header" onclick="toggleArticle(15)">
+        <h2 class="article-title">3. 00后学生团队携自研大模型上牌桌：一场AI人才培育的先锋实践</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:09</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/3651cf7c-9e26-4797-ac87-77c13c6a4073" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-15" style="display: none;">
+        <p>00后学生团队携自研大模型上牌桌：一场AI人才培育的先锋实践</p><p>标签: Artificial Analysis, 上海创智学院</p>
+      </div>
+    </article>
+    <article class="article" id="article-16">
+      <div class="article-header" onclick="toggleArticle(16)">
+        <h2 class="article-title">2. AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:08</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/53629e62-ae9d-47d6-a89b-43e21dd4e2ef" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-16" style="display: none;">
+        <p>AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招</p><p>标签: 学术体检, Nature</p>
+      </div>
+    </article>
+    <article class="article" id="article-17">
+      <div class="article-header" onclick="toggleArticle(17)">
+        <h2 class="article-title">1. 北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球</h2>
+        <div class="article-meta">
+          <span class="article-time">12-13 05:08</span>
+          <span class="article-link">
+            <a href="https://www.jiqizhixin.com/articles/44c68296-22b4-4228-a596-0096f4cd22f2" target="_blank" onclick="event.stopPropagation()">原文链接</a>
+          </span>
+        </div>
+      </div>
+      <div class="article-content" id="content-17" style="display: none;">
+        <p>北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球</p><p>标签: 北大, 人形机器人, 具身智能</p>
+      </div>
+    </article>
+        </div>
+        
+        <div class="footer">
+            <p>生成时间: 2026-12-14 21:08:01</p>
+        </div>
+    </div>
+</body>
+</html>
