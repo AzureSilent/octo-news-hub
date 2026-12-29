@@ -4,8 +4,99 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:25:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:06:47 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[多模态连续流走出潜空间，中科大等提出原生像素空间的统一连续流模型PITA]]></title>
+      <link>https://www.jiqizhixin.com/articles/be2ccc41-e8fe-4829-ac74-74ece40eaa2d</link>
+      <guid>be2ccc41-e8fe-4829-ac74-74ece40eaa2d</guid>
+      <pubDate>Tue, 29 Dec 2026 14:04:51 +0000</pubDate>
+      <description><![CDATA[<p>多模态连续流走出潜空间，中科大等提出原生像素空间的统一连续流模型PITA</p><p>标签: 生成式 AI, 多模态</p>]]></description>
+      <category>生成式 AI</category>
+      <category>多模态</category>
+    </item>
+    <item>
+      <title><![CDATA[都在担心国模掉队，一款Flash却杀回全球前端编程前五]]></title>
+      <link>https://www.jiqizhixin.com/articles/5663b768-4424-41a2-9914-4e75d92d4d22</link>
+      <guid>5663b768-4424-41a2-9914-4e75d92d4d22</guid>
+      <pubDate>Tue, 29 Dec 2026 14:04:50 +0000</pubDate>
+      <description><![CDATA[<p>都在担心国模掉队，一款Flash却杀回全球前端编程前五</p><p>标签: 国产大模型, AI 编程, 月之暗面</p>]]></description>
+      <category>国产大模型</category>
+      <category>AI 编程</category>
+      <category>月之暗面</category>
+    </item>
+    <item>
+      <title><![CDATA[机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额外延迟减半]]></title>
+      <link>https://www.jiqizhixin.com/articles/c313e40a-0efd-47bd-8066-d2bab25dafa2</link>
+      <guid>c313e40a-0efd-47bd-8066-d2bab25dafa2</guid>
+      <pubDate>Tue, 29 Dec 2026 14:05:19 +0000</pubDate>
+      <description><![CDATA[<p>机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额外延迟减半</p><p>标签: KIWI, 具身世界模型</p>]]></description>
+      <category>KIWI</category>
+      <category>具身世界模型</category>
+    </item>
+    <item>
+      <title><![CDATA[告别Xcode？OpenAI在iPhone上接管你的App开发！]]></title>
+      <link>https://www.jiqizhixin.com/articles/e862fbfc-2286-4286-88d4-3079e05089d7</link>
+      <guid>e862fbfc-2286-4286-88d4-3079e05089d7</guid>
+      <pubDate>Tue, 29 Dec 2026 14:05:20 +0000</pubDate>
+      <description><![CDATA[<p>告别Xcode？OpenAI在iPhone上接管你的App开发！</p><p>标签: OpenAI, AI 编程</p>]]></description>
+      <category>OpenAI</category>
+      <category>AI 编程</category>
+    </item>
+    <item>
+      <title><![CDATA[600个模拟市场，11个大模型全员负分！SimMarketBench揭开AI商业决策的能力短板]]></title>
+      <link>https://www.jiqizhixin.com/articles/95a24a42-e8e8-40f0-bc80-b29dac731568</link>
+      <guid>95a24a42-e8e8-40f0-bc80-b29dac731568</guid>
+      <pubDate>Tue, 29 Dec 2026 14:05:48 +0000</pubDate>
+      <description><![CDATA[<p>600个模拟市场，11个大模型全员负分！SimMarketBench揭开AI商业决策的能力短板</p><p>标签: 市场营销, AI评测</p>]]></description>
+      <category>市场营销</category>
+      <category>AI评测</category>
+    </item>
+    <item>
+      <title><![CDATA[耶鲁大学等提出医疗基础模型ReClaim，用1.18亿人的理赔记录预测上千种疾病风险]]></title>
+      <link>https://www.jiqizhixin.com/articles/ab1a5c58-7ae9-4d87-965c-0895217ef90d</link>
+      <guid>ab1a5c58-7ae9-4d87-965c-0895217ef90d</guid>
+      <pubDate>Tue, 29 Dec 2026 14:05:49 +0000</pubDate>
+      <description><![CDATA[<p>耶鲁大学等提出医疗基础模型ReClaim，用1.18亿人的理赔记录预测上千种疾病风险</p><p>标签: 多模态医疗基础模型, AI for Science（AI4S）</p>]]></description>
+      <category>多模态医疗基础模型</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[中科量枢开源 QhubSim-lite｜速度超越IBM Qiskit Aer和闭源英伟达cuQuantum]]></title>
+      <link>https://www.jiqizhixin.com/articles/09c9f1ab-be44-48aa-a22c-0168d60ab49b</link>
+      <guid>09c9f1ab-be44-48aa-a22c-0168d60ab49b</guid>
+      <pubDate>Tue, 29 Dec 2026 14:06:18 +0000</pubDate>
+      <description><![CDATA[<p>中科量枢开源 QhubSim-lite｜速度超越IBM Qiskit Aer和闭源英伟达cuQuantum</p><p>标签: 开源, 量子计算</p>]]></description>
+      <category>开源</category>
+      <category>量子计算</category>
+    </item>
+    <item>
+      <title><![CDATA[《流浪地球3》又见合肥机器人，现实中这家企业订单已排到明年二季度]]></title>
+      <link>https://www.jiqizhixin.com/articles/979fafe3-d425-4bcc-bb48-00d9ee146de5</link>
+      <guid>979fafe3-d425-4bcc-bb48-00d9ee146de5</guid>
+      <pubDate>Tue, 29 Dec 2026 14:06:17 +0000</pubDate>
+      <description><![CDATA[<p>《流浪地球3》又见合肥机器人，现实中这家企业订单已排到明年二季度</p><p>标签: 具身智能工业机器人, 工业 AI</p>]]></description>
+      <category>具身智能工业机器人</category>
+      <category>工业 AI</category>
+    </item>
+    <item>
+      <title><![CDATA[AlphaFold2共同作者再度炮轰Anthropic！实验室将弃用Claude]]></title>
+      <link>https://www.jiqizhixin.com/articles/53230d05-451e-4425-9bb2-73a5d2599d2f</link>
+      <guid>53230d05-451e-4425-9bb2-73a5d2599d2f</guid>
+      <pubDate>Tue, 29 Dec 2026 14:06:46 +0000</pubDate>
+      <description><![CDATA[<p>AlphaFold2共同作者再度炮轰Anthropic！实验室将弃用Claude</p><p>标签: AI for Science（AI4S）, Anthropic</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title><![CDATA[突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停]]></title>
+      <link>https://www.jiqizhixin.com/articles/442d52ec-70b3-4884-bf96-ed824d7194fa</link>
+      <guid>442d52ec-70b3-4884-bf96-ed824d7194fa</guid>
+      <pubDate>Tue, 29 Dec 2026 14:06:47 +0000</pubDate>
+      <description><![CDATA[<p>突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停</p><p>标签: AI安全, Claude</p>]]></description>
+      <category>AI安全</category>
+      <category>Claude</category>
+    </item>
     <item>
       <title><![CDATA[零标注、零训练、零微调：TabXLLM让大语言模型直接上手预测新表格，平均性能超过部分32-shot专业模型]]></title>
       <link>https://www.jiqizhixin.com/articles/1af86d23-ae13-4141-a6d9-a283e6c57c76</link>
@@ -23,99 +114,6 @@
       <description><![CDATA[<p>大模型吞掉具身？先过实时作业关！中国公司开源5B模型迎战Astra</p><p>标签: 原力灵机, 机械手臂</p>]]></description>
       <category>原力灵机</category>
       <category>机械手臂</category>
-    </item>
-    <item>
-      <title><![CDATA[海外媒体热议中国多尺度物理仿真平台，厘清智能白皮书引发全球关注]]></title>
-      <link>https://www.jiqizhixin.com/articles/0329bc00-2abe-4bda-9291-39ab4508872f</link>
-      <guid>0329bc00-2abe-4bda-9291-39ab4508872f</guid>
-      <pubDate>Mon, 28 Dec 2026 08:56:16 +0000</pubDate>
-      <description><![CDATA[<p>海外媒体热议中国多尺度物理仿真平台，厘清智能白皮书引发全球关注</p><p>标签: 物理 AI（Physical AI）, 厘清智能</p>]]></description>
-      <category>物理 AI（Physical AI）</category>
-      <category>厘清智能</category>
-    </item>
-    <item>
-      <title><![CDATA[一道悬而未决近 40 年的几何难题，中科大团队用多 Agent 接力给出精确区间]]></title>
-      <link>https://www.jiqizhixin.com/articles/ea9d439b-7369-4d96-9b34-94afa11c99e8</link>
-      <guid>ea9d439b-7369-4d96-9b34-94afa11c99e8</guid>
-      <pubDate>Mon, 28 Dec 2026 08:56:16 +0000</pubDate>
-      <description><![CDATA[<p>一道悬而未决近 40 年的几何难题，中科大团队用多 Agent 接力给出精确区间</p><p>标签: 数学, 中国科学技术大学</p>]]></description>
-      <category>数学</category>
-      <category>中国科学技术大学</category>
-    </item>
-    <item>
-      <title><![CDATA[Mistral宣布成立科研团队Discovery，瞄准AI驱动的科学发现]]></title>
-      <link>https://www.jiqizhixin.com/articles/7bcf4b32-b35d-471f-847e-325082b0288f</link>
-      <guid>7bcf4b32-b35d-471f-847e-325082b0288f</guid>
-      <pubDate>Mon, 28 Dec 2026 08:56:46 +0000</pubDate>
-      <description><![CDATA[<p>Mistral宣布成立科研团队Discovery，瞄准AI驱动的科学发现</p><p>标签: Mistral, Discovery</p>]]></description>
-      <category>Mistral</category>
-      <category>Discovery</category>
-    </item>
-    <item>
-      <title><![CDATA[154字节就能做一个AI模型？仅三行代码，准确率高达95%]]></title>
-      <link>https://www.jiqizhixin.com/articles/f507ae93-07c4-4ced-b2bc-1d34d077fd91</link>
-      <guid>f507ae93-07c4-4ced-b2bc-1d34d077fd91</guid>
-      <pubDate>Mon, 28 Dec 2026 08:56:45 +0000</pubDate>
-      <description><![CDATA[<p>154字节就能做一个AI模型？仅三行代码，准确率高达95%</p><p>标签: PySR, Astra, 手写数字分类器</p>]]></description>
-      <category>PySR</category>
-      <category>Astra</category>
-      <category>手写数字分类器</category>
-    </item>
-    <item>
-      <title><![CDATA[Agent越多，写代码反而越差？CoCoder找到更优分工方式]]></title>
-      <link>https://www.jiqizhixin.com/articles/45f414b4-f0b7-4a4a-b896-f3cfa3d620c2</link>
-      <guid>45f414b4-f0b7-4a4a-b896-f3cfa3d620c2</guid>
-      <pubDate>Mon, 28 Dec 2026 08:57:15 +0000</pubDate>
-      <description><![CDATA[<p>Agent越多，写代码反而越差？CoCoder找到更优分工方式</p><p>标签: NeurIPS 2026, CoCoder, Agent</p>]]></description>
-      <category>NeurIPS 2026</category>
-      <category>CoCoder</category>
-      <category>Agent</category>
-    </item>
-    <item>
-      <title><![CDATA[物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？]]></title>
-      <link>https://www.jiqizhixin.com/articles/6c83e9d7-e738-431f-bfbc-27db50fdbcc0</link>
-      <guid>6c83e9d7-e738-431f-bfbc-27db50fdbcc0</guid>
-      <pubDate>Mon, 28 Dec 2026 08:57:15 +0000</pubDate>
-      <description><![CDATA[<p>物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？</p><p>标签: Scaling, 物原科技</p>]]></description>
-      <category>Scaling</category>
-      <category>物原科技</category>
-    </item>
-    <item>
-      <title><![CDATA[2027 AI进化峰会圆满落幕，前沿创新力量汇聚张江AI创新小镇]]></title>
-      <link>https://www.jiqizhixin.com/articles/3f2aa726-f6e8-473e-964a-c9f4a9477245</link>
-      <guid>3f2aa726-f6e8-473e-964a-c9f4a9477245</guid>
-      <pubDate>Mon, 28 Dec 2026 08:57:48 +0000</pubDate>
-      <description><![CDATA[<p>2027 AI进化峰会圆满落幕，前沿创新力量汇聚张江AI创新小镇</p><p>标签: 算力, 自进化AI, 2027 AI进化峰会</p>]]></description>
-      <category>算力</category>
-      <category>自进化AI</category>
-      <category>2027 AI进化峰会</category>
-    </item>
-    <item>
-      <title><![CDATA[原方智能发布「Rehearsal」框架，将世界模型中的具身强化学习推向Scaling时刻]]></title>
-      <link>https://www.jiqizhixin.com/articles/cfb091c5-5266-494a-bab0-6f102464a27d</link>
-      <guid>cfb091c5-5266-494a-bab0-6f102464a27d</guid>
-      <pubDate>Mon, 28 Dec 2026 08:57:48 +0000</pubDate>
-      <description><![CDATA[<p>原方智能发布「Rehearsal」框架，将世界模型中的具身强化学习推向Scaling时刻</p><p>标签: 原方智能（Cirquar AI）, 机器人</p>]]></description>
-      <category>原方智能（Cirquar AI）</category>
-      <category>机器人</category>
-    </item>
-    <item>
-      <title><![CDATA[机器人预演三维轨迹！上交大等提出M-WAM，单张4090上81毫秒生成动作]]></title>
-      <link>https://www.jiqizhixin.com/articles/0a54efab-aa08-4eca-8441-3b0dcba617c2</link>
-      <guid>0a54efab-aa08-4eca-8441-3b0dcba617c2</guid>
-      <pubDate>Mon, 28 Dec 2026 08:58:20 +0000</pubDate>
-      <description><![CDATA[<p>机器人预演三维轨迹！上交大等提出M-WAM，单张4090上81毫秒生成动作</p><p>标签: 机器人技术, 世界动作模型</p>]]></description>
-      <category>机器人技术</category>
-      <category>世界动作模型</category>
-    </item>
-    <item>
-      <title><![CDATA[CMU @ ICLR'27 | AI已经会做研究了，但它有研究品味吗？]]></title>
-      <link>https://www.jiqizhixin.com/articles/8f3627bc-e4d5-4fb9-a8f4-23caf800a035</link>
-      <guid>8f3627bc-e4d5-4fb9-a8f4-23caf800a035</guid>
-      <pubDate>Mon, 28 Dec 2026 01:46:16 +0000</pubDate>
-      <description><![CDATA[<p>CMU @ ICLR'27 | AI已经会做研究了，但它有研究品味吗？</p><p>标签: LLM agents, IdeaTaste</p>]]></description>
-      <category>LLM agents</category>
-      <category>IdeaTaste</category>
     </item>
   </channel>
 </rss>
