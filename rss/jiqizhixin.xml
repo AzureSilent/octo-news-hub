@@ -4,8 +4,27 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:06:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:57:51 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[365字节代码！OpenAI翁家翌用6.3 Astra搞定机器人转笔]]></title>
+      <link>https://www.jiqizhixin.com/articles/049bb1cd-9277-4b8c-8e9f-af42d7ecd935</link>
+      <guid>049bb1cd-9277-4b8c-8e9f-af42d7ecd935</guid>
+      <pubDate>Tue, 29 Dec 2026 21:57:51 +0000</pubDate>
+      <description><![CDATA[<p>365字节代码！OpenAI翁家翌用6.3 Astra搞定机器人转笔</p><p>标签: OpenAI, 转笔, 具身智能</p>]]></description>
+      <category>OpenAI</category>
+      <category>转笔</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[灵光事务托管量突破 1000 万，个人AI助理从对话走向持续服务]]></title>
+      <link>https://www.jiqizhixin.com/articles/3c566c7f-f524-4353-b8ae-98ef252556c5</link>
+      <guid>3c566c7f-f524-4353-b8ae-98ef252556c5</guid>
+      <pubDate>Tue, 29 Dec 2026 21:57:50 +0000</pubDate>
+      <description><![CDATA[<p>灵光事务托管量突破 1000 万，个人AI助理从对话走向持续服务</p><p>标签: 灵光2.0, 蚂蚁集团</p>]]></description>
+      <category>灵光2.0</category>
+      <category>蚂蚁集团</category>
+    </item>
     <item>
       <title><![CDATA[多模态连续流走出潜空间，中科大等提出原生像素空间的统一连续流模型PITA]]></title>
       <link>https://www.jiqizhixin.com/articles/be2ccc41-e8fe-4829-ac74-74ece40eaa2d</link>
@@ -96,24 +115,6 @@
       <description><![CDATA[<p>突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停</p><p>标签: AI安全, Claude</p>]]></description>
       <category>AI安全</category>
       <category>Claude</category>
-    </item>
-    <item>
-      <title><![CDATA[零标注、零训练、零微调：TabXLLM让大语言模型直接上手预测新表格，平均性能超过部分32-shot专业模型]]></title>
-      <link>https://www.jiqizhixin.com/articles/1af86d23-ae13-4141-a6d9-a283e6c57c76</link>
-      <guid>1af86d23-ae13-4141-a6d9-a283e6c57c76</guid>
-      <pubDate>Mon, 28 Dec 2026 20:25:37 +0000</pubDate>
-      <description><![CDATA[<p>零标注、零训练、零微调：TabXLLM让大语言模型直接上手预测新表格，平均性能超过部分32-shot专业模型</p><p>标签: 强化学习, 大语言模型</p>]]></description>
-      <category>强化学习</category>
-      <category>大语言模型</category>
-    </item>
-    <item>
-      <title><![CDATA[大模型吞掉具身？先过实时作业关！中国公司开源5B模型迎战Astra]]></title>
-      <link>https://www.jiqizhixin.com/articles/8794f7d6-f658-47e1-8316-dfb2a284a470</link>
-      <guid>8794f7d6-f658-47e1-8316-dfb2a284a470</guid>
-      <pubDate>Mon, 28 Dec 2026 20:25:37 +0000</pubDate>
-      <description><![CDATA[<p>大模型吞掉具身？先过实时作业关！中国公司开源5B模型迎战Astra</p><p>标签: 原力灵机, 机械手臂</p>]]></description>
-      <category>原力灵机</category>
-      <category>机械手臂</category>
     </item>
   </channel>
 </rss>
