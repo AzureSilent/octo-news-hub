@@ -4,8 +4,109 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:20:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:25:56 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[月之暗面入局AI4S：Kimi上线生命科学套件，启用20个科研Skills]]></title>
+      <link>https://www.jiqizhixin.com/articles/e194aaed-0f94-49d8-ba64-c4e7fc9b7850</link>
+      <guid>e194aaed-0f94-49d8-ba64-c4e7fc9b7850</guid>
+      <pubDate>Wed, 30 Dec 2026 11:23:33 +0000</pubDate>
+      <description><![CDATA[<p>月之暗面入局AI4S：Kimi上线生命科学套件，启用20个科研Skills</p><p>标签: AI for Science（AI4S）, 月之暗面</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>月之暗面</category>
+    </item>
+    <item>
+      <title><![CDATA[小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型]]></title>
+      <link>https://www.jiqizhixin.com/articles/58600011-aae7-46ee-aa5c-7beccf46580b</link>
+      <guid>58600011-aae7-46ee-aa5c-7beccf46580b</guid>
+      <pubDate>Wed, 30 Dec 2026 11:23:33 +0000</pubDate>
+      <description><![CDATA[<p>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</p><p>标签: 机器人, 具身智能, 小米</p>]]></description>
+      <category>机器人</category>
+      <category>具身智能</category>
+      <category>小米</category>
+    </item>
+    <item>
+      <title><![CDATA[向实·智行致远——「AI中国」机器之心2026年度榜单正式揭晓]]></title>
+      <link>https://www.jiqizhixin.com/articles/081937b0-fe57-4368-a70f-7c0f7063a3cb</link>
+      <guid>081937b0-fe57-4368-a70f-7c0f7063a3cb</guid>
+      <pubDate>Wed, 30 Dec 2026 11:24:01 +0000</pubDate>
+      <description><![CDATA[<p>向实·智行致远——「AI中国」机器之心2026年度榜单正式揭晓</p><p>标签: 「AI中国」机器之心2026年度榜单</p>]]></description>
+      <category>「AI中国」机器之心2026年度榜单</category>
+    </item>
+    <item>
+      <title><![CDATA[Antaeus用实验数据学习蛋白质模拟，超越并反向修正训练力场]]></title>
+      <link>https://www.jiqizhixin.com/articles/678bec6c-41e9-48e3-b5ba-59f96e63f5a8</link>
+      <guid>678bec6c-41e9-48e3-b5ba-59f96e63f5a8</guid>
+      <pubDate>Wed, 30 Dec 2026 11:24:01 +0000</pubDate>
+      <description><![CDATA[<p>Antaeus用实验数据学习蛋白质模拟，超越并反向修正训练力场</p><p>标签: 蛋白质, AI for Science（AI4S）</p>]]></description>
+      <category>蛋白质</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍]]></title>
+      <link>https://www.jiqizhixin.com/articles/76679356-9a72-4a0c-baf6-83ff43009142</link>
+      <guid>76679356-9a72-4a0c-baf6-83ff43009142</guid>
+      <pubDate>Wed, 30 Dec 2026 11:24:29 +0000</pubDate>
+      <description><![CDATA[<p>3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍</p><p>标签: 3D 重建, 具身智能</p>]]></description>
+      <category>3D 重建</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区]]></title>
+      <link>https://www.jiqizhixin.com/articles/f49711a6-b7e4-4144-befe-5e105d46f358</link>
+      <guid>f49711a6-b7e4-4144-befe-5e105d46f358</guid>
+      <pubDate>Wed, 30 Dec 2026 11:24:30 +0000</pubDate>
+      <description><![CDATA[<p>「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区</p><p>标签: Anthropic, AI 安全</p>]]></description>
+      <category>Anthropic</category>
+      <category>AI 安全</category>
+    </item>
+    <item>
+      <title><![CDATA[MAGI-2正式开源，全球开发者有了新的前沿视频模型]]></title>
+      <link>https://www.jiqizhixin.com/articles/eae4347d-349b-4b6a-89ed-49466307055b</link>
+      <guid>eae4347d-349b-4b6a-89ed-49466307055b</guid>
+      <pubDate>Wed, 30 Dec 2026 11:24:57 +0000</pubDate>
+      <description><![CDATA[<p>MAGI-2正式开源，全球开发者有了新的前沿视频模型</p><p>标签: 开源, 视频生成</p>]]></description>
+      <category>开源</category>
+      <category>视频生成</category>
+    </item>
+    <item>
+      <title><![CDATA[B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐]]></title>
+      <link>https://www.jiqizhixin.com/articles/2eeb7245-8078-47dd-b8d5-032b5bad8d6a</link>
+      <guid>2eeb7245-8078-47dd-b8d5-032b5bad8d6a</guid>
+      <pubDate>Wed, 30 Dec 2026 11:24:59 +0000</pubDate>
+      <description><![CDATA[<p>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</p><p>标签: B站, AI无限竞技场</p>]]></description>
+      <category>B站</category>
+      <category>AI无限竞技场</category>
+    </item>
+    <item>
+      <title><![CDATA[一家登上《柳叶刀》的 CAR-NK 企业，获得三家合肥基金投资]]></title>
+      <link>https://www.jiqizhixin.com/articles/e65ebba1-9fcf-43a7-86ee-2ef8055d92c7</link>
+      <guid>e65ebba1-9fcf-43a7-86ee-2ef8055d92c7</guid>
+      <pubDate>Wed, 30 Dec 2026 11:25:31 +0000</pubDate>
+      <description><![CDATA[<p>一家登上《柳叶刀》的 CAR-NK 企业，获得三家合肥基金投资</p><p>标签: 创新药企, 生物医药</p>]]></description>
+      <category>创新药企</category>
+      <category>生物医药</category>
+    </item>
+    <item>
+      <title><![CDATA[一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型NeuroPlato]]></title>
+      <link>https://www.jiqizhixin.com/articles/b750e238-1763-492b-b1a5-81968f098b25</link>
+      <guid>b750e238-1763-492b-b1a5-81968f098b25</guid>
+      <pubDate>Wed, 30 Dec 2026 11:25:28 +0000</pubDate>
+      <description><![CDATA[<p>一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型NeuroPlato</p><p>标签: 清华大学, 基础模型, 脑机接口</p>]]></description>
+      <category>清华大学</category>
+      <category>基础模型</category>
+      <category>脑机接口</category>
+    </item>
+    <item>
+      <title><![CDATA[突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜]]></title>
+      <link>https://www.jiqizhixin.com/articles/7d2b8a66-52a7-4b7f-be1d-7c79f7571554</link>
+      <guid>7d2b8a66-52a7-4b7f-be1d-7c79f7571554</guid>
+      <pubDate>Wed, 30 Dec 2026 11:25:56 +0000</pubDate>
+      <description><![CDATA[<p>突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜</p><p>标签: AI安全, 谷歌, Gemini</p>]]></description>
+      <category>AI安全</category>
+      <category>谷歌</category>
+      <category>Gemini</category>
+    </item>
     <item>
       <title><![CDATA[365字节代码！OpenAI翁家翌用6.3 Astra搞定机器人转笔]]></title>
       <link>https://www.jiqizhixin.com/articles/049bb1cd-9277-4b8c-8e9f-af42d7ecd935</link>
@@ -15,106 +116,6 @@
       <category>OpenAI</category>
       <category>转笔</category>
       <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[灵光事务托管量突破 1000 万，个人AI助理从对话走向持续服务]]></title>
-      <link>https://www.jiqizhixin.com/articles/3c566c7f-f524-4353-b8ae-98ef252556c5</link>
-      <guid>3c566c7f-f524-4353-b8ae-98ef252556c5</guid>
-      <pubDate>Tue, 29 Dec 2026 21:57:50 +0000</pubDate>
-      <description><![CDATA[<p>灵光事务托管量突破 1000 万，个人AI助理从对话走向持续服务</p><p>标签: 灵光2.0, 蚂蚁集团</p>]]></description>
-      <category>灵光2.0</category>
-      <category>蚂蚁集团</category>
-    </item>
-    <item>
-      <title><![CDATA[多模态连续流走出潜空间，中科大等提出原生像素空间的统一连续流模型PITA]]></title>
-      <link>https://www.jiqizhixin.com/articles/be2ccc41-e8fe-4829-ac74-74ece40eaa2d</link>
-      <guid>be2ccc41-e8fe-4829-ac74-74ece40eaa2d</guid>
-      <pubDate>Tue, 29 Dec 2026 14:04:51 +0000</pubDate>
-      <description><![CDATA[<p>多模态连续流走出潜空间，中科大等提出原生像素空间的统一连续流模型PITA</p><p>标签: 生成式 AI, 多模态</p>]]></description>
-      <category>生成式 AI</category>
-      <category>多模态</category>
-    </item>
-    <item>
-      <title><![CDATA[都在担心国模掉队，一款Flash却杀回全球前端编程前五]]></title>
-      <link>https://www.jiqizhixin.com/articles/5663b768-4424-41a2-9914-4e75d92d4d22</link>
-      <guid>5663b768-4424-41a2-9914-4e75d92d4d22</guid>
-      <pubDate>Tue, 29 Dec 2026 14:04:50 +0000</pubDate>
-      <description><![CDATA[<p>都在担心国模掉队，一款Flash却杀回全球前端编程前五</p><p>标签: 国产大模型, AI 编程, 月之暗面</p>]]></description>
-      <category>国产大模型</category>
-      <category>AI 编程</category>
-      <category>月之暗面</category>
-    </item>
-    <item>
-      <title><![CDATA[机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额外延迟减半]]></title>
-      <link>https://www.jiqizhixin.com/articles/c313e40a-0efd-47bd-8066-d2bab25dafa2</link>
-      <guid>c313e40a-0efd-47bd-8066-d2bab25dafa2</guid>
-      <pubDate>Tue, 29 Dec 2026 14:05:19 +0000</pubDate>
-      <description><![CDATA[<p>机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额外延迟减半</p><p>标签: KIWI, 具身世界模型</p>]]></description>
-      <category>KIWI</category>
-      <category>具身世界模型</category>
-    </item>
-    <item>
-      <title><![CDATA[告别Xcode？OpenAI在iPhone上接管你的App开发！]]></title>
-      <link>https://www.jiqizhixin.com/articles/e862fbfc-2286-4286-88d4-3079e05089d7</link>
-      <guid>e862fbfc-2286-4286-88d4-3079e05089d7</guid>
-      <pubDate>Tue, 29 Dec 2026 14:05:20 +0000</pubDate>
-      <description><![CDATA[<p>告别Xcode？OpenAI在iPhone上接管你的App开发！</p><p>标签: OpenAI, AI 编程</p>]]></description>
-      <category>OpenAI</category>
-      <category>AI 编程</category>
-    </item>
-    <item>
-      <title><![CDATA[600个模拟市场，11个大模型全员负分！SimMarketBench揭开AI商业决策的能力短板]]></title>
-      <link>https://www.jiqizhixin.com/articles/95a24a42-e8e8-40f0-bc80-b29dac731568</link>
-      <guid>95a24a42-e8e8-40f0-bc80-b29dac731568</guid>
-      <pubDate>Tue, 29 Dec 2026 14:05:48 +0000</pubDate>
-      <description><![CDATA[<p>600个模拟市场，11个大模型全员负分！SimMarketBench揭开AI商业决策的能力短板</p><p>标签: 市场营销, AI评测</p>]]></description>
-      <category>市场营销</category>
-      <category>AI评测</category>
-    </item>
-    <item>
-      <title><![CDATA[耶鲁大学等提出医疗基础模型ReClaim，用1.18亿人的理赔记录预测上千种疾病风险]]></title>
-      <link>https://www.jiqizhixin.com/articles/ab1a5c58-7ae9-4d87-965c-0895217ef90d</link>
-      <guid>ab1a5c58-7ae9-4d87-965c-0895217ef90d</guid>
-      <pubDate>Tue, 29 Dec 2026 14:05:49 +0000</pubDate>
-      <description><![CDATA[<p>耶鲁大学等提出医疗基础模型ReClaim，用1.18亿人的理赔记录预测上千种疾病风险</p><p>标签: 多模态医疗基础模型, AI for Science（AI4S）</p>]]></description>
-      <category>多模态医疗基础模型</category>
-      <category>AI for Science（AI4S）</category>
-    </item>
-    <item>
-      <title><![CDATA[中科量枢开源 QhubSim-lite｜速度超越IBM Qiskit Aer和闭源英伟达cuQuantum]]></title>
-      <link>https://www.jiqizhixin.com/articles/09c9f1ab-be44-48aa-a22c-0168d60ab49b</link>
-      <guid>09c9f1ab-be44-48aa-a22c-0168d60ab49b</guid>
-      <pubDate>Tue, 29 Dec 2026 14:06:18 +0000</pubDate>
-      <description><![CDATA[<p>中科量枢开源 QhubSim-lite｜速度超越IBM Qiskit Aer和闭源英伟达cuQuantum</p><p>标签: 开源, 量子计算</p>]]></description>
-      <category>开源</category>
-      <category>量子计算</category>
-    </item>
-    <item>
-      <title><![CDATA[《流浪地球3》又见合肥机器人，现实中这家企业订单已排到明年二季度]]></title>
-      <link>https://www.jiqizhixin.com/articles/979fafe3-d425-4bcc-bb48-00d9ee146de5</link>
-      <guid>979fafe3-d425-4bcc-bb48-00d9ee146de5</guid>
-      <pubDate>Tue, 29 Dec 2026 14:06:17 +0000</pubDate>
-      <description><![CDATA[<p>《流浪地球3》又见合肥机器人，现实中这家企业订单已排到明年二季度</p><p>标签: 具身智能工业机器人, 工业 AI</p>]]></description>
-      <category>具身智能工业机器人</category>
-      <category>工业 AI</category>
-    </item>
-    <item>
-      <title><![CDATA[AlphaFold2共同作者再度炮轰Anthropic！实验室将弃用Claude]]></title>
-      <link>https://www.jiqizhixin.com/articles/53230d05-451e-4425-9bb2-73a5d2599d2f</link>
-      <guid>53230d05-451e-4425-9bb2-73a5d2599d2f</guid>
-      <pubDate>Tue, 29 Dec 2026 14:06:46 +0000</pubDate>
-      <description><![CDATA[<p>AlphaFold2共同作者再度炮轰Anthropic！实验室将弃用Claude</p><p>标签: AI for Science（AI4S）, Anthropic</p>]]></description>
-      <category>AI for Science（AI4S）</category>
-      <category>Anthropic</category>
-    </item>
-    <item>
-      <title><![CDATA[突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停]]></title>
-      <link>https://www.jiqizhixin.com/articles/442d52ec-70b3-4884-bf96-ed824d7194fa</link>
-      <guid>442d52ec-70b3-4884-bf96-ed824d7194fa</guid>
-      <pubDate>Tue, 29 Dec 2026 14:06:47 +0000</pubDate>
-      <description><![CDATA[<p>突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停</p><p>标签: AI安全, Claude</p>]]></description>
-      <category>AI安全</category>
-      <category>Claude</category>
     </item>
   </channel>
 </rss>
