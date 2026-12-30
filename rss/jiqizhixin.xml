@@ -4,8 +4,34 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:25:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:15:42 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[大Bench已死，大Index当立！RSI终于有了统一的度量衡]]></title>
+      <link>https://www.jiqizhixin.com/articles/83d473a5-ca38-4803-b388-cb68773973b9</link>
+      <guid>83d473a5-ca38-4803-b388-cb68773973b9</guid>
+      <pubDate>Wed, 30 Dec 2026 23:15:14 +0000</pubDate>
+      <description><![CDATA[<p>大Bench已死，大Index当立！RSI终于有了统一的度量衡</p><p>标签: AI 评测, 递归自我改进（RSI）</p>]]></description>
+      <category>AI 评测</category>
+      <category>递归自我改进（RSI）</category>
+    </item>
+    <item>
+      <title><![CDATA[重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道]]></title>
+      <link>https://www.jiqizhixin.com/articles/07c13afe-c874-44ae-a043-d3302e4b0ab8</link>
+      <guid>07c13afe-c874-44ae-a043-d3302e4b0ab8</guid>
+      <pubDate>Wed, 30 Dec 2026 23:15:14 +0000</pubDate>
+      <description><![CDATA[<p>重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道</p><p>标签: 2026龙蜥操作系统大会</p>]]></description>
+      <category>2026龙蜥操作系统大会</category>
+    </item>
+    <item>
+      <title><![CDATA[数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想]]></title>
+      <link>https://www.jiqizhixin.com/articles/cd982862-4314-48ed-9f53-9b06a11a82d9</link>
+      <guid>cd982862-4314-48ed-9f53-9b06a11a82d9</guid>
+      <pubDate>Wed, 30 Dec 2026 23:15:42 +0000</pubDate>
+      <description><![CDATA[<p>数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想</p><p>标签: AI for Science（AI4S）, 朗兰兹纲领</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>朗兰兹纲领</category>
+    </item>
     <item>
       <title><![CDATA[月之暗面入局AI4S：Kimi上线生命科学套件，启用20个科研Skills]]></title>
       <link>https://www.jiqizhixin.com/articles/e194aaed-0f94-49d8-ba64-c4e7fc9b7850</link>
@@ -86,36 +112,6 @@
       <description><![CDATA[<p>一家登上《柳叶刀》的 CAR-NK 企业，获得三家合肥基金投资</p><p>标签: 创新药企, 生物医药</p>]]></description>
       <category>创新药企</category>
       <category>生物医药</category>
-    </item>
-    <item>
-      <title><![CDATA[一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型NeuroPlato]]></title>
-      <link>https://www.jiqizhixin.com/articles/b750e238-1763-492b-b1a5-81968f098b25</link>
-      <guid>b750e238-1763-492b-b1a5-81968f098b25</guid>
-      <pubDate>Wed, 30 Dec 2026 11:25:28 +0000</pubDate>
-      <description><![CDATA[<p>一个模型跨模态、跨物种解码大脑：清华提出通用大脑基础模型NeuroPlato</p><p>标签: 清华大学, 基础模型, 脑机接口</p>]]></description>
-      <category>清华大学</category>
-      <category>基础模型</category>
-      <category>脑机接口</category>
-    </item>
-    <item>
-      <title><![CDATA[突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜]]></title>
-      <link>https://www.jiqizhixin.com/articles/7d2b8a66-52a7-4b7f-be1d-7c79f7571554</link>
-      <guid>7d2b8a66-52a7-4b7f-be1d-7c79f7571554</guid>
-      <pubDate>Wed, 30 Dec 2026 11:25:56 +0000</pubDate>
-      <description><![CDATA[<p>突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜</p><p>标签: AI安全, 谷歌, Gemini</p>]]></description>
-      <category>AI安全</category>
-      <category>谷歌</category>
-      <category>Gemini</category>
-    </item>
-    <item>
-      <title><![CDATA[365字节代码！OpenAI翁家翌用6.3 Astra搞定机器人转笔]]></title>
-      <link>https://www.jiqizhixin.com/articles/049bb1cd-9277-4b8c-8e9f-af42d7ecd935</link>
-      <guid>049bb1cd-9277-4b8c-8e9f-af42d7ecd935</guid>
-      <pubDate>Tue, 29 Dec 2026 21:57:51 +0000</pubDate>
-      <description><![CDATA[<p>365字节代码！OpenAI翁家翌用6.3 Astra搞定机器人转笔</p><p>标签: OpenAI, 转笔, 具身智能</p>]]></description>
-      <category>OpenAI</category>
-      <category>转笔</category>
-      <category>具身智能</category>
     </item>
   </channel>
 </rss>
