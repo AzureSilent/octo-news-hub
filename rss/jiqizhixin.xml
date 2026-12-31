@@ -4,8 +4,62 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:42:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:43:28 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[Anthropic为「降智」煞费苦心，北大团队却找到了「无损」防蒸馏的方法]]></title>
+      <link>https://www.jiqizhixin.com/articles/560a273c-1989-442b-8e95-6898d560e01f</link>
+      <guid>560a273c-1989-442b-8e95-6898d560e01f</guid>
+      <pubDate>Thu, 31 Dec 2026 08:42:25 +0000</pubDate>
+      <description><![CDATA[<p>Anthropic为「降智」煞费苦心，北大团队却找到了「无损」防蒸馏的方法</p><p>标签: 北京大学, 模型蒸馏</p>]]></description>
+      <category>北京大学</category>
+      <category>模型蒸馏</category>
+    </item>
+    <item>
+      <title><![CDATA[提速2.23倍、Token狂省56%！GeneLoop效率自进化让智能体越用越省]]></title>
+      <link>https://www.jiqizhixin.com/articles/9f2c3dda-c104-4182-954c-6c3e299087d5</link>
+      <guid>9f2c3dda-c104-4182-954c-6c3e299087d5</guid>
+      <pubDate>Thu, 31 Dec 2026 08:42:26 +0000</pubDate>
+      <description><![CDATA[<p>提速2.23倍、Token狂省56%！GeneLoop效率自进化让智能体越用越省</p><p>标签: 自进化 Agent, AI 基础设施</p>]]></description>
+      <category>自进化 Agent</category>
+      <category>AI 基础设施</category>
+    </item>
+    <item>
+      <title><![CDATA[Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」]]></title>
+      <link>https://www.jiqizhixin.com/articles/e553c306-0c7b-4e0b-bf17-c5350771c503</link>
+      <guid>e553c306-0c7b-4e0b-bf17-c5350771c503</guid>
+      <pubDate>Thu, 31 Dec 2026 08:42:54 +0000</pubDate>
+      <description><![CDATA[<p>Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」</p><p>标签: Manifold AI 流形空间, 具身智能</p>]]></description>
+      <category>Manifold AI 流形空间</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[不止「最牛风投城市」，2026 年合肥的科技产业发生了哪些变化？]]></title>
+      <link>https://www.jiqizhixin.com/articles/0ef4ee9d-09b8-4057-8f59-19469d4cd8cc</link>
+      <guid>0ef4ee9d-09b8-4057-8f59-19469d4cd8cc</guid>
+      <pubDate>Thu, 31 Dec 2026 08:42:54 +0000</pubDate>
+      <description><![CDATA[<p>不止「最牛风投城市」，2026 年合肥的科技产业发生了哪些变化？</p><p>标签: 具身智能, 量子计算</p>]]></description>
+      <category>具身智能</category>
+      <category>量子计算</category>
+    </item>
+    <item>
+      <title><![CDATA[直播预约 | 新起点——国产算力爆发前夜，AI研究将如何改变？]]></title>
+      <link>https://www.jiqizhixin.com/articles/f172cb72-59db-4ed5-a6a8-ecd20fc64269</link>
+      <guid>f172cb72-59db-4ed5-a6a8-ecd20fc64269</guid>
+      <pubDate>Thu, 31 Dec 2026 08:43:28 +0000</pubDate>
+      <description><![CDATA[<p>直播预约 | 新起点——国产算力爆发前夜，AI研究将如何改变？</p><p>标签: 新起点——国产算力爆发前夜, 国产算力</p>]]></description>
+      <category>新起点——国产算力爆发前夜</category>
+      <category>国产算力</category>
+    </item>
+    <item>
+      <title><![CDATA[开源第一！清华Nature封面团队发布XeeAGI时空稀疏视觉大模型]]></title>
+      <link>https://www.jiqizhixin.com/articles/745d4715-8474-436f-8d75-20c3059c53e1</link>
+      <guid>745d4715-8474-436f-8d75-20c3059c53e1</guid>
+      <pubDate>Thu, 31 Dec 2026 08:43:27 +0000</pubDate>
+      <description><![CDATA[<p>开源第一！清华Nature封面团队发布XeeAGI时空稀疏视觉大模型</p><p>标签: AI 基础设施, AI视觉大模型</p>]]></description>
+      <category>AI 基础设施</category>
+      <category>AI视觉大模型</category>
+    </item>
     <item>
       <title><![CDATA[大Bench已死，大Index当立！RSI终于有了统一的度量衡]]></title>
       <link>https://www.jiqizhixin.com/articles/83d473a5-ca38-4803-b388-cb68773973b9</link>
@@ -58,60 +112,6 @@
       <pubDate>Wed, 30 Dec 2026 11:24:01 +0000</pubDate>
       <description><![CDATA[<p>向实·智行致远——「AI中国」机器之心2026年度榜单正式揭晓</p><p>标签: 「AI中国」机器之心2026年度榜单</p>]]></description>
       <category>「AI中国」机器之心2026年度榜单</category>
-    </item>
-    <item>
-      <title><![CDATA[Antaeus用实验数据学习蛋白质模拟，超越并反向修正训练力场]]></title>
-      <link>https://www.jiqizhixin.com/articles/678bec6c-41e9-48e3-b5ba-59f96e63f5a8</link>
-      <guid>678bec6c-41e9-48e3-b5ba-59f96e63f5a8</guid>
-      <pubDate>Wed, 30 Dec 2026 11:24:01 +0000</pubDate>
-      <description><![CDATA[<p>Antaeus用实验数据学习蛋白质模拟，超越并反向修正训练力场</p><p>标签: 蛋白质, AI for Science（AI4S）</p>]]></description>
-      <category>蛋白质</category>
-      <category>AI for Science（AI4S）</category>
-    </item>
-    <item>
-      <title><![CDATA[3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍]]></title>
-      <link>https://www.jiqizhixin.com/articles/76679356-9a72-4a0c-baf6-83ff43009142</link>
-      <guid>76679356-9a72-4a0c-baf6-83ff43009142</guid>
-      <pubDate>Wed, 30 Dec 2026 11:24:29 +0000</pubDate>
-      <description><![CDATA[<p>3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍</p><p>标签: 3D 重建, 具身智能</p>]]></description>
-      <category>3D 重建</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区]]></title>
-      <link>https://www.jiqizhixin.com/articles/f49711a6-b7e4-4144-befe-5e105d46f358</link>
-      <guid>f49711a6-b7e4-4144-befe-5e105d46f358</guid>
-      <pubDate>Wed, 30 Dec 2026 11:24:30 +0000</pubDate>
-      <description><![CDATA[<p>「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区</p><p>标签: Anthropic, AI 安全</p>]]></description>
-      <category>Anthropic</category>
-      <category>AI 安全</category>
-    </item>
-    <item>
-      <title><![CDATA[MAGI-2正式开源，全球开发者有了新的前沿视频模型]]></title>
-      <link>https://www.jiqizhixin.com/articles/eae4347d-349b-4b6a-89ed-49466307055b</link>
-      <guid>eae4347d-349b-4b6a-89ed-49466307055b</guid>
-      <pubDate>Wed, 30 Dec 2026 11:24:57 +0000</pubDate>
-      <description><![CDATA[<p>MAGI-2正式开源，全球开发者有了新的前沿视频模型</p><p>标签: 开源, 视频生成</p>]]></description>
-      <category>开源</category>
-      <category>视频生成</category>
-    </item>
-    <item>
-      <title><![CDATA[B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐]]></title>
-      <link>https://www.jiqizhixin.com/articles/2eeb7245-8078-47dd-b8d5-032b5bad8d6a</link>
-      <guid>2eeb7245-8078-47dd-b8d5-032b5bad8d6a</guid>
-      <pubDate>Wed, 30 Dec 2026 11:24:59 +0000</pubDate>
-      <description><![CDATA[<p>B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</p><p>标签: B站, AI无限竞技场</p>]]></description>
-      <category>B站</category>
-      <category>AI无限竞技场</category>
-    </item>
-    <item>
-      <title><![CDATA[一家登上《柳叶刀》的 CAR-NK 企业，获得三家合肥基金投资]]></title>
-      <link>https://www.jiqizhixin.com/articles/e65ebba1-9fcf-43a7-86ee-2ef8055d92c7</link>
-      <guid>e65ebba1-9fcf-43a7-86ee-2ef8055d92c7</guid>
-      <pubDate>Wed, 30 Dec 2026 11:25:31 +0000</pubDate>
-      <description><![CDATA[<p>一家登上《柳叶刀》的 CAR-NK 企业，获得三家合肥基金投资</p><p>标签: 创新药企, 生物医药</p>]]></description>
-      <category>创新药企</category>
-      <category>生物医药</category>
     </item>
   </channel>
 </rss>
