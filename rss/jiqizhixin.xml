@@ -4,8 +4,62 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:35:50 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[AI制药公司开始「卖token」，MIT初创Boltz跑通第一程]]></title>
+      <link>https://www.jiqizhixin.com/articles/2ebfd1b8-c3aa-4f73-b831-8092efac8a24</link>
+      <guid>2ebfd1b8-c3aa-4f73-b831-8092efac8a24</guid>
+      <pubDate>Thu, 31 Dec 2026 17:34:53 +0000</pubDate>
+      <description><![CDATA[<p>AI制药公司开始「卖token」，MIT初创Boltz跑通第一程</p><p>标签: AI 制药, AI for Science（AI4S）</p>]]></description>
+      <category>AI 制药</category>
+      <category>AI for Science（AI4S）</category>
+    </item>
+    <item>
+      <title><![CDATA[AI独立做材料研究，GPT 6.3 Astra通过率仅37.5%！ 清华电子系、诺奖得主团队、上海AI实验室联袂发布材料领域前沿科学评测基准MatterBench]]></title>
+      <link>https://www.jiqizhixin.com/articles/408387f0-c736-491a-9b97-bbc1199abaac</link>
+      <guid>408387f0-c736-491a-9b97-bbc1199abaac</guid>
+      <pubDate>Thu, 31 Dec 2026 17:34:53 +0000</pubDate>
+      <description><![CDATA[<p>AI独立做材料研究，GPT 6.3 Astra通过率仅37.5%！ 清华电子系、诺奖得主团队、上海AI实验室联袂发布材料领域前沿科学评测基准MatterBench</p><p>标签: AI for Science（AI4S）, 材料科学</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>材料科学</category>
+    </item>
+    <item>
+      <title><![CDATA[潜空间编程来了！Astra 6.3直接改MiniMax-H3推理态，效果炸裂]]></title>
+      <link>https://www.jiqizhixin.com/articles/cf5587e6-810e-4cb2-a392-7d226efaea69</link>
+      <guid>cf5587e6-810e-4cb2-a392-7d226efaea69</guid>
+      <pubDate>Thu, 31 Dec 2026 17:35:22 +0000</pubDate>
+      <description><![CDATA[<p>潜空间编程来了！Astra 6.3直接改MiniMax-H3推理态，效果炸裂</p><p>标签: 潜空间编程, 生成模型</p>]]></description>
+      <category>潜空间编程</category>
+      <category>生成模型</category>
+    </item>
+    <item>
+      <title><![CDATA[Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束]]></title>
+      <link>https://www.jiqizhixin.com/articles/386feb87-f3ee-4cbe-8f0a-8fbc71dbe9e9</link>
+      <guid>386feb87-f3ee-4cbe-8f0a-8fbc71dbe9e9</guid>
+      <pubDate>Thu, 31 Dec 2026 17:35:21 +0000</pubDate>
+      <description><![CDATA[<p>Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束</p><p>标签: 视觉语言 AI 模型, MeTA</p>]]></description>
+      <category>视觉语言 AI 模型</category>
+      <category>MeTA</category>
+    </item>
+    <item>
+      <title><![CDATA[Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》]]></title>
+      <link>https://www.jiqizhixin.com/articles/37603aa4-9dd0-459f-af6e-0c0a3ba02e0e</link>
+      <guid>37603aa4-9dd0-459f-af6e-0c0a3ba02e0e</guid>
+      <pubDate>Thu, 31 Dec 2026 17:35:49 +0000</pubDate>
+      <description><![CDATA[<p>Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》</p><p>标签: 模型蒸馏, 基础模型</p>]]></description>
+      <category>模型蒸馏</category>
+      <category>基础模型</category>
+    </item>
+    <item>
+      <title><![CDATA[灵巧手真进厂造自己了！我们去车间看了看]]></title>
+      <link>https://www.jiqizhixin.com/articles/804f3c53-244c-420e-911d-8ddfd5c2547f</link>
+      <guid>804f3c53-244c-420e-911d-8ddfd5c2547f</guid>
+      <pubDate>Thu, 31 Dec 2026 17:35:50 +0000</pubDate>
+      <description><![CDATA[<p>灵巧手真进厂造自己了！我们去车间看了看</p><p>标签: 机械臂, 具身智能</p>]]></description>
+      <category>机械臂</category>
+      <category>具身智能</category>
+    </item>
     <item>
       <title><![CDATA[Anthropic为「降智」煞费苦心，北大团队却找到了「无损」防蒸馏的方法]]></title>
       <link>https://www.jiqizhixin.com/articles/560a273c-1989-442b-8e95-6898d560e01f</link>
@@ -59,59 +113,6 @@
       <description><![CDATA[<p>开源第一！清华Nature封面团队发布XeeAGI时空稀疏视觉大模型</p><p>标签: AI 基础设施, AI视觉大模型</p>]]></description>
       <category>AI 基础设施</category>
       <category>AI视觉大模型</category>
-    </item>
-    <item>
-      <title><![CDATA[大Bench已死，大Index当立！RSI终于有了统一的度量衡]]></title>
-      <link>https://www.jiqizhixin.com/articles/83d473a5-ca38-4803-b388-cb68773973b9</link>
-      <guid>83d473a5-ca38-4803-b388-cb68773973b9</guid>
-      <pubDate>Wed, 30 Dec 2026 23:15:14 +0000</pubDate>
-      <description><![CDATA[<p>大Bench已死，大Index当立！RSI终于有了统一的度量衡</p><p>标签: AI 评测, 递归自我改进（RSI）</p>]]></description>
-      <category>AI 评测</category>
-      <category>递归自我改进（RSI）</category>
-    </item>
-    <item>
-      <title><![CDATA[重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道]]></title>
-      <link>https://www.jiqizhixin.com/articles/07c13afe-c874-44ae-a043-d3302e4b0ab8</link>
-      <guid>07c13afe-c874-44ae-a043-d3302e4b0ab8</guid>
-      <pubDate>Wed, 30 Dec 2026 23:15:14 +0000</pubDate>
-      <description><![CDATA[<p>重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道</p><p>标签: 2026龙蜥操作系统大会</p>]]></description>
-      <category>2026龙蜥操作系统大会</category>
-    </item>
-    <item>
-      <title><![CDATA[数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想]]></title>
-      <link>https://www.jiqizhixin.com/articles/cd982862-4314-48ed-9f53-9b06a11a82d9</link>
-      <guid>cd982862-4314-48ed-9f53-9b06a11a82d9</guid>
-      <pubDate>Wed, 30 Dec 2026 23:15:42 +0000</pubDate>
-      <description><![CDATA[<p>数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想</p><p>标签: AI for Science（AI4S）, 朗兰兹纲领</p>]]></description>
-      <category>AI for Science（AI4S）</category>
-      <category>朗兰兹纲领</category>
-    </item>
-    <item>
-      <title><![CDATA[月之暗面入局AI4S：Kimi上线生命科学套件，启用20个科研Skills]]></title>
-      <link>https://www.jiqizhixin.com/articles/e194aaed-0f94-49d8-ba64-c4e7fc9b7850</link>
-      <guid>e194aaed-0f94-49d8-ba64-c4e7fc9b7850</guid>
-      <pubDate>Wed, 30 Dec 2026 11:23:33 +0000</pubDate>
-      <description><![CDATA[<p>月之暗面入局AI4S：Kimi上线生命科学套件，启用20个科研Skills</p><p>标签: AI for Science（AI4S）, 月之暗面</p>]]></description>
-      <category>AI for Science（AI4S）</category>
-      <category>月之暗面</category>
-    </item>
-    <item>
-      <title><![CDATA[小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型]]></title>
-      <link>https://www.jiqizhixin.com/articles/58600011-aae7-46ee-aa5c-7beccf46580b</link>
-      <guid>58600011-aae7-46ee-aa5c-7beccf46580b</guid>
-      <pubDate>Wed, 30 Dec 2026 11:23:33 +0000</pubDate>
-      <description><![CDATA[<p>小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</p><p>标签: 机器人, 具身智能, 小米</p>]]></description>
-      <category>机器人</category>
-      <category>具身智能</category>
-      <category>小米</category>
-    </item>
-    <item>
-      <title><![CDATA[向实·智行致远——「AI中国」机器之心2026年度榜单正式揭晓]]></title>
-      <link>https://www.jiqizhixin.com/articles/081937b0-fe57-4368-a70f-7c0f7063a3cb</link>
-      <guid>081937b0-fe57-4368-a70f-7c0f7063a3cb</guid>
-      <pubDate>Wed, 30 Dec 2026 11:24:01 +0000</pubDate>
-      <description><![CDATA[<p>向实·智行致远——「AI中国」机器之心2026年度榜单正式揭晓</p><p>标签: 「AI中国」机器之心2026年度榜单</p>]]></description>
-      <category>「AI中国」机器之心2026年度榜单</category>
     </item>
   </channel>
 </rss>
