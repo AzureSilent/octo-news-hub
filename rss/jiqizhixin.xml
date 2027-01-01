@@ -4,8 +4,101 @@
     <title><![CDATA[机器之心]]></title>
     <description><![CDATA[专业的人工智能媒体和产业服务平台]]></description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:01:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:54:30 +0000</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title><![CDATA[清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？]]></title>
+      <link>https://www.jiqizhixin.com/articles/d2491e01-5710-4621-8883-8efc4f760d6c</link>
+      <guid>d2491e01-5710-4621-8883-8efc4f760d6c</guid>
+      <pubDate>Fri, 01 Jan 2027 21:52:35 +0000</pubDate>
+      <description><![CDATA[<p>清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？</p><p>标签: 精密仪器, 量子科技</p>]]></description>
+      <category>精密仪器</category>
+      <category>量子科技</category>
+    </item>
+    <item>
+      <title><![CDATA[多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省]]></title>
+      <link>https://www.jiqizhixin.com/articles/3c47f80d-7897-48b2-9664-c10c07985409</link>
+      <guid>3c47f80d-7897-48b2-9664-c10c07985409</guid>
+      <pubDate>Fri, 01 Jan 2027 21:52:35 +0000</pubDate>
+      <description><![CDATA[<p>多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省</p><p>标签: 集体智能, Agent, 多智能体</p>]]></description>
+      <category>集体智能</category>
+      <category>Agent</category>
+      <category>多智能体</category>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇]]></title>
+      <link>https://www.jiqizhixin.com/articles/c49a9c36-a8f2-482b-b403-dbcc0f95ce93</link>
+      <guid>c49a9c36-a8f2-482b-b403-dbcc0f95ce93</guid>
+      <pubDate>Fri, 01 Jan 2027 21:53:03 +0000</pubDate>
+      <description><![CDATA[<p>Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇</p><p>标签: AI 治理, Anthropic</p>]]></description>
+      <category>AI 治理</category>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title><![CDATA[让世界模型做「思想实验」，约11小时仿真数据能教会AI多少物理？]]></title>
+      <link>https://www.jiqizhixin.com/articles/2bf829d7-7640-4c44-8f8c-9d71a21220b7</link>
+      <guid>2bf829d7-7640-4c44-8f8c-9d71a21220b7</guid>
+      <pubDate>Fri, 01 Jan 2027 21:53:04 +0000</pubDate>
+      <description><![CDATA[<p>让世界模型做「思想实验」，约11小时仿真数据能教会AI多少物理？</p><p>标签: 视频生成, 世界模型</p>]]></description>
+      <category>视频生成</category>
+      <category>世界模型</category>
+    </item>
+    <item>
+      <title><![CDATA[跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸]]></title>
+      <link>https://www.jiqizhixin.com/articles/26d2b0ae-7e20-445f-a02c-e667dc507da6</link>
+      <guid>26d2b0ae-7e20-445f-a02c-e667dc507da6</guid>
+      <pubDate>Fri, 01 Jan 2027 21:53:32 +0000</pubDate>
+      <description><![CDATA[<p>跨年大瓜！OpenAI、Anthropic隐私暴雷，Tibo打脸</p><p>标签: OpenAI, AI 安全, 数据隐私</p>]]></description>
+      <category>OpenAI</category>
+      <category>AI 安全</category>
+      <category>数据隐私</category>
+    </item>
+    <item>
+      <title><![CDATA[Nature Scientific Data｜移动网络数据「求而不得」？清华、北邮团队基于生成式AI发布40城蜂窝网络数据集]]></title>
+      <link>https://www.jiqizhixin.com/articles/2c0c3036-75c4-4a25-a6eb-d16161e03f92</link>
+      <guid>2c0c3036-75c4-4a25-a6eb-d16161e03f92</guid>
+      <pubDate>Fri, 01 Jan 2027 21:53:33 +0000</pubDate>
+      <description><![CDATA[<p>Nature Scientific Data｜移动网络数据「求而不得」？清华、北邮团队基于生成式AI发布40城蜂窝网络数据集</p><p>标签: 生成式 AI, 合成数据</p>]]></description>
+      <category>生成式 AI</category>
+      <category>合成数据</category>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI连发55篇论文，神秘AI挑战霍金赌局]]></title>
+      <link>https://www.jiqizhixin.com/articles/9b5f0aa0-e917-4bd2-bab9-6b51d76c6749</link>
+      <guid>9b5f0aa0-e917-4bd2-bab9-6b51d76c6749</guid>
+      <pubDate>Fri, 01 Jan 2027 21:54:01 +0000</pubDate>
+      <description><![CDATA[<p>OpenAI连发55篇论文，神秘AI挑战霍金赌局</p><p>标签: AI for Science（AI4S）, OpenAI</p>]]></description>
+      <category>AI for Science（AI4S）</category>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI刚用Skydive和GPT-Ada点燃机器人圈，我们开源了一套9B完整的Robot-Use Agent方案]]></title>
+      <link>https://www.jiqizhixin.com/articles/b2fe2f02-986b-4a21-8e73-4481c0df73c8</link>
+      <guid>b2fe2f02-986b-4a21-8e73-4481c0df73c8</guid>
+      <pubDate>Fri, 01 Jan 2027 21:54:01 +0000</pubDate>
+      <description><![CDATA[<p>OpenAI刚用Skydive和GPT-Ada点燃机器人圈，我们开源了一套9B完整的Robot-Use Agent方案</p><p>标签: 多模态大模型, 具身智能</p>]]></description>
+      <category>多模态大模型</category>
+      <category>具身智能</category>
+    </item>
+    <item>
+      <title><![CDATA[刚刚，马斯克发布Grok 5，22万张GPU训练11天]]></title>
+      <link>https://www.jiqizhixin.com/articles/5531b100-1732-40d6-a86a-dd9f42d085aa</link>
+      <guid>5531b100-1732-40d6-a86a-dd9f42d085aa</guid>
+      <pubDate>Fri, 01 Jan 2027 21:54:29 +0000</pubDate>
+      <description><![CDATA[<p>刚刚，马斯克发布Grok 5，22万张GPU训练11天</p><p>标签: 工程智能体, 马斯克, Grok5</p>]]></description>
+      <category>工程智能体</category>
+      <category>马斯克</category>
+      <category>Grok5</category>
+    </item>
+    <item>
+      <title><![CDATA[爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力]]></title>
+      <link>https://www.jiqizhixin.com/articles/eb39c23b-69dd-48da-9b77-b8d9ee226c1f</link>
+      <guid>eb39c23b-69dd-48da-9b77-b8d9ee226c1f</guid>
+      <pubDate>Fri, 01 Jan 2027 21:54:30 +0000</pubDate>
+      <description><![CDATA[<p>爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力</p><p>标签: 全模态大模型, 爱思科技 （ Agnes AI ）</p>]]></description>
+      <category>全模态大模型</category>
+      <category>爱思科技 （ Agnes AI ）</category>
+    </item>
     <item>
       <title><![CDATA[AI制药公司开始「卖token」，MIT初创Boltz跑通第一程]]></title>
       <link>https://www.jiqizhixin.com/articles/2ebfd1b8-c3aa-4f73-b831-8092efac8a24</link>
@@ -23,96 +116,6 @@
       <description><![CDATA[<p>AI独立做材料研究，GPT 6.3 Astra通过率仅37.5%！ 清华电子系、诺奖得主团队、上海AI实验室联袂发布材料领域前沿科学评测基准MatterBench</p><p>标签: AI for Science（AI4S）, 材料科学</p>]]></description>
       <category>AI for Science（AI4S）</category>
       <category>材料科学</category>
-    </item>
-    <item>
-      <title><![CDATA[潜空间编程来了！Astra 6.3直接改MiniMax-H3推理态，效果炸裂]]></title>
-      <link>https://www.jiqizhixin.com/articles/cf5587e6-810e-4cb2-a392-7d226efaea69</link>
-      <guid>cf5587e6-810e-4cb2-a392-7d226efaea69</guid>
-      <pubDate>Thu, 31 Dec 2026 17:35:22 +0000</pubDate>
-      <description><![CDATA[<p>潜空间编程来了！Astra 6.3直接改MiniMax-H3推理态，效果炸裂</p><p>标签: 潜空间编程, 生成模型</p>]]></description>
-      <category>潜空间编程</category>
-      <category>生成模型</category>
-    </item>
-    <item>
-      <title><![CDATA[Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束]]></title>
-      <link>https://www.jiqizhixin.com/articles/386feb87-f3ee-4cbe-8f0a-8fbc71dbe9e9</link>
-      <guid>386feb87-f3ee-4cbe-8f0a-8fbc71dbe9e9</guid>
-      <pubDate>Thu, 31 Dec 2026 17:35:21 +0000</pubDate>
-      <description><![CDATA[<p>Meta蔡志鹏新作Robot Learning with Text（RoLT）：VLA时代正式结束</p><p>标签: 视觉语言 AI 模型, MeTA</p>]]></description>
-      <category>视觉语言 AI 模型</category>
-      <category>MeTA</category>
-    </item>
-    <item>
-      <title><![CDATA[Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》]]></title>
-      <link>https://www.jiqizhixin.com/articles/37603aa4-9dd0-459f-af6e-0c0a3ba02e0e</link>
-      <guid>37603aa4-9dd0-459f-af6e-0c0a3ba02e0e</guid>
-      <pubDate>Thu, 31 Dec 2026 17:35:49 +0000</pubDate>
-      <description><![CDATA[<p>Grok被曝秘密蒸馏Claude，马斯克连发推文炮轰《纽约时报》</p><p>标签: 模型蒸馏, 基础模型</p>]]></description>
-      <category>模型蒸馏</category>
-      <category>基础模型</category>
-    </item>
-    <item>
-      <title><![CDATA[灵巧手真进厂造自己了！我们去车间看了看]]></title>
-      <link>https://www.jiqizhixin.com/articles/804f3c53-244c-420e-911d-8ddfd5c2547f</link>
-      <guid>804f3c53-244c-420e-911d-8ddfd5c2547f</guid>
-      <pubDate>Thu, 31 Dec 2026 17:35:50 +0000</pubDate>
-      <description><![CDATA[<p>灵巧手真进厂造自己了！我们去车间看了看</p><p>标签: 机械臂, 具身智能</p>]]></description>
-      <category>机械臂</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[Anthropic为「降智」煞费苦心，北大团队却找到了「无损」防蒸馏的方法]]></title>
-      <link>https://www.jiqizhixin.com/articles/560a273c-1989-442b-8e95-6898d560e01f</link>
-      <guid>560a273c-1989-442b-8e95-6898d560e01f</guid>
-      <pubDate>Thu, 31 Dec 2026 08:42:25 +0000</pubDate>
-      <description><![CDATA[<p>Anthropic为「降智」煞费苦心，北大团队却找到了「无损」防蒸馏的方法</p><p>标签: 北京大学, 模型蒸馏</p>]]></description>
-      <category>北京大学</category>
-      <category>模型蒸馏</category>
-    </item>
-    <item>
-      <title><![CDATA[提速2.23倍、Token狂省56%！GeneLoop效率自进化让智能体越用越省]]></title>
-      <link>https://www.jiqizhixin.com/articles/9f2c3dda-c104-4182-954c-6c3e299087d5</link>
-      <guid>9f2c3dda-c104-4182-954c-6c3e299087d5</guid>
-      <pubDate>Thu, 31 Dec 2026 08:42:26 +0000</pubDate>
-      <description><![CDATA[<p>提速2.23倍、Token狂省56%！GeneLoop效率自进化让智能体越用越省</p><p>标签: 自进化 Agent, AI 基础设施</p>]]></description>
-      <category>自进化 Agent</category>
-      <category>AI 基础设施</category>
-    </item>
-    <item>
-      <title><![CDATA[Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」]]></title>
-      <link>https://www.jiqizhixin.com/articles/e553c306-0c7b-4e0b-bf17-c5350771c503</link>
-      <guid>e553c306-0c7b-4e0b-bf17-c5350771c503</guid>
-      <pubDate>Thu, 31 Dec 2026 08:42:54 +0000</pubDate>
-      <description><![CDATA[<p>Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」</p><p>标签: Manifold AI 流形空间, 具身智能</p>]]></description>
-      <category>Manifold AI 流形空间</category>
-      <category>具身智能</category>
-    </item>
-    <item>
-      <title><![CDATA[不止「最牛风投城市」，2026 年合肥的科技产业发生了哪些变化？]]></title>
-      <link>https://www.jiqizhixin.com/articles/0ef4ee9d-09b8-4057-8f59-19469d4cd8cc</link>
-      <guid>0ef4ee9d-09b8-4057-8f59-19469d4cd8cc</guid>
-      <pubDate>Thu, 31 Dec 2026 08:42:54 +0000</pubDate>
-      <description><![CDATA[<p>不止「最牛风投城市」，2026 年合肥的科技产业发生了哪些变化？</p><p>标签: 具身智能, 量子计算</p>]]></description>
-      <category>具身智能</category>
-      <category>量子计算</category>
-    </item>
-    <item>
-      <title><![CDATA[直播预约 | 新起点——国产算力爆发前夜，AI研究将如何改变？]]></title>
-      <link>https://www.jiqizhixin.com/articles/f172cb72-59db-4ed5-a6a8-ecd20fc64269</link>
-      <guid>f172cb72-59db-4ed5-a6a8-ecd20fc64269</guid>
-      <pubDate>Thu, 31 Dec 2026 08:43:28 +0000</pubDate>
-      <description><![CDATA[<p>直播预约 | 新起点——国产算力爆发前夜，AI研究将如何改变？</p><p>标签: 新起点——国产算力爆发前夜, 国产算力</p>]]></description>
-      <category>新起点——国产算力爆发前夜</category>
-      <category>国产算力</category>
-    </item>
-    <item>
-      <title><![CDATA[开源第一！清华Nature封面团队发布XeeAGI时空稀疏视觉大模型]]></title>
-      <link>https://www.jiqizhixin.com/articles/745d4715-8474-436f-8d75-20c3059c53e1</link>
-      <guid>745d4715-8474-436f-8d75-20c3059c53e1</guid>
-      <pubDate>Thu, 31 Dec 2026 08:43:27 +0000</pubDate>
-      <description><![CDATA[<p>开源第一！清华Nature封面团队发布XeeAGI时空稀疏视觉大模型</p><p>标签: AI 基础设施, AI视觉大模型</p>]]></description>
-      <category>AI 基础设施</category>
-      <category>AI视觉大模型</category>
     </item>
   </channel>
 </rss>
